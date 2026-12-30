@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.014
+Lesson two. An AI learned from millions of texts.
+
+00:00:04.014 --> 00:00:07.248
+It knows what an accounting rule sounds like.
+
+00:00:07.526 --> 00:00:12.024
+So it can also write one. With a number, and in a perfect tone.
+
+00:00:12.024 --> 00:00:14.555
+The only problem is, it isn’t real.
+
+00:00:15.299 --> 00:00:17.964
+Here are five sentences from a chatbot.
+
+00:00:17.964 --> 00:00:21.096
+They all look good. They all have a paragraph.
+
+00:00:21.416 --> 00:00:25.347
+This one says that you can add the costs of earlier months.
+
+00:00:25.347 --> 00:00:28.886
+And this one says that training is part of the asset.
+
+00:00:29.232 --> 00:00:34.531
+And this is my favourite. “Small companies can skip the conditions.”
+
+00:00:34.531 --> 00:00:37.449
+Wouldn’t that be nice? Paragraph 140.
+
+00:00:37.449 --> 00:00:38.524
+So let’s see.
+
+00:00:39.334 --> 00:00:43.751
+Where do you find the original? For IFRS, on ifrs.org.
+
+00:00:43.751 --> 00:00:49.053
+You can read the standards for free, but you may have to sign up.
+
+00:00:49.310 --> 00:00:52.610
+For US GAAP, it’s the website of the FASB.
+
+00:00:52.610 --> 00:00:53.991
+That’s free, too.
+
+00:00:54.384 --> 00:00:56.953
+And some countries change a few things.
+
+00:00:56.953 --> 00:00:59.586
+So if you aren’t sure, ask your auditor.
+
+00:01:00.367 --> 00:01:05.145
+Now we turn it around. We’ve copied the real paragraphs into the chat.
+
+00:01:05.145 --> 00:01:08.510
+And it may only look at those. Not at its memory.
+
+00:01:08.933 --> 00:01:12.348
+And “I can’t find it” has to be an allowed answer.
+
+00:01:12.674 --> 00:01:13.839
+We send it.
+
+00:01:14.070 --> 00:01:19.334
+Number three is wrong. You only count the costs from the day when all six are
+
+00:01:19.334 --> 00:01:21.831
+true. For us, that’s 80,000 dollars.
+
+00:01:21.831 --> 00:01:24.058
+So that’s an expensive sentence.
+
+00:01:24.363 --> 00:01:26.445
+And training stays out, too.
+
+00:01:26.715 --> 00:01:30.149
+And paragraph 140? It can’t find it.
+
+00:01:30.149 --> 00:01:34.606
+So we look at the original, and it ends at 133.
+
+00:01:34.606 --> 00:01:36.462
+It’s just invented.
+
+00:01:36.837 --> 00:01:39.388
+And it asks for the date of our copy.
+
+00:01:39.388 --> 00:01:42.476
+Good point. An old version can be wrong, too.
+
+00:01:43.326 --> 00:01:46.309
+So we write it down. True, true, and wrong.
+
+00:01:46.629 --> 00:01:48.784
+Wrong again, and invented.
+
+00:01:49.037 --> 00:01:52.318
+Two out of five. And all five sounded perfect.
+
+00:01:52.318 --> 00:01:54.900
+So a paragraph number isn’t a proof.
+
+00:01:54.900 --> 00:01:59.717
+It’s only an address. You still have to go there, and ring the bell.
+
+00:02:00.489 --> 00:02:03.575
+To recap. A paragraph is only an address.
+
+00:02:03.899 --> 00:02:07.904
+Give the AI the original text, and let it compare.
+
+00:02:08.251 --> 00:02:10.833
+And let it say, “I can’t find it.”
+
+00:02:11.134 --> 00:02:17.287
+Now find paragraph 57 yourself. And next, the same company makes twice as much
+
+00:02:17.287 --> 00:02:20.246
+profit. Only the rules are different.
