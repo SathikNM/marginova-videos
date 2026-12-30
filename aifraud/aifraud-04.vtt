@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.277
+Lesson four. We could make a rule now.
+
+00:00:03.277 --> 00:00:06.552
+Each payment just below 1,000 gives an alarm.
+
+00:00:06.552 --> 00:00:09.116
+And each payment on a weekend, too.
+
+00:00:09.116 --> 00:00:11.181
+Sounds safe. So let’s count.
+
+00:00:11.941 --> 00:00:14.939
+44 payments are just below the limit.
+
+00:00:14.939 --> 00:00:18.883
+And if we also take the weekends, it’s 60 alarms.
+
+00:00:19.137 --> 00:00:24.771
+And only 24 are really about BTR. The other 36 are parking, cleaning, and
+
+00:00:24.771 --> 00:00:29.112
+normal bills. If you check all of them, that’s 15 hours.
+
+00:00:29.112 --> 00:00:30.711
+You’ll do that once.
+
+00:00:31.508 --> 00:00:36.502
+So we do it in another way. We don’t look at payments, we look at suppliers.
+
+00:00:36.502 --> 00:00:40.264
+And each sign gives points. The same bank account, three.
+
+00:00:40.264 --> 00:00:42.923
+Many payments just below the limit, two.
+
+00:00:42.923 --> 00:00:43.636
+And so on.
+
+00:00:43.983 --> 00:00:46.987
+It’s five small IFs, one after the other.
+
+00:00:46.987 --> 00:00:49.920
+You can read it, and you can explain it.
+
+00:00:49.920 --> 00:00:51.851
+Try that with a black box.
+
+00:00:52.178 --> 00:00:55.066
+And there it is. Eight points for BTR.
+
+00:00:55.066 --> 00:00:58.769
+Three for the bakery. And most of them have zero.
+
+00:00:59.513 --> 00:01:03.549
+We ask Claude what it would do. And, does it still work in a year?
+
+00:01:03.958 --> 00:01:05.174
+We send it.
+
+00:01:05.433 --> 00:01:08.118
+“Don’t check payments. Check suppliers.”
+
+00:01:08.544 --> 00:01:13.274
+And here’s why. After the tenth false alarm, people only click on OK.
+
+00:01:13.274 --> 00:01:15.369
+You know that from your phone.
+
+00:01:15.694 --> 00:01:20.410
+So four suppliers, and one hour. And three of them have a good reason.
+
+00:01:20.410 --> 00:01:22.802
+Weekend Cleaning works on weekends.
+
+00:01:22.802 --> 00:01:24.396
+Well, look at the name.
+
+00:01:24.658 --> 00:01:27.159
+And change the rules from time to time.
+
+00:01:27.159 --> 00:01:31.350
+If everybody knows the limit, they’ll stay under the new one, too.
+
+00:01:31.660 --> 00:01:36.078
+And it’s honest. The points don’t see somebody who does it once.
+
+00:01:36.078 --> 00:01:37.845
+No list finds everything.
+
+00:01:38.602 --> 00:01:42.369
+So. Points for suppliers, and not alarms for payments.
+
+00:01:42.768 --> 00:01:45.352
+Take rules that you can explain.
+
+00:01:45.699 --> 00:01:48.058
+And wait for a few signs together.
+
+00:01:48.377 --> 00:01:52.696
+Give it a try. And in the last lesson, it’s 6 in the evening.
+
+00:01:52.696 --> 00:01:56.527
+You know something. And P18 is just saying good night.
