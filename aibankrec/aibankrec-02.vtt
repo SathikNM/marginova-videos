@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.737
+Lesson two. You could ask the AI to match all the lines for you.
+
+00:00:04.737 --> 00:00:05.650
+Please don’t.
+
+00:00:05.932 --> 00:00:10.069
+It would read 78 lines, and be right nearly every time.
+
+00:00:10.069 --> 00:00:13.468
+And “nearly” isn’t a word for a bank account.
+
+00:00:14.209 --> 00:00:17.886
+So we split the work. The AI writes the formula.
+
+00:00:18.197 --> 00:00:23.227
+And Excel does the matching. It never gets tired, and it never guesses.
+
+00:00:23.227 --> 00:00:25.463
+And anybody can check it later.
+
+00:00:26.295 --> 00:00:29.966
+We look for the same amount, and a date that’s close.
+
+00:00:29.966 --> 00:00:32.345
+Five days, because of the weekend.
+
+00:00:32.676 --> 00:00:35.962
+And I ask for a case where the formula’s wrong.
+
+00:00:35.962 --> 00:00:37.469
+Each formula has one.
+
+00:00:37.738 --> 00:00:38.917
+We send it.
+
+00:00:39.287 --> 00:00:42.191
+There it is. It’s long, but it only counts.
+
+00:00:42.191 --> 00:00:46.813
+How many lines at the bank have this amount, and a date that’s close?
+
+00:00:47.107 --> 00:00:52.408
+And why five days? With one day, you lose everybody who pays on a Friday.
+
+00:00:52.827 --> 00:00:58.012
+And here’s the case. Two customers pay the same amount on the same day, and one
+
+00:00:58.012 --> 00:01:01.900
+of them is missing. So have a quick look at the names, too.
+
+00:01:02.716 --> 00:01:06.739
+I put it into the sheet Books, right next to the first line.
+
+00:01:06.739 --> 00:01:09.509
+It’s a bit long. But you only do it once.
+
+00:01:09.772 --> 00:01:12.908
+Then I copy it down. Green, green, green.
+
+00:01:12.908 --> 00:01:17.612
+And here are two. Two cafés paid 480 dollars in the same week.
+
+00:01:17.612 --> 00:01:20.674
+I look at the names, and both are there.
+
+00:01:20.674 --> 00:01:21.122
+Fine.
+
+00:01:21.420 --> 00:01:24.264
+And the red zeros don’t have a partner.
+
+00:01:24.264 --> 00:01:27.890
+The hotel, and the card sales. Ten lines are left.
+
+00:01:28.643 --> 00:01:32.063
+So one is good. You don’t need to look at each one.
+
+00:01:32.063 --> 00:01:34.496
+Just take five, and check the names.
+
+00:01:34.897 --> 00:01:36.970
+Two means that you look.
+
+00:01:37.313 --> 00:01:42.688
+And zero is where the work starts. But it’s ten lines, and not 39.
+
+00:01:43.483 --> 00:01:48.395
+To recap. The AI writes the formula, and Excel does the matching.
+
+00:01:48.652 --> 00:01:51.452
+Same amount, and a date that’s close.
+
+00:01:51.736 --> 00:01:53.562
+And look at a few names.
+
+00:01:53.887 --> 00:01:58.299
+Now do it in the sheet Bank. You should get ten zeros there, too.
+
+00:01:58.299 --> 00:02:00.170
+And next, we’re detectives.
