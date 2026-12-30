@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.019
+Last lesson. We put it all together.
+
+00:00:03.019 --> 00:00:05.607
+One cell, for one report, each month.
+
+00:00:05.607 --> 00:00:09.080
+And it has something that most reports don’t have.
+
+00:00:09.080 --> 00:00:10.102
+It can say no.
+
+00:00:10.864 --> 00:00:14.558
+We want one place at the top, for the things that change.
+
+00:00:14.558 --> 00:00:17.233
+The month, and the total from the system.
+
+00:00:17.233 --> 00:00:19.271
+Everything else stays as it is.
+
+00:00:19.541 --> 00:00:22.257
+And it should never write over an old file.
+
+00:00:22.257 --> 00:00:24.109
+We’ve all lost one like that.
+
+00:00:24.433 --> 00:00:25.649
+We send it.
+
+00:00:25.960 --> 00:00:29.328
+Two lines to change. A colleague can do that.
+
+00:00:29.653 --> 00:00:32.697
+And here’s the most useful word in Python.
+
+00:00:32.697 --> 00:00:35.599
+Assert. It means, “This has to be true.”
+
+00:00:35.599 --> 00:00:38.077
+And if it isn’t, everything stops.
+
+00:00:38.343 --> 00:00:43.642
+And test it with a wrong number. You also test a smoke alarm, before there’s a
+
+00:00:43.642 --> 00:00:44.045
+fire.
+
+00:00:44.447 --> 00:00:49.516
+And it’s honest. If both numbers come from the same mistake, the check won’t
+
+00:00:49.516 --> 00:00:50.042
+see it.
+
+00:00:50.822 --> 00:00:55.806
+So let’s test the alarm. I’ve typed a wrong total.
+
+00:00:55.806 --> 00:00:59.716
+I’ve mixed up two digits, that happens.
+
+00:00:59.716 --> 00:01:05.091
+And it stops. “We have 56,697, the system has 56,967.”
+
+00:01:05.091 --> 00:01:08.023
+And there’s no file. Perfect.
+
+00:01:08.417 --> 00:01:13.506
+Now with the right number. “Done.” And there’s a new Excel file in the folder,
+
+00:01:13.506 --> 00:01:17.050
+with two sheets. And next month, you change two lines.
+
+00:01:17.866 --> 00:01:21.053
+And three things, before you do this at work.
+
+00:01:21.053 --> 00:01:23.755
+Ask your IT team what you may install.
+
+00:01:24.015 --> 00:01:29.294
+If your notebook is in the browser, like Colab, your files go to another
+
+00:01:29.294 --> 00:01:32.332
+company. So take out names, or ask first.
+
+00:01:32.632 --> 00:01:37.309
+And write down who can repair it. “Only Anna knows how it works”
+
+00:01:37.309 --> 00:01:38.532
+isn’t a process.
+
+00:01:39.285 --> 00:01:41.973
+And that’s it. Two lines at the top.
+
+00:01:42.367 --> 00:01:44.883
+Let it stop, if something’s wrong.
+
+00:01:45.237 --> 00:01:47.654
+And always write a new file.
+
+00:01:47.958 --> 00:01:51.312
+There are three practice cases in the course files.
+
+00:01:51.312 --> 00:01:56.408
+And if somebody at work asks if you can code now, just say, “A little Python.”
+
+00:01:56.408 --> 00:02:00.085
+You don’t have to tell them that you only know two keys.

@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.768
+Lesson two. This is the moment when most people close the laptop, and never
+
+00:00:05.768 --> 00:00:09.651
+come back. The first error. Let’s make one, on purpose.
+
+00:00:10.413 --> 00:00:12.857
+This is the list with our agencies.
+
+00:00:12.857 --> 00:00:16.658
+They sell tickets for us. I want to add up the amounts.
+
+00:00:16.658 --> 00:00:21.750
+I press Shift and Enter. And, wow. It looks like I’ve broken the internet.
+
+00:00:21.750 --> 00:00:25.145
+But there’s a trick. You only read the last line.
+
+00:00:25.145 --> 00:00:28.336
+“Could not convert string to float, 1,023.95.”
+
+00:00:28.336 --> 00:00:30.848
+So it didn’t understand that number.
+
+00:00:30.848 --> 00:00:31.662
+That’s all.
+
+00:00:32.409 --> 00:00:35.961
+So you copy the last line, and you paste it to Claude.
+
+00:00:35.961 --> 00:00:40.805
+That’s what everybody does, also people who’ve done this for twenty years.
+
+00:00:41.127 --> 00:00:44.213
+And on the internet, we’ve found a quick fix.
+
+00:00:44.213 --> 00:00:46.628
+One line, and the red text is gone.
+
+00:00:46.628 --> 00:00:50.386
+Should we take it? Let’s ask what it does to the total.
+
+00:00:50.730 --> 00:00:51.946
+We send it.
+
+00:00:52.243 --> 00:00:55.554
+“This error is good news.” Because Python stopped.
+
+00:00:55.554 --> 00:00:58.280
+It could have been wrong, and very quiet.
+
+00:00:58.552 --> 00:01:02.048
+And that’s exactly what the quick fix does.
+
+00:01:02.048 --> 00:01:06.179
+It doesn’t repair the 49 rows. It throws them away.
+
+00:01:06.179 --> 00:01:09.040
+73,000 dollars, and a clean screen.
+
+00:01:09.430 --> 00:01:13.362
+And there’s one more thing. Three amounts are in brackets.
+
+00:01:13.362 --> 00:01:16.095
+You and I know what that means. A minus.
+
+00:01:16.095 --> 00:01:17.161
+Python doesn’t.
+
+00:01:17.455 --> 00:01:22.435
+And here’s the right way. Take the comma away, and make the brackets a minus.
+
+00:01:23.362 --> 00:01:26.631
+Let’s try both. First, the quick fix.
+
+00:01:26.631 --> 00:01:33.427
+43,902 dollars. No red text. If you didn’t know it better, you’d put that into
+
+00:01:33.427 --> 00:01:34.546
+your report.
+
+00:01:34.851 --> 00:01:39.447
+And now the clean one. 117,249 dollars.
+
+00:01:39.447 --> 00:01:43.699
+And no row is empty. That’s the one.
+
+00:01:44.394 --> 00:01:47.228
+So, if you see red text, take a breath.
+
+00:01:47.228 --> 00:01:48.645
+Read the last line.
+
+00:01:48.947 --> 00:01:51.692
+Paste it, together with your code.
+
+00:01:51.955 --> 00:01:55.664
+And before you take the answer, ask one question.
+
+00:01:55.664 --> 00:02:01.598
+Do I lose any rows? If the AI says, “errors, coerce”, or “drop the empty ones”,
+
+00:02:01.598 --> 00:02:03.008
+look very closely.
+
+00:02:03.898 --> 00:02:06.098
+So. Red text is honest.
+
+00:02:06.431 --> 00:02:09.514
+Quick fixes are quiet, and that’s the problem.
+
+00:02:09.836 --> 00:02:12.531
+Count your rows, before and after.
+
+00:02:12.785 --> 00:02:17.165
+Give it a try. And next, a payment from somebody called J.
+
+00:02:17.165 --> 00:02:18.576
+Brown. Who’s that?

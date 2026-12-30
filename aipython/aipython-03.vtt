@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.347
+Lesson three. Twelve agencies owe us money for November.
+
+00:00:04.347 --> 00:00:07.250
+And there are eleven payments in the bank.
+
+00:00:07.250 --> 00:00:12.447
+So who hasn’t paid? That’s easy. If only people could write their own names.
+
+00:00:13.210 --> 00:00:16.456
+Look at this. In capital letters, with “Limited”
+
+00:00:16.456 --> 00:00:18.908
+at the end, or without the second E.
+
+00:00:18.908 --> 00:00:24.009
+XLOOKUP finds almost nothing here. So Python compares the letters, and gives
+
+00:00:24.009 --> 00:00:27.455
+each pair a score. One means that they’re the same.
+
+00:00:27.455 --> 00:00:31.364
+And it’s very good at that. Even “Blue Whale Travl”, 0.97.
+
+00:00:31.364 --> 00:00:35.273
+So, are we finished? Look at the line with Harbour Towers.
+
+00:00:36.021 --> 00:00:39.083
+We told Claude not to trust the names alone.
+
+00:00:39.083 --> 00:00:40.580
+What else do we have?
+
+00:00:40.898 --> 00:00:43.253
+And we told it what we’re afraid of.
+
+00:00:43.253 --> 00:00:47.009
+A reminder to somebody who’s paid. That’s so embarrassing.
+
+00:00:47.357 --> 00:00:48.573
+We send it.
+
+00:00:48.870 --> 00:00:52.397
+And there it is. Harbour Towers is the hotel.
+
+00:00:52.397 --> 00:00:55.924
+But the letters look more like Harbour Tours.
+
+00:00:55.924 --> 00:00:58.837
+So the score is 0.89, and it’s wrong.
+
+00:00:59.098 --> 00:01:03.591
+So we check the amount, too. If the name and the amount fit, fine.
+
+00:01:03.591 --> 00:01:06.810
+If only one of them does, a person looks at it.
+
+00:01:07.212 --> 00:01:10.476
+And J. Brown? The amount fits Old Port Guides.
+
+00:01:10.476 --> 00:01:13.949
+Perhaps that’s the owner, with a private account.
+
+00:01:14.240 --> 00:01:18.167
+And Riverside Hostel is the only one that hasn’t paid.
+
+00:01:18.587 --> 00:01:21.213
+And it tells us when this doesn’t work.
+
+00:01:21.213 --> 00:01:25.547
+If two agencies owe the same amount, you need the invoice number.
+
+00:01:26.361 --> 00:01:29.727
+Here’s the result. The three at the top are for you.
+
+00:01:29.727 --> 00:01:32.649
+The hostel hasn’t paid. J. Brown, a question.
+
+00:01:32.649 --> 00:01:36.461
+And the hotel, that’s clear now. And the other nine are ok.
+
+00:01:36.461 --> 00:01:40.082
+So you’ve got one phone call, and one friendly reminder.
+
+00:01:40.082 --> 00:01:42.178
+Before, that was half a morning.
+
+00:01:42.924 --> 00:01:45.418
+And please, always make three groups.
+
+00:01:45.418 --> 00:01:46.994
+The ones that are sure.
+
+00:01:47.302 --> 00:01:49.764
+The ones where a person has to look.
+
+00:01:49.764 --> 00:01:54.023
+That’s the most important group. If it’s empty, don’t be proud.
+
+00:01:54.023 --> 00:01:54.822
+Be careful.
+
+00:01:55.097 --> 00:01:57.597
+And the ones that you haven’t found.
+
+00:01:57.597 --> 00:01:59.422
+Ask first, and then write.
+
+00:02:00.318 --> 00:02:03.408
+Let’s recap. Letters alone aren’t proof.
+
+00:02:03.758 --> 00:02:05.415
+Check a second thing.
+
+00:02:05.727 --> 00:02:08.585
+And leave the strange ones for a person.
+
+00:02:08.847 --> 00:02:12.906
+Your turn now. And next, we look into the future.
+
+00:02:12.906 --> 00:02:14.043
+10,000 times.

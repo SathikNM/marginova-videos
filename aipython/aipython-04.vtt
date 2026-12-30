@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.893
+Lesson four. The owner has a plan for next year.
+
+00:00:03.893 --> 00:00:07.564
+50,000 dollars of profit. It’s a nice, clean number.
+
+00:00:07.564 --> 00:00:11.235
+And it’s the one number that we’ll probably not see.
+
+00:00:11.996 --> 00:00:16.201
+Because sales go up and down. Fuel can get very expensive.
+
+00:00:16.201 --> 00:00:20.621
+And sometimes, there’s a storm, and the ferries stay at home.
+
+00:00:20.621 --> 00:00:23.330
+In Excel, you’d make three scenarios.
+
+00:00:23.330 --> 00:00:26.965
+Good, normal, and bad. In Python, you make 10,000.
+
+00:00:26.965 --> 00:00:28.391
+It’s the same work.
+
+00:00:29.134 --> 00:00:33.113
+So we give Claude the plan, and how far each number can move.
+
+00:00:33.113 --> 00:00:37.606
+We don’t ask, “What will happen?” We ask, how often do we lose money?
+
+00:00:37.928 --> 00:00:40.634
+And we ask what’s wrong with this method.
+
+00:00:40.634 --> 00:00:44.307
+A good answer has a weak spot, and we’d like to know it.
+
+00:00:44.655 --> 00:00:45.871
+We send it.
+
+00:00:46.168 --> 00:00:49.865
+37 of 100 years. More than one in three!
+
+00:00:49.865 --> 00:00:52.842
+And the plan looked so friendly.
+
+00:00:53.088 --> 00:00:58.022
+And here’s why. Fuel can go up a lot, but it can only go down a little.
+
+00:00:58.022 --> 00:01:00.078
+The bad surprises are bigger.
+
+00:01:00.478 --> 00:01:03.682
+It’s just rolling the dice, 10,000 times.
+
+00:01:03.682 --> 00:01:05.208
+And then it counts.
+
+00:01:05.492 --> 00:01:10.540
+And that’s the weak spot. In a year with many storms, you also sell fewer
+
+00:01:10.540 --> 00:01:14.019
+tickets. So the bad years are probably even worse.
+
+00:01:14.441 --> 00:01:17.137
+And that’s the question for the owner.
+
+00:01:17.137 --> 00:01:22.321
+Can we live with minus 85,000? Then talk to the bank now, while the sun is
+
+00:01:22.321 --> 00:01:22.944
+shining.
+
+00:01:23.755 --> 00:01:28.913
+Let’s run it. The three lines in the middle are our three questions.
+
+00:01:28.913 --> 00:01:33.997
+Sales, fuel, and storms. And it takes, well, it’s finished already.
+
+00:01:33.997 --> 00:01:34.819
+37 of 100.
+
+00:01:35.074 --> 00:01:39.455
+And one more cell, for a picture. Blue is profit, and red is a loss.
+
+00:01:39.455 --> 00:01:42.058
+You don’t need to explain any maths now.
+
+00:01:42.058 --> 00:01:45.804
+Show this picture to the owner, and be quiet for a moment.
+
+00:01:46.598 --> 00:01:49.449
+So. Say how far each number can move.
+
+00:01:49.716 --> 00:01:51.487
+Count the bad years.
+
+00:01:51.870 --> 00:01:57.094
+And think about your ranges. The computer believes everything that you tell it.
+
+00:01:57.454 --> 00:02:02.950
+Try it with your own plan. And in the last lesson, we build a report that says
+
+00:02:02.950 --> 00:02:03.367
+“no”.

@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.545
+Hi, and welcome. If you hear “Python”, do you think of people in dark rooms,
+
+00:00:05.545 --> 00:00:08.625
+with green letters on the screen? Forget that.
+
+00:00:08.625 --> 00:00:11.246
+You’ll copy, paste, and press two keys.
+
+00:00:11.246 --> 00:00:11.967
+That’s it.
+
+00:00:12.249 --> 00:00:15.717
+The AI writes the code. And you do what you’re good at.
+
+00:00:15.717 --> 00:00:19.061
+You ask the right question, and you check the number.
+
+00:00:19.815 --> 00:00:23.081
+And I love Excel. For most things, stay there.
+
+00:00:23.081 --> 00:00:26.555
+But there are three jobs that Excel doesn’t like.
+
+00:00:26.555 --> 00:00:27.667
+Very many rows.
+
+00:00:27.983 --> 00:00:31.198
+Names that are almost the same, but not quite.
+
+00:00:31.541 --> 00:00:34.090
+And the same work, again and again.
+
+00:00:34.090 --> 00:00:36.001
+That’s where Python helps.
+
+00:00:36.818 --> 00:00:39.268
+This is Tidewater. They run ferries.
+
+00:00:39.268 --> 00:00:43.375
+We tell Claude who we are, and that we’ve never written code.
+
+00:00:43.375 --> 00:00:46.025
+Then it explains things in another way.
+
+00:00:46.295 --> 00:00:49.349
+And we ask for each line. We don’t want magic.
+
+00:00:49.349 --> 00:00:51.038
+We want to understand it.
+
+00:00:51.443 --> 00:00:52.659
+We send it.
+
+00:00:52.918 --> 00:00:55.625
+And there’s our code. Five lines.
+
+00:00:56.037 --> 00:00:59.206
+And a table, in simple words. Open the file.
+
+00:00:59.206 --> 00:01:03.785
+Count the rows. Add up the column. You know all of that already.
+
+00:01:04.105 --> 00:01:06.438
+And here’s the number for our check.
+
+00:01:06.703 --> 00:01:10.772
+And can we break anything? No. It only reads the file.
+
+00:01:10.772 --> 00:01:11.511
+So relax.
+
+00:01:12.296 --> 00:01:17.098
+So this is a notebook. It has empty boxes, and they’re called cells.
+
+00:01:17.098 --> 00:01:19.673
+I paste the code into the first one.
+
+00:01:19.945 --> 00:01:23.972
+And now I press Shift and Enter. That’s all.
+
+00:01:23.972 --> 00:01:27.463
+56,000 tickets, and 1,079,000 dollars.
+
+00:01:27.463 --> 00:01:31.938
+It took less time than opening the file in Excel.
+
+00:01:32.315 --> 00:01:37.017
+And the second one. A row for each month, and a column for each route.
+
+00:01:37.017 --> 00:01:41.057
+It’s a pivot table. In summer, the Island route is the star.
+
+00:01:41.908 --> 00:01:44.650
+Quick recap. Say that you’re new to this.
+
+00:01:44.971 --> 00:01:48.007
+Paste the code, and press Shift and Enter.
+
+00:01:48.269 --> 00:01:50.034
+And check one number.
+
+00:01:50.311 --> 00:01:52.991
+Your turn. And next, we get red text.
+
+00:01:52.991 --> 00:01:55.883
+Lots of it. And we’ll be happy about it.
