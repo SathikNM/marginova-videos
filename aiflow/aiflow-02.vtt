@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:06.238
+Lesson two. Here’s the rule. Up to 1,000 dollars, the team lead says yes.
+
+00:00:06.238 --> 00:00:09.573
+Up to 5,000, finance. Above that, the CEO.
+
+00:00:09.573 --> 00:00:12.598
+And nobody approves their own request.
+
+00:00:12.598 --> 00:00:15.467
+Four sentences. What could go wrong?
+
+00:00:16.219 --> 00:00:19.644
+This is the first version. You can build it by hand.
+
+00:00:19.644 --> 00:00:24.684
+Or you describe it to Copilot in Power Automate, in one or two sentences, and
+
+00:00:24.684 --> 00:00:29.013
+it puts the steps together. That takes a minute, and it looks very
+
+00:00:29.013 --> 00:00:32.761
+professional. So before we’re proud of it, let’s test it.
+
+00:00:33.512 --> 00:00:37.847
+Ten tests. And here’s what should happen, and what the flow does.
+
+00:00:37.847 --> 00:00:40.343
+The formula works just like the flow.
+
+00:00:40.343 --> 00:00:41.591
+Are they the same?
+
+00:00:41.912 --> 00:00:47.614
+Five are wrong. Exactly 1,000 dollars goes to finance, and it should go to the
+
+00:00:47.614 --> 00:00:50.790
+lead. And here, somebody forgot the amount.
+
+00:00:50.790 --> 00:00:54.327
+No problem, says the flow. Approved by the lead.
+
+00:00:54.666 --> 00:00:59.111
+And look at Tom. He asks for 800 dollars, and he’s the lead.
+
+00:00:59.111 --> 00:01:02.900
+So he asks himself. And I think that he’ll say yes.
+
+00:01:02.900 --> 00:01:06.253
+And the last one was typed in the German way.
+
+00:01:06.253 --> 00:01:08.147
+That one goes to the CEO.
+
+00:01:08.961 --> 00:01:11.596
+So Claude gets the tests, and the rule.
+
+00:01:11.596 --> 00:01:14.560
+We want the rules again, in the right order.
+
+00:01:14.560 --> 00:01:19.369
+The order is important, because a flow stops at the first one that fits.
+
+00:01:19.640 --> 00:01:21.832
+And what have we forgotten to say?
+
+00:01:22.239 --> 00:01:23.455
+We send it.
+
+00:01:23.715 --> 00:01:27.151
+“The flow does what you wrote, and not what you meant.”
+
+00:01:27.151 --> 00:01:28.870
+I’d like that on a T-shirt.
+
+00:01:29.299 --> 00:01:33.353
+Here’s the new order. First, is there a real amount at all?
+
+00:01:33.353 --> 00:01:36.664
+Then the largest ones. And then everything else.
+
+00:01:36.989 --> 00:01:41.394
+And this is the text for Copilot. In English, and very exact.
+
+00:01:41.394 --> 00:01:42.603
+You can copy it.
+
+00:01:42.860 --> 00:01:45.882
+And here’s what the rule doesn’t say.
+
+00:01:45.882 --> 00:01:51.369
+Somebody needs 1,800 dollars, and sends two requests, with 900 each.
+
+00:01:51.369 --> 00:01:53.994
+Clever. And not allowed, I hope.
+
+00:01:54.288 --> 00:01:57.577
+And if the lead’s on holiday, the flow waits.
+
+00:01:57.577 --> 00:02:02.727
+After 30 days, it gives up. So you need somebody else, who can say yes.
+
+00:02:03.479 --> 00:02:07.300
+And that’s version two. A thousand goes to the lead.
+
+00:02:07.300 --> 00:02:11.122
+The empty one goes back. And Tom has to ask finance.
+
+00:02:11.122 --> 00:02:13.791
+Zero mistakes. Now you can build it.
+
+00:02:14.682 --> 00:02:18.904
+So. Test the edges. Exactly at the limit, and one more.
+
+00:02:19.254 --> 00:02:21.935
+Test nonsense. People will type it.
+
+00:02:22.249 --> 00:02:24.457
+And test who’s asking whom.
+
+00:02:24.710 --> 00:02:29.425
+Try it yourself. And next, we let an AI read our e-mails.
+
+00:02:29.425 --> 00:02:31.620
+And one e-mail talks back.

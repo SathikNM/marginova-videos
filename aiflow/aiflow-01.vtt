@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.616
+Hi, and welcome. How many times did you copy something from an e-mail into
+
+00:00:05.616 --> 00:00:10.119
+Excel this week? If your answer’s a sigh, this course is for you.
+
+00:00:10.398 --> 00:00:13.235
+Power Automate is a tool from Microsoft.
+
+00:00:13.235 --> 00:00:16.210
+You tell it, “When this happens, do that.”
+
+00:00:16.210 --> 00:00:19.463
+And it does it. At night, too. It never sighs.
+
+00:00:20.209 --> 00:00:23.906
+A flow is just a sentence. When something happens.
+
+00:00:23.906 --> 00:00:26.733
+For example, somebody fills in a form.
+
+00:00:27.046 --> 00:00:30.714
+If something is true. More than 1,000 dollars?
+
+00:00:31.048 --> 00:00:34.562
+Then do something. Ask finance, and write it down.
+
+00:00:34.562 --> 00:00:36.491
+When, if, then. That’s all.
+
+00:00:37.310 --> 00:00:42.818
+This is Cedar and Stone. They make furniture, and three people do the finance
+
+00:00:42.818 --> 00:00:46.278
+work. Here are seven tasks that they don’t like.
+
+00:00:46.278 --> 00:00:51.645
+So how many hours a month is that? Minutes, times how often, divided by 60.
+
+00:00:51.911 --> 00:00:55.158
+We think that a flow can take over 80% of it.
+
+00:00:55.158 --> 00:00:59.252
+Not everything. A person still looks at the strange ones.
+
+00:00:59.651 --> 00:01:04.651
+And then, how long until we’ve got the time back that we need to build it?
+
+00:01:04.651 --> 00:01:07.318
+The purchase requests, two weeks or so.
+
+00:01:07.318 --> 00:01:09.185
+A new supplier? Ten months.
+
+00:01:09.963 --> 00:01:14.994
+We’ve got the numbers. But we also ask, what happens if the flow is wrong?
+
+00:01:15.417 --> 00:01:18.469
+And what should we know, before we build anything?
+
+00:01:18.802 --> 00:01:19.967
+We send it.
+
+00:01:20.198 --> 00:01:24.126
+Start with the purchase requests. They’re not the biggest one.
+
+00:01:24.126 --> 00:01:25.560
+But the rule is clear.
+
+00:01:25.870 --> 00:01:30.074
+And two of them, please don’t. A new supplier needs judgement.
+
+00:01:30.074 --> 00:01:33.745
+Somebody has to call them, and check the bank account.
+
+00:01:33.745 --> 00:01:36.615
+A flow would only make the mistake faster.
+
+00:01:36.891 --> 00:01:40.302
+And look at this question. “Is the rule written down?”
+
+00:01:40.302 --> 00:01:42.845
+Try it. Ask two colleagues for the rule.
+
+00:01:42.845 --> 00:01:45.574
+If you get three answers, you’re not ready.
+
+00:01:45.978 --> 00:01:50.722
+And the 80% is a guess. So count again after a month.
+
+00:01:51.552 --> 00:01:55.430
+Quick recap. Start with something that’s often, and boring.
+
+00:01:55.753 --> 00:01:57.404
+Write the rule down.
+
+00:01:57.657 --> 00:02:00.232
+And leave the judgement to people.
+
+00:02:00.516 --> 00:02:03.531
+Your turn. And next, we build an approval.
+
+00:02:03.531 --> 00:02:07.528
+It’s a very simple rule. And we get it wrong five times.
