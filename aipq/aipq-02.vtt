@@ -1,0 +1,136 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.226
+Lesson two. All months in one table.
+
+00:00:03.226 --> 00:00:05.952
+In Excel, there’s a button for that.
+
+00:00:05.952 --> 00:00:09.488
+Data, Get data, From folder. And then, Combine.
+
+00:00:09.762 --> 00:00:14.709
+It takes the first file as an example, and does the same with all the others.
+
+00:00:14.709 --> 00:00:17.246
+It’s wonderful. And a bit too friendly.
+
+00:00:17.246 --> 00:00:18.007
+You’ll see.
+
+00:00:18.759 --> 00:00:22.572
+So we’ve pressed the button, and there was no error.
+
+00:00:22.572 --> 00:00:26.242
+We’ve got 112 rows, and about two million dollars.
+
+00:00:26.242 --> 00:00:27.897
+Nice. But is it right?
+
+00:00:28.212 --> 00:00:32.341
+It’s 57,000 dollars too high. That’s not even 3%.
+
+00:00:32.341 --> 00:00:36.966
+Many people would say, “close enough”, and go to lunch.
+
+00:00:37.296 --> 00:00:40.963
+We don’t. The last line of each file has the total.
+
+00:00:40.963 --> 00:00:43.572
+So let’s compare them, file by file.
+
+00:00:43.899 --> 00:00:49.547
+And look. April is zero! We’ve lost a whole month, the second best of the year.
+
+00:00:49.547 --> 00:00:50.959
+And nobody told us.
+
+00:00:51.226 --> 00:00:55.689
+And May is there twice. Somebody made a copy, just to be safe.
+
+00:00:55.689 --> 00:00:56.822
+We all do that.
+
+00:00:57.717 --> 00:01:01.632
+Let’s ask Claude. Is it one problem, or more than one?
+
+00:01:01.921 --> 00:01:04.234
+And what do I have to ask a person?
+
+00:01:04.234 --> 00:01:06.805
+Not everything is a technical question.
+
+00:01:07.232 --> 00:01:08.411
+We send it.
+
+00:01:08.704 --> 00:01:15.226
+Two problems. One takes 420,000 away, and the other one adds 477,000.
+
+00:01:15.226 --> 00:01:20.445
+They almost hide each other. That’s the dangerous kind.
+
+00:01:20.680 --> 00:01:23.261
+In April, the column has another name.
+
+00:01:23.261 --> 00:01:28.424
+“Net amount”. So from now on, we take the third column, whatever it’s called.
+
+00:01:28.731 --> 00:01:31.431
+And we leave out all files with “copy”
+
+00:01:31.431 --> 00:01:32.331
+in the name.
+
+00:01:32.603 --> 00:01:35.328
+But first, ask. Why is it called “net”
+
+00:01:35.328 --> 00:01:40.010
+now? Is the tax missing? I’d call the person who makes the export.
+
+00:01:40.904 --> 00:01:45.296
+So here are three rules. The folder is only for exports.
+
+00:01:45.296 --> 00:01:49.611
+No copies, no notes, and no file called “final, final”.
+
+00:01:49.959 --> 00:01:52.492
+Each file has the month in its name.
+
+00:01:52.492 --> 00:01:54.614
+The query reads it from there.
+
+00:01:54.933 --> 00:01:59.401
+And never change a file by hand. If it’s wrong, ask for a new one.
+
+00:01:59.401 --> 00:02:02.268
+Otherwise, you’ll never know what you did.
+
+00:02:03.014 --> 00:02:06.075
+Here’s the result, after we’ve fixed both.
+
+00:02:06.075 --> 00:02:09.137
+One row for each month, shop and category.
+
+00:02:09.137 --> 00:02:10.704
+April is there again.
+
+00:02:10.990 --> 00:02:16.486
+And it ends at row 100. 96 rows, under four lines of title.
+
+00:02:16.486 --> 00:02:18.226
+Just like we said.
+
+00:02:19.021 --> 00:02:21.366
+So. No error isn’t proof.
+
+00:02:21.701 --> 00:02:24.750
+Check each file against its own total.
+
+00:02:25.046 --> 00:02:28.082
+And if it’s almost right, look even closer.
+
+00:02:28.459 --> 00:02:31.468
+Try it with the folder. And next, the budget.
+
+00:02:31.468 --> 00:02:34.542
+It has the right numbers, and the wrong shape.

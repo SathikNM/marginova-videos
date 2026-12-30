@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.943
+Lesson three. We’ve got clean sales.
+
+00:00:02.943 --> 00:00:05.849
+Now the boss wants to know, “Is that good?”
+
+00:00:05.849 --> 00:00:07.368
+So we need the budget.
+
+00:00:08.132 --> 00:00:12.568
+And here it is. January, February, March, one next to the other.
+
+00:00:12.568 --> 00:00:15.571
+Very nice to read. And useless for a query.
+
+00:00:15.571 --> 00:00:18.096
+Because the month isn’t in a column.
+
+00:00:18.096 --> 00:00:19.188
+It’s in twelve.
+
+00:00:19.454 --> 00:00:23.159
+And look at the shops. Harbour is in capital letters.
+
+00:00:23.159 --> 00:00:25.766
+Somebody was angry, or it was Friday.
+
+00:00:26.571 --> 00:00:30.033
+There’s one step for that, and it’s my favourite.
+
+00:00:30.033 --> 00:00:32.803
+It’s called unpivot. The table is wide.
+
+00:00:33.145 --> 00:00:36.571
+And you make it long. Each month gets its own row.
+
+00:00:36.571 --> 00:00:41.677
+You mark the two columns that should stay, right click, and choose “Unpivot
+
+00:00:41.677 --> 00:00:45.708
+other columns”. Do it once by hand, just for the joy of it.
+
+00:00:46.528 --> 00:00:51.461
+Now, will the names fit? Excel doesn’t care about capital letters.
+
+00:00:51.461 --> 00:00:54.112
+Power Query does. So we take EXACT.
+
+00:00:54.375 --> 00:00:56.754
+Two shops don’t fit. Harbour, sure.
+
+00:00:56.754 --> 00:00:59.597
+But Westgate? It looks the same. It isn’t.
+
+00:00:59.597 --> 00:01:04.754
+There’s a space at the end. You can look at it all day, and you won’t see it.
+
+00:01:05.157 --> 00:01:09.879
+Trim takes the space away, and Proper writes the capital letters.
+
+00:01:09.879 --> 00:01:11.525
+And now, they all fit.
+
+00:01:12.299 --> 00:01:15.847
+The same for Claude. The long table, and the names.
+
+00:01:16.270 --> 00:01:21.064
+And which join? That’s the question that costs money, if you get it wrong.
+
+00:01:21.392 --> 00:01:22.557
+We send it.
+
+00:01:22.788 --> 00:01:26.541
+There’s our unpivot. 192 rows.
+
+00:01:26.793 --> 00:01:28.768
+It’s found the space, too.
+
+00:01:29.036 --> 00:01:33.675
+And the join. Left outer. Keep all sales, and look for the budget.
+
+00:01:33.675 --> 00:01:37.898
+With an inner join, a sale without a budget just disappears.
+
+00:01:37.898 --> 00:01:39.214
+Without a goodbye.
+
+00:01:39.612 --> 00:01:44.563
+And then, something for the boss. Hillside, 54,000 dollars below.
+
+00:01:44.563 --> 00:01:46.064
+It’s the furniture.
+
+00:01:46.905 --> 00:01:51.397
+Let’s check that. All shops together, minus 2.5%.
+
+00:01:51.397 --> 00:01:55.261
+Three are fine, and Hillside is 15% below.
+
+00:01:55.559 --> 00:01:58.391
+And it’s only the furniture. Minus 39%.
+
+00:01:58.391 --> 00:02:01.577
+Now you’ve got a real question for the shop.
+
+00:02:01.577 --> 00:02:04.409
+And you found it because the names fit.
+
+00:02:05.152 --> 00:02:08.115
+Let’s recap. Make it long, not wide.
+
+00:02:08.392 --> 00:02:10.947
+Clean the names, on both sides.
+
+00:02:11.265 --> 00:02:14.791
+And take a left join, so that you don’t lose anything.
+
+00:02:15.152 --> 00:02:20.350
+Your turn now. And in the next lesson, a query steals five things from the
+
+00:02:20.350 --> 00:02:20.766
+café.

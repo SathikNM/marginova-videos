@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.837
+Hi, and welcome. Let me guess. Each month, you open the same export, delete the
+
+00:00:05.837 --> 00:00:08.840
+same three lines, and copy the same numbers.
+
+00:00:08.840 --> 00:00:12.576
+And each month you think, “There must be a better way.”
+
+00:00:12.857 --> 00:00:18.302
+There is. It’s inside your Excel already, it’s called Power Query, and Claude
+
+00:00:18.302 --> 00:00:20.676
+speaks its language. Let’s do it.
+
+00:00:21.422 --> 00:00:25.983
+This is Fernwood. Four garden centres, and one export for January.
+
+00:00:25.983 --> 00:00:29.047
+There’s a title on top, and that isn’t data.
+
+00:00:29.047 --> 00:00:32.724
+And the shop is only there once, and then it’s empty.
+
+00:00:33.041 --> 00:00:38.146
+And what happens, if you just add up the column?
+
+00:00:38.146 --> 00:00:43.460
+482,000 dollars. Without the totals, it’s 161,000.
+
+00:00:43.768 --> 00:00:48.782
+That’s three times too much. Because each dollar is there as a sale, in the
+
+00:00:48.782 --> 00:00:52.147
+total of the shop, and in the total of everything.
+
+00:00:52.147 --> 00:00:53.070
+What a month!
+
+00:00:53.892 --> 00:00:58.643
+We give Claude one file. And first, we ask what makes it difficult.
+
+00:00:58.643 --> 00:01:03.044
+If it sees the same problems as we do, we’re on the right way.
+
+00:01:03.311 --> 00:01:06.762
+And we ask how many rows and dollars we should get.
+
+00:01:06.762 --> 00:01:08.223
+Then we can check it.
+
+00:01:08.626 --> 00:01:09.842
+We send it.
+
+00:01:10.101 --> 00:01:15.421
+Four problems. The title, the empty shops, the totals, and numbers that are
+
+00:01:15.421 --> 00:01:16.472
+really a text.
+
+00:01:16.892 --> 00:01:19.644
+And this is the query. It looks scary.
+
+00:01:19.644 --> 00:01:22.397
+But read the names. No title. Headers.
+
+00:01:22.397 --> 00:01:27.268
+Fill shop. No totals. That’s just your Monday morning, written down.
+
+00:01:27.590 --> 00:01:30.133
+And here’s the step that people forget.
+
+00:01:30.133 --> 00:01:32.550
+For Power Query, empty isn’t nothing.
+
+00:01:32.550 --> 00:01:34.330
+Philosophers would love it.
+
+00:01:34.596 --> 00:01:41.744
+16 rows, and 160,764 dollars. That’s our number.
+
+00:01:42.456 --> 00:01:45.967
+You open a blank query, and then the Advanced Editor.
+
+00:01:45.967 --> 00:01:49.869
+You paste the text, and on the right, you’ll see each step.
+
+00:01:50.145 --> 00:01:54.248
+You can click on a step, and you see the table at that moment.
+
+00:01:54.248 --> 00:01:56.268
+Here, each row knows its shop.
+
+00:01:56.670 --> 00:01:59.609
+And the file itself? It stays as it was.
+
+00:01:59.609 --> 00:02:03.838
+Power Query never changes it. So you can’t break anything.
+
+00:02:03.838 --> 00:02:05.415
+That’s the best part.
+
+00:02:06.260 --> 00:02:09.179
+Quick recap. First, look at the file.
+
+00:02:09.179 --> 00:02:11.176
+Titles, gaps, and totals.
+
+00:02:11.487 --> 00:02:14.162
+Ask for a number that you can check.
+
+00:02:14.421 --> 00:02:16.904
+And read the names of the steps.
+
+00:02:17.186 --> 00:02:20.709
+Your turn. And next, we take all six months together.
+
+00:02:20.709 --> 00:02:23.123
+There are seven files in the folder.
+
+00:02:23.123 --> 00:02:24.493
+You see the problem.

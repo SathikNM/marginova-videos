@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.801
+Last lesson. It’s August, and there’s a new file.
+
+00:00:03.801 --> 00:00:07.168
+You put it into the folder, and you press Refresh.
+
+00:00:07.168 --> 00:00:10.271
+One second. Last month, that took you an hour.
+
+00:00:10.553 --> 00:00:13.042
+So, are we finished? Almost.
+
+00:00:13.771 --> 00:00:17.131
+Here’s July. We look up the budget for each row.
+
+00:00:17.131 --> 00:00:20.217
+For each shop, each category, and the month.
+
+00:00:20.217 --> 00:00:22.411
+And then, we add up both sides.
+
+00:00:22.729 --> 00:00:28.938
+Sales, 387,000. Budget, 332,500. That’s 16% more!
+
+00:00:28.938 --> 00:00:35.397
+Somebody’s already writing the e-mail to the owner.
+
+00:00:35.685 --> 00:00:38.882
+Wait a second. Did each row find a budget?
+
+00:00:38.882 --> 00:00:39.700
+Let’s ask.
+
+00:00:40.024 --> 00:00:43.670
+Five didn’t. There’s a new shop, called Lakeside.
+
+00:00:43.670 --> 00:00:46.514
+And down here, Westgate, and its café.
+
+00:00:47.260 --> 00:00:50.685
+We ask Claude the simple question. Is that true?
+
+00:00:51.085 --> 00:00:54.739
+And how do I see it next time, before my boss does?
+
+00:00:55.029 --> 00:00:56.208
+We send it.
+
+00:00:56.600 --> 00:00:59.255
+Lakeside is new, so it has no budget.
+
+00:00:59.255 --> 00:01:02.469
+And Westgate has a new till. It writes “Cafe”
+
+00:01:02.469 --> 00:01:07.709
+without the accent. One little line on the E, and 8,000 dollars don’t find
+
+00:01:07.709 --> 00:01:08.687
+their budget.
+
+00:01:09.009 --> 00:01:13.895
+And that’s the fair comparison. The old shops, with everything.
+
+00:01:13.895 --> 00:01:17.178
+They’re not 16% above. They’re 2.5% below.
+
+00:01:17.178 --> 00:01:19.621
+That’s a very different e-mail!
+
+00:01:19.874 --> 00:01:22.798
+And it doesn’t invent a budget for Lakeside.
+
+00:01:22.798 --> 00:01:24.877
+That’s a decision for a person.
+
+00:01:25.185 --> 00:01:28.098
+And now, the best join of all. Left anti.
+
+00:01:28.098 --> 00:01:31.566
+It shows only the rows that didn’t find anything.
+
+00:01:31.566 --> 00:01:34.271
+Each month, that list should be empty.
+
+00:01:34.542 --> 00:01:39.779
+And it can’t see our Excel. So we look at the last line of the file, as always.
+
+00:01:40.678 --> 00:01:45.213
+So here’s your new routine. The file goes into the folder.
+
+00:01:45.561 --> 00:01:47.167
+You press Refresh.
+
+00:01:47.470 --> 00:01:51.158
+Then you look at two lists. Does each file fit its total?
+
+00:01:51.158 --> 00:01:53.574
+And is there a sale without a budget?
+
+00:01:53.842 --> 00:01:56.304
+And only then, you read the result.
+
+00:01:56.304 --> 00:02:00.065
+You’ve got the time for it now. And that was the idea.
+
+00:02:00.838 --> 00:02:04.378
+And if you’ve got Copilot in Excel, you can ask there.
+
+00:02:04.378 --> 00:02:07.275
+“Get the data from this file, and clean it.”
+
+00:02:07.275 --> 00:02:10.365
+It writes a real query, right in your workbook.
+
+00:02:10.698 --> 00:02:14.213
+It’s the same rule. Open the steps, and read them.
+
+00:02:14.213 --> 00:02:17.177
+And the good thing is, a query is a query.
+
+00:02:17.177 --> 00:02:20.899
+Your colleagues can refresh it, even without Copilot.
+
+00:02:21.748 --> 00:02:24.675
+And that’s it. Refresh, and then check.
+
+00:02:24.976 --> 00:02:26.741
+Two lists, one minute.
+
+00:02:27.111 --> 00:02:30.563
+And the questions about the business go to people.
+
+00:02:30.919 --> 00:02:34.326
+There are three practice cases in the course files.
+
+00:02:34.326 --> 00:02:39.503
+And if somebody asks what you do with the hour that you’ve saved, tell them it
+
+00:02:39.503 --> 00:02:43.303
+went to the café. Three coffees, at six minutes past one.
+
+00:02:43.303 --> 00:02:45.400
+And yes, all of them were real.
