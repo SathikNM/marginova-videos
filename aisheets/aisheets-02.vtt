@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:06.020
+Lesson two. The company card. 24 payments, and each one has a name that only a
+
+00:00:06.020 --> 00:00:09.863
+bank could love. You need to put them into categories.
+
+00:00:09.863 --> 00:00:14.754
+That’s boring work. And it’s exactly what the AI function is good at.
+
+00:00:15.515 --> 00:00:20.637
+It looks like any other formula. Equals AI, then your question, and then the
+
+00:00:20.637 --> 00:00:25.893
+cell. You copy it down, you click on “Generate and insert”, and it answers for
+
+00:00:25.893 --> 00:00:29.618
+each row. So let’s ask, “What kind of expense is this?”
+
+00:00:30.367 --> 00:00:34.460
+These answers are from Claude, one cell after the other.
+
+00:00:34.460 --> 00:00:37.908
+And they’re not wrong. An airline is “Airfare”.
+
+00:00:37.908 --> 00:00:41.714
+A train is “Train tickets”. But I can’t add that up!
+
+00:00:41.714 --> 00:00:44.012
+It’s 23 names, for 24 payments.
+
+00:00:44.327 --> 00:00:48.218
+So next to it, that’s the same question, but with a list.
+
+00:00:48.218 --> 00:00:52.110
+Now a flight is “Travel”, and the train is “Travel”, too.
+
+00:00:52.454 --> 00:00:55.209
+And some cells say, “Unclear”. That’s good!
+
+00:00:55.209 --> 00:00:57.150
+That’s where you have to look.
+
+00:00:57.975 --> 00:01:00.908
+How do we get there? We ask for a better prompt.
+
+00:01:00.908 --> 00:01:03.721
+And we ask what it should do if it isn’t sure.
+
+00:01:03.721 --> 00:01:05.696
+If you don’t say it, it guesses.
+
+00:01:05.973 --> 00:01:09.302
+And we ask what we need to know, before we trust it.
+
+00:01:09.709 --> 00:01:10.925
+We send it.
+
+00:01:11.184 --> 00:01:14.625
+The list is in the prompt. And at the end, “Unclear”.
+
+00:01:14.625 --> 00:01:16.982
+You can copy that for your own work.
+
+00:01:17.409 --> 00:01:20.708
+And the rules. It only sees the cell that you give it.
+
+00:01:20.708 --> 00:01:25.027
+It doesn’t know your company, and it doesn’t see the rest of the sheet.
+
+00:01:25.359 --> 00:01:28.751
+And if the text changes, the old answer stays there.
+
+00:01:28.751 --> 00:01:30.864
+You have to refresh it yourself.
+
+00:01:31.129 --> 00:01:36.383
+What do we check? The unclear ones, the biggest ones, and one of each kind.
+
+00:01:36.383 --> 00:01:39.149
+That’s about ten cells, and not all 24.
+
+00:01:39.452 --> 00:01:42.446
+And look at this one. PayPal, J Thompson.
+
+00:01:42.446 --> 00:01:45.369
+That’s a person. A freelancer, probably.
+
+00:01:45.369 --> 00:01:48.719
+And for a freelancer, you may need a tax form.
+
+00:01:48.719 --> 00:01:51.357
+So this isn’t only about a category.
+
+00:01:52.109 --> 00:01:56.347
+So here’s where it’s good. Sorting, shortening, translating.
+
+00:01:56.347 --> 00:01:57.945
+Everything with words.
+
+00:01:58.343 --> 00:02:02.671
+And numbers? No. Never. And in the next lesson, you’ll see why.
+
+00:02:03.520 --> 00:02:06.503
+So. Give it a list, and ask for one word.
+
+00:02:06.819 --> 00:02:08.890
+Let it say “Unclear”.
+
+00:02:09.127 --> 00:02:10.916
+And check about ten.
+
+00:02:11.188 --> 00:02:16.833
+Try it with your own card. And in the next lesson, we add up 12,000 dollars,
+
+00:02:16.833 --> 00:02:18.080
+and we get zero.
