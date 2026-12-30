@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.448
+Lesson two. It’s the 9th of December.
+
+00:00:03.448 --> 00:00:07.483
+Until the 11th, our sales have to be on the portal.
+
+00:00:07.483 --> 00:00:10.587
+That’s the return with the name GSTR-1.
+
+00:00:10.857 --> 00:00:13.520
+And then, all our customers can see them.
+
+00:00:13.520 --> 00:00:14.852
+So let’s look first.
+
+00:00:15.604 --> 00:00:18.524
+Thirteen invoices, 5.8 lakh rupees.
+
+00:00:18.524 --> 00:00:22.174
+And each product has a number, the HSN code.
+
+00:00:22.174 --> 00:00:25.581
+With that, Excel can find the right rate.
+
+00:00:25.885 --> 00:00:29.593
+So I look up the code in our list, and copy it down.
+
+00:00:29.593 --> 00:00:33.162
+Then I ask, is it the same rate as on the invoice?
+
+00:00:33.162 --> 00:00:35.051
+If not, it writes, “look”.
+
+00:00:35.394 --> 00:00:40.150
+One. The mugs for Kaveri Books. 12%, and it should be five.
+
+00:00:40.150 --> 00:00:42.529
+Somebody has an old template.
+
+00:00:43.336 --> 00:00:50.046
+And now the kind of tax. If the customer’s in state 33, that’s Tamil Nadu, like
+
+00:00:50.046 --> 00:00:52.478
+us. Everything else is IGST.
+
+00:00:52.731 --> 00:00:57.135
+And does the invoice say the same? Cochin Crafts doesn’t.
+
+00:00:57.135 --> 00:01:00.628
+They’re in Kerala, but we took CGST and SGST.
+
+00:01:00.628 --> 00:01:03.589
+The same amount, but in the wrong box.
+
+00:01:04.480 --> 00:01:08.195
+Excel has compared numbers. But who reads the text?
+
+00:01:08.195 --> 00:01:09.981
+That’s a job for Claude.
+
+00:01:10.270 --> 00:01:13.647
+It only looks. We make the changes ourselves.
+
+00:01:14.065 --> 00:01:15.244
+We send it.
+
+00:01:15.537 --> 00:01:17.946
+Oh, that’s a good one. The gift box.
+
+00:01:17.946 --> 00:01:20.550
+There’s chocolate in it, and a speaker.
+
+00:01:20.550 --> 00:01:21.853
+One box, one price.
+
+00:01:22.116 --> 00:01:26.115
+And then the highest rate counts, for the whole box.
+
+00:01:26.115 --> 00:01:29.812
+So it’s 18%, and not five. That’s 11,700 rupees.
+
+00:01:29.812 --> 00:01:34.415
+For chocolate. We’ll ask our accountant, but it looks right.
+
+00:01:34.712 --> 00:01:40.119
+And invoice 109 is missing. Was it cancelled, or did we forget it?
+
+00:01:40.119 --> 00:01:42.459
+The portal will ask us, too.
+
+00:01:42.721 --> 00:01:47.404
+So the tax on our sales isn’t 42,010.
+
+00:01:47.404 --> 00:01:52.828
+It’s 51,750. Better today than in a letter.
+
+00:01:53.668 --> 00:01:57.366
+So. Excel compares the rate, and the kind of tax.
+
+00:01:57.718 --> 00:02:00.318
+The AI reads what’s in the box.
+
+00:02:00.623 --> 00:02:04.741
+And do it before the 11th. Now it’s two minutes of work.
+
+00:02:04.741 --> 00:02:06.475
+Later, it’s an apology.
+
+00:02:06.735 --> 00:02:11.576
+Try it yourself. And next, we meet some tiles that we’ve never bought.

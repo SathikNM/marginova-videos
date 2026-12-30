@@ -1,0 +1,133 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.110
+Hi, and welcome. This is about GST in India.
+
+00:00:04.110 --> 00:00:08.283
+It’s the tax that everybody pays, and nobody loves.
+
+00:00:08.550 --> 00:00:12.684
+We’ll take one small shop in Chennai, and check one full month.
+
+00:00:12.684 --> 00:00:15.656
+By the end, you’ll know what to pay, and why.
+
+00:00:16.407 --> 00:00:19.285
+Here’s the whole idea in twenty seconds.
+
+00:00:19.285 --> 00:00:22.234
+When you sell something, you collect GST.
+
+00:00:22.234 --> 00:00:23.709
+It isn’t your money.
+
+00:00:24.024 --> 00:00:26.645
+When you buy something, you pay GST.
+
+00:00:26.645 --> 00:00:30.399
+And you can often take that back. We call it credit.
+
+00:00:30.741 --> 00:00:32.602
+So you pay the difference.
+
+00:00:32.932 --> 00:00:35.610
+And that’s why each bill is important.
+
+00:00:35.610 --> 00:00:37.945
+A wrong one costs you real money.
+
+00:00:38.695 --> 00:00:43.777
+Here’s a bill for candles. It comes from Bengaluru, and it looks very nice.
+
+00:00:43.777 --> 00:00:46.184
+But there are three mistakes in it.
+
+00:00:46.587 --> 00:00:49.629
+Stop the video, if you like, and look for them.
+
+00:00:49.629 --> 00:00:52.038
+I’ll wait. Well, no, I’m a recording.
+
+00:00:52.038 --> 00:00:53.940
+But you can press the button.
+
+00:00:54.722 --> 00:00:58.722
+Now Claude’s turn. And one line is really important.
+
+00:00:58.722 --> 00:01:04.609
+Take the rates from my list. GST rates change, and an AI may remember the old
+
+00:01:04.609 --> 00:01:05.062
+ones.
+
+00:01:05.477 --> 00:01:08.216
+And it should tell us what it can’t check.
+
+00:01:08.544 --> 00:01:09.709
+We send it.
+
+00:01:09.940 --> 00:01:14.420
+Mistake number one. Our own GST number is one sign too short.
+
+00:01:14.420 --> 00:01:17.961
+So this bill would never reach us on the portal.
+
+00:01:18.262 --> 00:01:23.314
+Number two. The candles go from one state to another.
+
+00:01:23.314 --> 00:01:26.775
+So it’s IGST, and not CGST and SGST.
+
+00:01:27.023 --> 00:01:31.329
+And number three. 12%. That’s the old rate.
+
+00:01:31.329 --> 00:01:36.026
+For candles, it’s been 5% since September 2025.
+
+00:01:36.396 --> 00:01:39.850
+Together, that’s 2,800 rupees too much.
+
+00:01:39.850 --> 00:01:42.614
+For one bill, and some candles.
+
+00:01:43.444 --> 00:01:47.365
+Can Excel check a GST number, too? Yes, it can.
+
+00:01:47.365 --> 00:01:50.633
+First, how long is it? It has to be 15.
+
+00:01:50.633 --> 00:01:52.757
+One of these has only 14.
+
+00:01:53.063 --> 00:01:57.282
+And the last sign is clever. It’s calculated from the other 14.
+
+00:01:57.282 --> 00:02:01.436
+So I take the last one, and the sheet knows what it should be.
+
+00:02:01.702 --> 00:02:06.588
+And look at Hyderabad Homes. M on the bill, but it should be a nine.
+
+00:02:06.588 --> 00:02:09.774
+Somebody typed the letter O, and not a zero.
+
+00:02:09.774 --> 00:02:11.969
+You can’t see that. Excel can.
+
+00:02:12.741 --> 00:02:17.742
+Quick recap. The same state means CGST and SGST.
+
+00:02:17.742 --> 00:02:20.396
+Another state means IGST.
+
+00:02:20.690 --> 00:02:25.720
+Take the rate from your own list, and check that list on the official website.
+
+00:02:26.083 --> 00:02:28.119
+And count to 15.
+
+00:02:28.374 --> 00:02:31.772
+Your turn. And next, we look at our own invoices.
+
+00:02:31.772 --> 00:02:35.918
+Because other people aren’t the only ones who make mistakes.
