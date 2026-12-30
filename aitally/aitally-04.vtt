@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.272
+Lesson four. Arun has another question.
+
+00:00:03.272 --> 00:00:07.432
+“We make a profit. So why’s the bank account always empty?”
+
+00:00:07.710 --> 00:00:12.834
+Often, the answer’s on the shelf. You’ve paid for it, but nobody has bought it.
+
+00:00:13.585 --> 00:00:16.339
+This is the stock summary from Tally.
+
+00:00:16.339 --> 00:00:21.920
+Ten items, and 9.2 lakh rupees. What’s there now, and what went out in three
+
+00:00:21.920 --> 00:00:22.500
+months?
+
+00:00:22.813 --> 00:00:28.672
+So, how long does it last? What we have, divided by what we sell in a month.
+
+00:00:28.672 --> 00:00:31.639
+The grey curtains last for 110 months.
+
+00:00:31.639 --> 00:00:34.455
+That’s nine years. Of grey curtains.
+
+00:00:34.791 --> 00:00:38.592
+And now three groups. Less than one month, order now.
+
+00:00:38.592 --> 00:00:42.534
+More than six months, it sleeps. Everything else is ok.
+
+00:00:42.861 --> 00:00:45.697
+And how much money sleeps? 5.2 lakh.
+
+00:00:45.697 --> 00:00:47.843
+More than half of the shop.
+
+00:00:48.586 --> 00:00:51.130
+But Excel only looked at three months.
+
+00:00:51.130 --> 00:00:56.351
+And that’s dangerous. Because some things sleep in winter, and wake up in June.
+
+00:00:56.755 --> 00:00:59.582
+So we ask Claude to think about seasons.
+
+00:00:59.874 --> 00:01:01.053
+We send it.
+
+00:01:01.445 --> 00:01:04.583
+The curtains? Sell them now, also with a loss.
+
+00:01:04.583 --> 00:01:08.923
+A curtain that’s been here for nine years is part of the family.
+
+00:01:09.248 --> 00:01:12.030
+But the cloth for uniforms is different.
+
+00:01:12.030 --> 00:01:15.220
+Schools start in June. So don’t sell it cheap.
+
+00:01:15.220 --> 00:01:15.966
+Just wait.
+
+00:01:16.228 --> 00:01:19.804
+And the silk sarees. The weddings start in January.
+
+00:01:19.804 --> 00:01:22.073
+So sell now, and don’t buy more.
+
+00:01:22.378 --> 00:01:27.501
+And large towels. 16 days left! Do you remember why the hotel left?
+
+00:01:27.501 --> 00:01:31.946
+Because the towels came late. So please, order them today.
+
+00:01:32.212 --> 00:01:36.672
+And one more. On the 22nd, somebody bought 60 silk sarees.
+
+00:01:36.672 --> 00:01:40.377
+There were still 70 on the shelf. Nobody looked.
+
+00:01:41.266 --> 00:01:45.436
+So here’s how it works together. Excel does the sorting.
+
+00:01:45.436 --> 00:01:48.070
+It’s fast, and it never gets tired.
+
+00:01:48.421 --> 00:01:53.846
+The AI asks if there’s a reason. A season, a festival, or a school.
+
+00:01:54.155 --> 00:01:57.506
+And the person behind the counter knows the truth.
+
+00:01:57.506 --> 00:02:00.988
+“Nobody wants grey.” No software will tell you that.
+
+00:02:01.735 --> 00:02:04.812
+So. Count in months, and not in pieces.
+
+00:02:05.093 --> 00:02:06.636
+Think of the season.
+
+00:02:06.959 --> 00:02:09.790
+And look at the shelf, before you buy more.
+
+00:02:10.151 --> 00:02:14.322
+Now you. And in the last lesson, we put it all on one page.
+
+00:02:14.322 --> 00:02:15.851
+And we fix the books.

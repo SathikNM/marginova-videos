@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.792
+Hi, and welcome. If you work in India, you probably know Tally.
+
+00:00:04.792 --> 00:00:07.609
+Millions of shops keep their books in it.
+
+00:00:07.889 --> 00:00:12.491
+And here’s the funny thing. It knows everything about the business.
+
+00:00:12.491 --> 00:00:16.282
+But most people only open it when there’s a tax return.
+
+00:00:17.030 --> 00:00:22.621
+So let’s get it out. In TallyPrime, press Alt and G, and go to the Day Book.
+
+00:00:22.934 --> 00:00:26.985
+Alt and F2 gives you the dates. We take three months.
+
+00:00:27.322 --> 00:00:30.000
+With F12, you can switch on the notes.
+
+00:00:30.000 --> 00:00:33.021
+Do that. The best stories are in the notes.
+
+00:00:33.350 --> 00:00:36.490
+And Control and E exports it. Choose Excel.
+
+00:00:36.490 --> 00:00:39.130
+If you don’t have Tally, no problem.
+
+00:00:39.130 --> 00:00:40.986
+The file’s in the course.
+
+00:00:41.733 --> 00:00:44.313
+And that’s what comes out. It looks fine.
+
+00:00:44.313 --> 00:00:48.369
+But try to make a table from it, and you’ll have a bad afternoon.
+
+00:00:48.777 --> 00:00:51.526
+Look at row 14. That isn’t a voucher.
+
+00:00:51.526 --> 00:00:56.591
+It’s the note from the row above. And the amounts are in two columns.
+
+00:00:56.879 --> 00:01:00.218
+And at the end, there’s a total. 36 lakh.
+
+00:01:00.218 --> 00:01:04.036
+That’s 3.6 million rupees. It sounds important.
+
+00:01:04.036 --> 00:01:05.308
+But what is it?
+
+00:01:06.218 --> 00:01:09.137
+Let’s ask Claude. We don’t say, “clean this”.
+
+00:01:09.137 --> 00:01:13.262
+We ask what’s wrong with it, and for formulas that we can check.
+
+00:01:13.590 --> 00:01:18.619
+And I love this last question. Is there a number that looks important, but
+
+00:01:18.619 --> 00:01:19.089
+isn’t?
+
+00:01:19.351 --> 00:01:20.530
+We send it.
+
+00:01:20.804 --> 00:01:24.871
+85 rows, and only 67 are vouchers.
+
+00:01:25.096 --> 00:01:30.194
+And here are four formulas. Is it a voucher, how much, what’s the note, and
+
+00:01:30.194 --> 00:01:31.066
+which month?
+
+00:01:31.466 --> 00:01:36.556
+And the 36 lakh? That’s sales and payments and journals, all in one pot.
+
+00:01:36.556 --> 00:01:41.019
+So it means nothing. I’m glad that we didn’t put it on a slide.
+
+00:01:41.375 --> 00:01:44.512
+And a test. Count the sales in Tally.
+
+00:01:44.512 --> 00:01:45.915
+It should be 22.
+
+00:01:46.707 --> 00:01:50.388
+So let’s type them. If there’s a date, it’s a voucher.
+
+00:01:50.388 --> 00:01:53.065
+And then one amount, from both columns.
+
+00:01:53.330 --> 00:01:56.224
+If the next row has no date, it’s a note.
+
+00:01:56.224 --> 00:01:58.774
+So bring it up here, to its voucher.
+
+00:01:59.063 --> 00:02:03.411
+And the month. Now filter for “true”, and you’ve got a clean table.
+
+00:02:03.411 --> 00:02:06.288
+Next month, you copy the same four formulas.
+
+00:02:06.288 --> 00:02:07.119
+Two minutes.
+
+00:02:07.941 --> 00:02:10.703
+Quick recap. Export it with the notes.
+
+00:02:11.059 --> 00:02:13.150
+Clean it with four formulas.
+
+00:02:13.452 --> 00:02:16.912
+And compare one number with Tally, before you trust it.
+
+00:02:17.297 --> 00:02:21.141
+Your turn. And next, we ask the first real question.
+
+00:02:21.141 --> 00:02:23.100
+What happened in December?
