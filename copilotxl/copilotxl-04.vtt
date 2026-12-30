@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.983
+Lesson four. A colleague asked Copilot, “what’s our average margin?”
+
+00:00:05.983 --> 00:00:08.605
+And the answer was 56.5 percent.
+
+00:00:08.873 --> 00:00:13.156
+Your report says 51.5. The meeting’s in ten minutes.
+
+00:00:13.156 --> 00:00:14.206
+Who’s right?
+
+00:00:14.941 --> 00:00:20.431
+Four products. The candles have a high margin, more than 60 percent.
+
+00:00:20.431 --> 00:00:22.500
+The diffuser only has 44.
+
+00:00:22.806 --> 00:00:28.084
+The colleague took the average of the four percentages.
+
+00:00:28.084 --> 00:00:33.080
+56.5. And we take all margins, divided by all sales.
+
+00:00:33.080 --> 00:00:33.646
+51.5.
+
+00:00:33.964 --> 00:00:38.475
+And here’s the reason. The diffuser’s more than half of our sales.
+
+00:00:38.475 --> 00:00:41.573
+But in the average, it counts as one of four.
+
+00:00:42.393 --> 00:00:46.098
+We ask it directly. Which one’s right, and why?
+
+00:00:46.357 --> 00:00:50.918
+And please, with our products. Because we need a sentence for the colleague.
+
+00:00:51.328 --> 00:00:52.544
+We send it.
+
+00:00:52.803 --> 00:00:59.075
+51.5 is right. The average treats a small candle like a diffuser.
+
+00:00:59.471 --> 00:01:04.276
+The diffuser’s 53 percent of our sales, and the small candle’s only 11.
+
+00:01:04.276 --> 00:01:07.213
+But the average gives them the same weight.
+
+00:01:07.213 --> 00:01:10.550
+So the question was the problem, and not Copilot.
+
+00:01:10.550 --> 00:01:15.556
+“What’s the average margin” means something else than “what’s our margin”.
+
+00:01:15.882 --> 00:01:19.726
+And it builds the chart, with a title that says the result.
+
+00:01:20.471 --> 00:01:23.494
+And this is what a chart like that looks like.
+
+00:01:23.494 --> 00:01:27.097
+Four columns, and a title that you can’t misunderstand.
+
+00:01:27.405 --> 00:01:30.540
+But check the numbers in the chart, too.
+
+00:01:30.540 --> 00:01:34.822
+Click on the lowest one, and compare it with the table.
+
+00:01:34.822 --> 00:01:35.969
+44.3. It fits.
+
+00:01:36.716 --> 00:01:39.870
+This happens all the time, and with every AI.
+
+00:01:39.870 --> 00:01:43.161
+You ask for an average, and you get an average.
+
+00:01:43.560 --> 00:01:46.875
+Average growth, average price, average days.
+
+00:01:46.875 --> 00:01:52.181
+In finance, you nearly always want one total, divided by another total.
+
+00:01:52.181 --> 00:01:58.076
+So say that in your prompt. Margin divided by sales, for all products together.
+
+00:01:58.919 --> 00:02:02.042
+So, a total divided by a total.
+
+00:02:02.332 --> 00:02:05.436
+Put the formula into your prompt, in words.
+
+00:02:05.697 --> 00:02:08.368
+And check one number in each chart.
+
+00:02:08.651 --> 00:02:14.223
+Go and look at your own reports. In the last lesson, we do this only once more,
+
+00:02:14.223 --> 00:02:15.755
+and then never again.

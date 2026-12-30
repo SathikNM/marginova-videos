@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.532
+Last lesson. You could type these prompts again next month.
+
+00:00:04.532 --> 00:00:05.943
+And the month after.
+
+00:00:06.223 --> 00:00:09.012
+Or you write it down once, as a skill.
+
+00:00:09.012 --> 00:00:14.661
+A skill is a set of instructions that Copilot keeps for a job that comes back.
+
+00:00:15.404 --> 00:00:19.968
+You can describe it. You type at skill-builder, and you explain the job.
+
+00:00:19.968 --> 00:00:23.345
+If you don’t see that yet, take one of the other two.
+
+00:00:23.669 --> 00:00:28.099
+You can show it. You do the task once, and Copilot records it.
+
+00:00:28.440 --> 00:00:33.713
+Or you write it yourself. It’s a folder in your OneDrive, with one text file.
+
+00:00:33.713 --> 00:00:37.093
+There’s one in the course files that you can use.
+
+00:00:37.913 --> 00:00:43.083
+We describe our four steps. And the most important one is number three.
+
+00:00:43.083 --> 00:00:44.950
+If a check says no, stop.
+
+00:00:45.216 --> 00:00:50.581
+And no invented reasons. Copilot can see that Boston’s below the budget.
+
+00:00:50.581 --> 00:00:51.904
+It can’t see why.
+
+00:00:52.300 --> 00:00:53.516
+We send it.
+
+00:00:53.775 --> 00:00:57.937
+It writes the file. The first lines say when to use the skill.
+
+00:00:57.937 --> 00:01:00.911
+That’s how Copilot knows which one it needs.
+
+00:01:01.336 --> 00:01:03.826
+Then the steps, and when to stop.
+
+00:01:04.144 --> 00:01:09.077
+And it says what we should test. Delete one line, and see if it really stops.
+
+00:01:09.077 --> 00:01:10.912
+Do that before you trust it.
+
+00:01:11.659 --> 00:01:16.097
+So when do you take Copilot? If the job’s inside this file.
+
+00:01:16.097 --> 00:01:21.868
+Cleaning, formats, formulas. For long documents, or a second opinion, another
+
+00:01:21.868 --> 00:01:23.199
+AI may be better.
+
+00:01:23.498 --> 00:01:26.701
+If it’s the same every month, a skill’s good.
+
+00:01:26.701 --> 00:01:30.880
+Or Power Query, if it has to be exactly the same each time.
+
+00:01:30.880 --> 00:01:34.710
+And if a bank reads the number, you check it yourself.
+
+00:01:34.710 --> 00:01:39.028
+Microsoft says that, too. Don’t rely on it alone for finance.
+
+00:01:39.782 --> 00:01:45.666
+And one warning. In old videos, you’ll see a Copilot function inside a cell.
+
+00:01:45.666 --> 00:01:48.876
+Microsoft took it away in September 2026.
+
+00:01:48.876 --> 00:01:53.691
+If you find one in a file, it breaks when it calculates again.
+
+00:01:53.691 --> 00:01:57.512
+So replace it, and do the same thing in the pane.
+
+00:01:58.399 --> 00:02:02.881
+And that’s Copilot in Excel. Look, plan, and then change.
+
+00:02:03.229 --> 00:02:05.758
+Formulas, and checks that prove it.
+
+00:02:06.075 --> 00:02:09.157
+And a skill that stops when something’s wrong.
+
+00:02:09.423 --> 00:02:12.928
+There are three practice cases in the course files.
+
+00:02:12.928 --> 00:02:16.839
+Start with the hotel. And say hello to your free morning.

@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.463
+Lesson two. We know the twelve problems.
+
+00:00:03.463 --> 00:00:05.342
+Now Copilot repairs them.
+
+00:00:05.617 --> 00:00:10.543
+But cleaning is dangerous. If a line disappears, nobody notices.
+
+00:00:10.543 --> 00:00:12.058
+So we need a proof.
+
+00:00:12.798 --> 00:00:17.453
+We switch to Plan. And the first rule is, never change the export.
+
+00:00:17.453 --> 00:00:20.789
+If something goes wrong, we can always go back.
+
+00:00:21.106 --> 00:00:23.923
+And we want two totals, before and after.
+
+00:00:23.923 --> 00:00:27.076
+And the difference has to have an explanation.
+
+00:00:27.420 --> 00:00:28.636
+We send it.
+
+00:00:28.933 --> 00:00:32.559
+And it stops. Five steps, and it waits for our yes.
+
+00:00:32.559 --> 00:00:36.952
+Read them. This is the moment when you can still save an hour.
+
+00:00:37.219 --> 00:00:40.371
+Look at step four. The text turns into numbers.
+
+00:00:40.371 --> 00:00:42.276
+And it tells us which cells.
+
+00:00:42.680 --> 00:00:46.677
+And there’s one question. An order from Boston says “MA”.
+
+00:00:46.677 --> 00:00:49.159
+Is that the same shop? For us, yes.
+
+00:00:49.159 --> 00:00:51.088
+But it’s good that it asks.
+
+00:00:51.864 --> 00:00:56.869
+We say yes, and it works. And then you look at Review edits, below the answer.
+
+00:00:56.869 --> 00:01:00.797
+There, you see each change. You may not have this button yet.
+
+00:01:00.797 --> 00:01:02.951
+Microsoft’s still rolling it out.
+
+00:01:03.379 --> 00:01:07.087
+If one change is wrong, you undo only that one.
+
+00:01:07.401 --> 00:01:09.576
+Or you undo all of them.
+
+00:01:09.818 --> 00:01:13.458
+And if you notice it tomorrow, there’s the Version History.
+
+00:01:14.256 --> 00:01:18.814
+And here’s our proof. 43 lines before, and 41 after.
+
+00:01:18.814 --> 00:01:20.363
+Two double lines.
+
+00:01:20.618 --> 00:01:29.910
+Excel added up 70,225. Plus the two amounts that were text, 3,590.
+
+00:01:29.910 --> 00:01:34.764
+Minus the two double lines, 1,822.
+
+00:01:35.093 --> 00:01:39.842
+And that’s 71,993, the same number as in the clean sheet.
+
+00:01:39.842 --> 00:01:46.230
+Now we know that nothing got lost. If you can’t explain the difference, don’t
+
+00:01:46.230 --> 00:01:47.376
+use the file.
+
+00:01:48.211 --> 00:01:51.497
+Let’s recap. Read the plan before you say yes.
+
+00:01:51.815 --> 00:01:53.349
+Work in a copy.
+
+00:01:53.586 --> 00:01:56.626
+And explain the difference, to the last dollar.
+
+00:01:56.920 --> 00:02:00.060
+Your turn. And then, we build the report.

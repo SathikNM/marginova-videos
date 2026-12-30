@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.135
+Hi, and welcome. Copilot sits right inside Excel.
+
+00:00:04.135 --> 00:00:07.697
+You find the button at the bottom, on the right.
+
+00:00:07.972 --> 00:00:11.297
+That’s great, because you don’t have to copy anything.
+
+00:00:11.297 --> 00:00:14.321
+And it’s a risk, because it can change your file.
+
+00:00:14.321 --> 00:00:15.893
+So let’s start with that.
+
+00:00:16.648 --> 00:00:21.467
+There are three modes. With Chat only, it reads your file and answers.
+
+00:00:21.467 --> 00:00:23.164
+It can’t break anything.
+
+00:00:23.482 --> 00:00:27.969
+With Plan, it shows you what it wants to do, and it waits for your yes.
+
+00:00:28.319 --> 00:00:32.544
+And with Allow editing, it changes the workbook right away.
+
+00:00:32.544 --> 00:00:37.404
+Nobody asks you again. And this is the one that’s on when you start.
+
+00:00:37.404 --> 00:00:40.151
+So in finance, look at the mode first.
+
+00:00:40.968 --> 00:00:43.976
+And four habits, before the first prompt.
+
+00:00:43.976 --> 00:00:44.907
+Make a copy.
+
+00:00:45.173 --> 00:00:49.017
+If you only want to try something, turn AutoSave off.
+
+00:00:49.414 --> 00:00:53.151
+Look who else is in the file. They see every change.
+
+00:00:53.442 --> 00:00:56.160
+And ask if Copilot may see this data.
+
+00:00:56.160 --> 00:00:59.523
+With a private account, client data stays out.
+
+00:01:00.441 --> 00:01:05.091
+So we choose Chat only, and we ask, what would give me a wrong total?
+
+00:01:05.091 --> 00:01:10.141
+The pane’s drawn here, because Microsoft changes how it looks all the time.
+
+00:01:10.141 --> 00:01:13.862
+And the model’s Claude. You can choose that in Copilot.
+
+00:01:14.187 --> 00:01:17.191
+And we ask what looks wrong, but could be right.
+
+00:01:17.459 --> 00:01:18.638
+We send it.
+
+00:01:18.911 --> 00:01:22.381
+Two amounts have the letters USD in them.
+
+00:01:22.381 --> 00:01:28.827
+For Excel, that’s text. So it leaves them out of the sum, and it doesn’t tell
+
+00:01:28.827 --> 00:01:30.480
+you. 3,590 dollars.
+
+00:01:30.740 --> 00:01:33.650
+New York’s written in four different ways.
+
+00:01:33.650 --> 00:01:35.815
+And two orders are there twice.
+
+00:01:36.214 --> 00:01:40.905
+And minus 6 gift boxes. That’s a return, so it has to stay.
+
+00:01:41.744 --> 00:01:44.747
+And we look ourselves. Here it is. 800 USD.
+
+00:01:44.747 --> 00:01:49.457
+It’s on the left side of the cell, and the numbers are on the right.
+
+00:01:49.457 --> 00:01:51.846
+That’s how you see that it’s text.
+
+00:01:52.165 --> 00:01:54.618
+And here’s one of the four New Yorks.
+
+00:01:54.618 --> 00:01:59.266
+And that’s the return. So now we know this file, and we haven’t changed
+
+00:01:59.266 --> 00:01:59.912
+anything.
+
+00:02:00.660 --> 00:02:03.054
+So, look first. Chat only.
+
+00:02:03.324 --> 00:02:05.592
+Four habits before you start.
+
+00:02:05.914 --> 00:02:09.272
+And always ask what would give you a wrong total.
+
+00:02:09.630 --> 00:02:13.645
+Try it with your own export. Next, we clean this one.

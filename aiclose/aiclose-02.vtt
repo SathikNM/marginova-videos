@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.044
+Lesson two. A wrong bill, you can see.
+
+00:00:03.044 --> 00:00:04.806
+A missing bill, you can’t.
+
+00:00:05.088 --> 00:00:08.936
+And a missing bill makes the profit look better than it is.
+
+00:00:09.686 --> 00:00:14.557
+So we make a grid. Each supplier’s one row, and each month’s one column.
+
+00:00:14.557 --> 00:00:16.225
+And there are the holes.
+
+00:00:16.545 --> 00:00:19.729
+But careful. Not every hole is a missing bill.
+
+00:00:19.729 --> 00:00:22.574
+The accountants write every three months.
+
+00:00:22.574 --> 00:00:25.419
+So for them, an empty November is normal.
+
+00:00:25.763 --> 00:00:29.578
+And there’s something else in this column.
+
+00:00:29.578 --> 00:00:33.483
+The Hoist Service costs 400 or 500 dollars.
+
+00:00:33.483 --> 00:00:35.435
+And now, it’s 14,800.
+
+00:00:36.233 --> 00:00:40.037
+We tell it that some suppliers don’t write every month.
+
+00:00:40.037 --> 00:00:43.705
+Otherwise, it’ll find six holes, and three are wrong.
+
+00:00:43.974 --> 00:00:46.598
+And for the strange ones, it only asks.
+
+00:00:46.598 --> 00:00:48.500
+It can’t know what happened.
+
+00:00:48.904 --> 00:00:50.120
+We send it.
+
+00:00:50.379 --> 00:00:54.636
+Three bills are missing. Freight, power and cleaning.
+
+00:00:54.636 --> 00:00:57.238
+Together, that’s 12,800 dollars.
+
+00:00:57.651 --> 00:01:02.515
+And it leaves the accountants alone, because they write every three months.
+
+00:01:02.842 --> 00:01:06.855
+And here are the questions. A repair of 14,800.
+
+00:01:06.855 --> 00:01:11.287
+A web shop that’s there twice. Insurance for 18,000.
+
+00:01:11.287 --> 00:01:13.796
+We’ll need all of them later.
+
+00:01:14.523 --> 00:01:19.904
+For the amount, we take the average of the last three months.
+
+00:01:19.904 --> 00:01:25.633
+Freight, 8,400. Power, 3,150. And the cleaning’s always the same.
+
+00:01:25.920 --> 00:01:33.135
+12,800 dollars. If we forget that, our profit’s 12,800 too high.
+
+00:01:33.847 --> 00:01:39.054
+But is an average always okay? If the cost’s the same every month, you just
+
+00:01:39.054 --> 00:01:44.125
+take last month. And if it goes up and down a little, the average’s fine.
+
+00:01:44.525 --> 00:01:48.899
+If it depends on something, like hours, then ask for the hours.
+
+00:01:48.899 --> 00:01:51.632
+And if it happens only once, call them.
+
+00:01:51.632 --> 00:01:55.460
+It takes two minutes, and it’s better than any formula.
+
+00:01:56.308 --> 00:01:59.351
+Let’s recap. A grid shows you the holes.
+
+00:01:59.664 --> 00:02:02.340
+But look at the rhythm of each supplier.
+
+00:02:02.606 --> 00:02:05.755
+And write down where your estimate comes from.
+
+00:02:06.045 --> 00:02:09.392
+Your turn. And then, we turn it into entries.

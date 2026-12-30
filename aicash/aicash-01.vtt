@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.798
+Hi, and welcome. Did you know that a company can make a profit, and still run
+
+00:00:05.798 --> 00:00:06.748
+out of money?
+
+00:00:07.028 --> 00:00:12.257
+It happens all the time. You sell a kitchen in January, and you get the money
+
+00:00:12.257 --> 00:00:15.810
+in March. But your people want to be paid on Friday.
+
+00:00:16.557 --> 00:00:19.323
+So we look at weeks, and not at months.
+
+00:00:19.323 --> 00:00:24.512
+Because if you run out of money on the 20th, it doesn’t help that the 31st
+
+00:00:24.512 --> 00:00:25.342
+looks fine.
+
+00:00:25.660 --> 00:00:30.498
+And 13 weeks, that’s one quarter. You know most of the payments already.
+
+00:00:30.498 --> 00:00:33.149
+And there’s still time to do something.
+
+00:00:33.984 --> 00:00:37.178
+This is Copperline. They build kitchens.
+
+00:00:37.178 --> 00:00:41.852
+And on 31 December, they’ve got 58,400 dollars in the bank.
+
+00:00:41.852 --> 00:00:46.215
+We start with the bank, because the bank’s never wrong.
+
+00:00:46.536 --> 00:00:49.179
+But look at these texts. Fuel stop.
+
+00:00:49.179 --> 00:00:52.851
+TRF M Reyes. Hinge World. You know what they are.
+
+00:00:52.851 --> 00:00:55.789
+It takes you half an hour to sort them.
+
+00:00:55.789 --> 00:00:57.992
+So let’s give that to the AI.
+
+00:00:58.737 --> 00:01:03.095
+We give it a list of categories. And it may only use these.
+
+00:01:03.095 --> 00:01:05.564
+Otherwise, you’ll get 25 of them.
+
+00:01:05.961 --> 00:01:08.533
+And if it isn’t sure, it writes “Ask”.
+
+00:01:08.533 --> 00:01:11.632
+That’s the most important word in this prompt.
+
+00:01:11.927 --> 00:01:13.106
+We send it.
+
+00:01:13.498 --> 00:01:18.321
+All 33 lines have a category, and the total fits with the bank.
+
+00:01:18.321 --> 00:01:19.904
+So nothing got lost.
+
+00:01:20.220 --> 00:01:23.581
+And there are two lines that it wants to ask about.
+
+00:01:23.581 --> 00:01:26.618
+The van repair’s there twice, on the same day.
+
+00:01:26.618 --> 00:01:30.044
+Maybe that’s two vans. Maybe the bank took it twice.
+
+00:01:30.308 --> 00:01:34.212
+And 5,000 dollars to M Reyes. That’s Mara, the owner.
+
+00:01:34.212 --> 00:01:37.249
+Is it her salary, or did she take it out?
+
+00:01:37.249 --> 00:01:38.406
+Only she knows.
+
+00:01:39.192 --> 00:01:42.715
+In the finished file, you can see all the categories.
+
+00:01:42.715 --> 00:01:45.065
+The two red ones are the questions.
+
+00:01:45.341 --> 00:01:51.745
+And here’s the check. The balance on 1 December, plus all the lines, is 58,400.
+
+00:01:51.745 --> 00:01:57.429
+The difference is zero. If it isn’t zero, stop, and look for the line.
+
+00:01:57.816 --> 00:02:02.862
+And now we know something. Materials cost about 9,000 dollars a week.
+
+00:02:02.862 --> 00:02:07.332
+That’s a number for our forecast, and nobody had to guess it.
+
+00:02:08.175 --> 00:02:10.043
+So, start with the bank.
+
+00:02:10.356 --> 00:02:13.783
+Give the AI your categories, and let it ask.
+
+00:02:14.039 --> 00:02:16.032
+And check that it adds up.
+
+00:02:16.315 --> 00:02:21.152
+Go and try it. Next, we find out when our customers really pay.

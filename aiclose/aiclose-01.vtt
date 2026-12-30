@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.702
+Hi, and welcome. How long does your month-end close take?
+
+00:00:04.702 --> 00:00:06.586
+Five days? Eight? Twelve?
+
+00:00:06.861 --> 00:00:12.173
+And now a harder question. How much of that is work, and how much is waiting?
+
+00:00:12.920 --> 00:00:16.291
+This is Tidewater. They sell parts for boats.
+
+00:00:16.291 --> 00:00:20.103
+The close has 16 tasks, and it’s ready on day nine.
+
+00:00:20.416 --> 00:00:22.839
+We’ve written down who waits for whom.
+
+00:00:22.839 --> 00:00:27.127
+The accruals wait for the bills, and for the answers from the teams.
+
+00:00:27.476 --> 00:00:30.738
+But look at this. We ask the teams on day five.
+
+00:00:30.738 --> 00:00:34.069
+Why so late? Because we always did it like that.
+
+00:00:34.069 --> 00:00:36.584
+And then everything else waits, too.
+
+00:00:37.404 --> 00:00:39.872
+We ask which tasks decide the date.
+
+00:00:39.872 --> 00:00:43.780
+Because if you make another one faster, nothing happens.
+
+00:00:44.048 --> 00:00:48.121
+And we don’t want “work faster”. Everybody’s tired already.
+
+00:00:48.523 --> 00:00:49.739
+We send it.
+
+00:00:49.998 --> 00:00:53.336
+Day five, and not day nine. Nobody works more.
+
+00:00:53.336 --> 00:00:55.893
+The tasks just start when they can.
+
+00:00:56.312 --> 00:01:01.479
+And it found something. On day three, Joan has two jobs at the same time.
+
+00:01:01.479 --> 00:01:04.970
+In the table, it looks fine. But it’s one person.
+
+00:01:04.970 --> 00:01:06.785
+So Mia takes one of them.
+
+00:01:07.108 --> 00:01:10.313
+And three things can happen before the month ends.
+
+00:01:10.313 --> 00:01:12.826
+The question to the teams, for example.
+
+00:01:13.573 --> 00:01:18.900
+We check that in Excel. Each task looks up when the other two are ready, takes
+
+00:01:18.900 --> 00:01:21.462
+the later one, and adds its own time.
+
+00:01:21.767 --> 00:01:25.670
+4.5 days. So we’re ready on day five.
+
+00:01:25.909 --> 00:01:29.260
+And what if the bills take one day, and not two?
+
+00:01:29.260 --> 00:01:34.527
+Look, nothing happens. It’s still 4.5, because the stock takes just as long.
+
+00:01:34.527 --> 00:01:38.836
+So if you want to be faster, you have to work on both of them.
+
+00:01:39.732 --> 00:01:41.864
+So, ask who waits for whom.
+
+00:01:42.212 --> 00:01:45.208
+Work on the tasks that decide the date.
+
+00:01:45.521 --> 00:01:48.787
+And check that nobody has two jobs at once.
+
+00:01:49.044 --> 00:01:53.969
+Try it with the file. Next, we look for bills that nobody sent us.

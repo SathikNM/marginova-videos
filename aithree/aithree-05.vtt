@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:07.207
+Last lesson. The model works. And it says that in 2027, we run out of money.
+
+00:00:07.467 --> 00:00:11.129
+That’s not bad news. That’s exactly why we built it.
+
+00:00:11.129 --> 00:00:12.443
+So what can we do?
+
+00:00:13.189 --> 00:00:22.243
+We test a loan. 250, in 2027. And the bank account’s fine, in every year.
+
+00:00:22.243 --> 00:00:26.525
+In 2029, it’s 373. Problem solved?
+
+00:00:26.789 --> 00:00:35.029
+Now let’s be careful. What if sales don’t grow by 20 percent, but only by ten?
+
+00:00:35.029 --> 00:00:41.392
+We change three numbers. The growth for 2027, 2028 and 2029.
+
+00:00:41.699 --> 00:00:46.422
+And now, it’s 130 in 2029. It looks okay.
+
+00:00:46.422 --> 00:00:54.970
+It’s still a plus. But the loan is 250, and in 2030, somebody has to pay it
+
+00:00:54.970 --> 00:00:55.645
+back.
+
+00:00:56.420 --> 00:01:00.341
+So let’s talk to the bank, before we talk to the bank.
+
+00:01:00.341 --> 00:01:02.124
+The AI plays their side.
+
+00:01:02.389 --> 00:01:05.144
+And we want to compare the loan with a lease.
+
+00:01:05.554 --> 00:01:06.770
+We send it.
+
+00:01:07.029 --> 00:01:13.510
+It sees the same thing. With 10 percent growth, there’s 130 in the bank, and
+
+00:01:13.510 --> 00:01:17.298
+250 to pay back. That’s what worries a bank.
+
+00:01:17.705 --> 00:01:22.095
+And it asks for another test. A loan that we pay back every year.
+
+00:01:22.095 --> 00:01:24.489
+That’s fair, and it’s easy to test.
+
+00:01:24.489 --> 00:01:26.751
+It’s one line in our assumptions.
+
+00:01:27.077 --> 00:01:30.521
+And the lease? It looks cheap. 65 a year.
+
+00:01:30.521 --> 00:01:37.082
+But for how many years? If it’s seven, that’s 455 for a machine that costs 320.
+
+00:01:37.082 --> 00:01:40.117
+So that’s the question for tomorrow.
+
+00:01:40.844 --> 00:01:44.443
+And after all that work, the owner gets three sentences.
+
+00:01:44.443 --> 00:01:48.863
+What’s the problem, when does the solution work, and what do we need.
+
+00:01:48.863 --> 00:01:51.642
+The model’s for you. This is for the owner.
+
+00:01:52.437 --> 00:01:58.125
+So look back at what the AI did. The plan, the formulas, the pattern, and the
+
+00:01:58.125 --> 00:01:59.291
+hard questions.
+
+00:01:59.560 --> 00:02:02.549
+And what did you do? You chose the 13 numbers.
+
+00:02:02.549 --> 00:02:06.937
+You checked the formulas. And you can explain this model to anybody.
+
+00:02:06.937 --> 00:02:11.007
+That’s the difference between having a model, and building one.
+
+00:02:11.908 --> 00:02:16.230
+That’s it. A plan, the profit, the balance sheet, and the cash.
+
+00:02:16.588 --> 00:02:19.470
+The difference is zero, and you know why.
+
+00:02:19.788 --> 00:02:22.486
+And you’ve tested it with a low case.
+
+00:02:22.746 --> 00:02:26.199
+In the course files, there are three practice cases.
+
+00:02:26.199 --> 00:02:30.564
+Start with the bookshop. It’s only one year, so it’s a good start.
+
+00:02:30.564 --> 00:02:31.281
+Well done.
