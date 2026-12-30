@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.209
+Lesson three. The documents are clean.
+
+00:00:03.209 --> 00:00:07.726
+Now we need a place where they can live, and a few instructions.
+
+00:00:07.726 --> 00:00:09.602
+And no code. Really, none.
+
+00:00:10.363 --> 00:00:13.870
+You’ve got a few choices. We take a project in Claude.
+
+00:00:13.870 --> 00:00:17.569
+You put your files in, and each chat in there knows them.
+
+00:00:17.569 --> 00:00:19.291
+You can try that for free.
+
+00:00:19.562 --> 00:00:23.869
+Google has Gemini Notebook. It used to be called NotebookLM.
+
+00:00:23.869 --> 00:00:29.449
+And if your company lives in Microsoft, you can build an agent in Copilot, and
+
+00:00:29.449 --> 00:00:31.991
+it reads the files from SharePoint.
+
+00:00:31.991 --> 00:00:37.358
+The steps are the same everywhere. But ask your IT team first where company
+
+00:00:37.358 --> 00:00:38.700
+files are allowed.
+
+00:00:39.502 --> 00:00:43.040
+So we ask Claude to write the instructions for itself.
+
+00:00:43.040 --> 00:00:45.613
+And we say what we don’t want. A guess.
+
+00:00:45.961 --> 00:00:47.177
+We send it.
+
+00:00:47.474 --> 00:00:52.457
+Rule one. Only the documents. Not the internet, and not what it knows from
+
+00:00:52.457 --> 00:00:53.520
+somewhere else.
+
+00:00:53.790 --> 00:00:57.452
+And rule two is the best one. If it isn’t there, say so.
+
+00:00:57.452 --> 00:01:00.472
+And don’t tell people what other companies do.
+
+00:01:00.472 --> 00:01:04.713
+Because that sounds helpful, and next week you get a bill for it.
+
+00:01:05.117 --> 00:01:08.741
+And always say where it’s from. So people can check.
+
+00:01:09.033 --> 00:01:12.324
+And again, it’s honest. Instructions aren’t a lock.
+
+00:01:12.324 --> 00:01:14.856
+What shouldn’t come out, doesn’t go in.
+
+00:01:15.783 --> 00:01:20.438
+We copy the rules into the project, and put in the five documents.
+
+00:01:20.438 --> 00:01:25.927
+And now, a real question. Well, four questions in one, like real people do it.
+
+00:01:25.927 --> 00:01:29.262
+Zurich, two nights, a train, a taxi, and a tip.
+
+00:01:29.584 --> 00:01:30.649
+Let’s see.
+
+00:01:30.882 --> 00:01:35.705
+190 for the hotel. Zurich is one of the three expensive cities.
+
+00:01:35.705 --> 00:01:38.493
+And it says where that is, part two.
+
+00:01:38.493 --> 00:01:40.754
+You can open it, and read it.
+
+00:01:41.051 --> 00:01:44.469
+The taxi’s okay, because it’s after ten.
+
+00:01:44.727 --> 00:01:47.949
+And the tip? “I can’t find that in our rules.”
+
+00:01:47.949 --> 00:01:51.514
+That’s my favourite answer. No story, and no guess.
+
+00:01:51.514 --> 00:01:53.296
+Just, please ask finance.
+
+00:01:54.191 --> 00:01:56.243
+So. Only the documents.
+
+00:01:56.583 --> 00:01:59.434
+“I can’t find that” is a good answer.
+
+00:01:59.746 --> 00:02:01.474
+And always the source.
+
+00:02:01.730 --> 00:02:04.360
+Now you. It really takes ten minutes.
+
+00:02:04.360 --> 00:02:07.060
+And then don’t show it to anybody yet.
+
+00:02:07.060 --> 00:02:08.929
+First, we try to break it.

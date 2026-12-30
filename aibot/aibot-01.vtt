@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.768
+Hi, and welcome. If you work in finance, you know this e-mail.
+
+00:00:04.768 --> 00:00:07.952
+“Quick question. How much can the hotel cost?”
+
+00:00:07.952 --> 00:00:12.424
+It’s in the travel policy. It’s always been in the travel policy.
+
+00:00:12.424 --> 00:00:15.269
+And nobody’s ever read the travel policy.
+
+00:00:15.549 --> 00:00:18.742
+So in this course, we build a chatbot that has.
+
+00:00:18.742 --> 00:00:21.136
+It answers from your own documents.
+
+00:00:21.136 --> 00:00:23.531
+And if it doesn’t know, it says so.
+
+00:00:23.531 --> 00:00:25.793
+That second part is the hard one.
+
+00:00:26.541 --> 00:00:29.933
+This is Harbour and Finch. 140 architects.
+
+00:00:29.933 --> 00:00:34.114
+And in September, they sent 60 questions to finance.
+
+00:00:34.114 --> 00:00:39.872
+We’ve sorted them by topic. So first, how many are there for each topic?
+
+00:00:40.180 --> 00:00:45.180
+And now the important one. For how many of them is the answer already in a
+
+00:00:45.180 --> 00:00:48.313
+document? We only count the ones with a “yes”.
+
+00:00:48.313 --> 00:00:51.580
+That’s a longer formula, but it’s the same idea.
+
+00:00:51.926 --> 00:00:55.354
+And then the share. Payment dates, 100%.
+
+00:00:55.354 --> 00:00:59.451
+Travel, 88. And salaries, zero. And that’s good.
+
+00:01:00.254 --> 00:01:04.566
+We ask if it’s worth it. And also, what should it never answer?
+
+00:01:04.836 --> 00:01:07.256
+And the questions without an answer.
+
+00:01:07.256 --> 00:01:08.695
+What do they tell us?
+
+00:01:09.099 --> 00:01:10.315
+We send it.
+
+00:01:10.574 --> 00:01:15.569
+48 of 60. So it’s worth it. That’s almost five hours a month.
+
+00:01:15.979 --> 00:01:18.494
+And look at this. Never the salaries.
+
+00:01:18.494 --> 00:01:21.804
+If a file’s in the chatbot, people can get to it.
+
+00:01:21.804 --> 00:01:24.584
+“Please don’t tell anybody” isn’t a lock.
+
+00:01:24.910 --> 00:01:29.966
+And this one’s clever. For some questions, there’s no answer, because there’s
+
+00:01:29.966 --> 00:01:32.429
+no rule. A chatbot can’t repair that.
+
+00:01:32.429 --> 00:01:33.012
+You can.
+
+00:01:33.276 --> 00:01:37.611
+And be careful with the hours. Some people will always send an e-mail.
+
+00:01:37.611 --> 00:01:39.016
+You know who they are.
+
+00:01:39.813 --> 00:01:42.128
+So. Count the questions first.
+
+00:01:42.395 --> 00:01:45.108
+Take only topics with a document.
+
+00:01:45.496 --> 00:01:48.011
+And no secrets in the files.
+
+00:01:48.349 --> 00:01:51.571
+Your turn. And next, we read the documents.
+
+00:01:51.571 --> 00:01:53.476
+All six. Somebody has to.
