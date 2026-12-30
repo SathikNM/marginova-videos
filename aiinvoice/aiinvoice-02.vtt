@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.633
+Lesson two. One invoice is nice. But there’s a pile.
+
+00:00:04.903 --> 00:00:07.524
+So we scan ten of them into one file.
+
+00:00:07.524 --> 00:00:10.008
+And then we do something important.
+
+00:00:10.008 --> 00:00:11.870
+We don’t trust the result.
+
+00:00:12.616 --> 00:00:16.619
+One row for each invoice, in the same order as in the file.
+
+00:00:16.619 --> 00:00:19.287
+Then you can check it with your finger.
+
+00:00:19.607 --> 00:00:25.366
+And how many did you find? With a long file, an AI sometimes forgets page
+
+00:00:25.366 --> 00:00:26.922
+seven. So we count.
+
+00:00:27.257 --> 00:00:28.473
+We send it.
+
+00:00:28.770 --> 00:00:31.870
+Ten invoices, ten rows. Good.
+
+00:00:32.103 --> 00:00:36.560
+And it’s noticed something. CleanPro.
+
+00:00:36.560 --> 00:00:42.660
+1,250, plus 125, isn’t 1,385. It’s 10 dollars less.
+
+00:00:42.660 --> 00:00:45.476
+They did the sum wrong.
+
+00:00:45.828 --> 00:00:50.702
+And Harbour Linen is there twice. The same number, and the same amount.
+
+00:00:50.702 --> 00:00:53.546
+The second one has a stamp on it. “Copy”.
+
+00:00:54.323 --> 00:00:58.019
+Now the table’s in Excel, and we add three checks.
+
+00:00:58.019 --> 00:01:02.513
+First, does it add up? Before tax, plus tax, minus the total.
+
+00:01:02.513 --> 00:01:05.775
+It has to be zero. And there’s our minus 10.
+
+00:01:06.194 --> 00:01:08.698
+The second one. How much tax is it?
+
+00:01:08.698 --> 00:01:12.315
+Ten percent, ten, ten. And one zero, for the water.
+
+00:01:12.315 --> 00:01:15.097
+That’s OK, it’s written on the invoice.
+
+00:01:15.419 --> 00:01:18.576
+And the third one. Is this invoice there twice?
+
+00:01:18.576 --> 00:01:20.944
+Same supplier, and the same number.
+
+00:01:20.944 --> 00:01:23.444
+I copy it down, and two rows are red.
+
+00:01:23.707 --> 00:01:30.269
+That’s 3,795 dollars. It’s the most expensive mistake in this pile, and it
+
+00:01:30.269 --> 00:01:32.894
+takes one formula to find it.
+
+00:01:33.665 --> 00:01:37.568
+You could say, “But the AI has already found both.”
+
+00:01:37.568 --> 00:01:38.770
+Yes, this time.
+
+00:01:39.036 --> 00:01:42.087
+With 300 invoices, it could miss one.
+
+00:01:42.087 --> 00:01:46.744
+A formula can’t. So let the AI read, and let Excel check.
+
+00:01:47.628 --> 00:01:49.856
+To recap. Count the rows.
+
+00:01:50.196 --> 00:01:54.064
+Three checks. The sum, the tax, and is it there twice?
+
+00:01:54.381 --> 00:01:57.114
+And then you only look at the red ones.
+
+00:01:57.377 --> 00:02:02.197
+Type the formulas yourself. And next, each invoice gets an account.
+
+00:02:02.197 --> 00:02:04.110
+And one of them needs two.

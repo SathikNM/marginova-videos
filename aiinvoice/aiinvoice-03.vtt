@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.011
+Lesson three. The numbers are right.
+
+00:00:03.011 --> 00:00:04.572
+Now, where do they go?
+
+00:00:04.852 --> 00:00:09.830
+Food, repairs, linen? Somebody has to choose an account for each invoice.
+
+00:00:09.830 --> 00:00:12.857
+And it should be the same one as last month.
+
+00:00:13.605 --> 00:00:16.334
+Here’s an invoice from the electrician.
+
+00:00:16.334 --> 00:00:20.360
+The first line is a repair. The kitchen lights work again.
+
+00:00:20.678 --> 00:00:25.500
+And the second line is a new air conditioner, for 1,900 dollars.
+
+00:00:25.500 --> 00:00:29.878
+It’s the same invoice, but it isn’t the same thing at all.
+
+00:00:29.878 --> 00:00:34.107
+We’ll have it for years. So it isn’t a cost of November.
+
+00:00:34.934 --> 00:00:40.517
+So we give the AI two things. Our list of accounts, with one sentence for each.
+
+00:00:40.517 --> 00:00:45.262
+This one says, “more than 1,000 dollars, and we have it for years”.
+
+00:00:45.592 --> 00:00:49.068
+And eight examples from last year. That’s the trick.
+
+00:00:49.068 --> 00:00:52.742
+It sees that a repair from BrightSpark went to repairs.
+
+00:00:52.742 --> 00:00:55.628
+And that a new heating went somewhere else.
+
+00:00:55.899 --> 00:00:59.510
+You don’t need 50 rules. Good examples are enough.
+
+00:01:00.405 --> 00:01:05.436
+If it isn’t sure, it asks. That’s much better than a wrong account that looks
+
+00:01:05.436 --> 00:01:05.888
+right.
+
+00:01:06.183 --> 00:01:10.887
+And we look for the two classics. Something that lasts for years, and something
+
+00:01:10.887 --> 00:01:12.710
+that belongs to another month.
+
+00:01:13.143 --> 00:01:14.322
+We send it.
+
+00:01:14.615 --> 00:01:18.079
+The air conditioner goes to machines and equipment.
+
+00:01:18.079 --> 00:01:20.411
+And the reason’s right next to it.
+
+00:01:20.674 --> 00:01:24.617
+And the garden. They’ve sent one invoice for three months.
+
+00:01:24.617 --> 00:01:29.028
+December hasn’t happened yet. So 300 dollars are paid in advance.
+
+00:01:29.334 --> 00:01:33.622
+And two questions for us. The water and the garden are from October.
+
+00:01:33.622 --> 00:01:36.792
+Did we already book something for them last month?
+
+00:01:36.792 --> 00:01:38.843
+It can’t know that. But you can.
+
+00:01:39.605 --> 00:01:44.098
+And that’s the finished sheet. Ten lines, and each one has an account.
+
+00:01:44.502 --> 00:01:50.203
+And at the bottom, the check. All lines together are 9,890.50.
+
+00:01:50.203 --> 00:01:56.266
+The invoices are the same. So nothing got lost when we split them.
+
+00:01:57.092 --> 00:02:01.475
+Let’s recap. Give it your accounts, and examples from last year.
+
+00:02:01.795 --> 00:02:05.270
+Split an invoice, if it has two different things on it.
+
+00:02:05.539 --> 00:02:08.126
+And ask which month it belongs to.
+
+00:02:08.410 --> 00:02:13.289
+Do it yourself, and then compare. Next, we ask a very simple question.
+
+00:02:13.289 --> 00:02:15.419
+Did we really get all of that?
