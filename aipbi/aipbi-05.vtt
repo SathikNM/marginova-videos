@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.205
+Last lesson. The page looks great, and you want to press the button.
+
+00:00:05.205 --> 00:00:09.025
+Please don’t. Not yet. Get a coffee, and do five tests.
+
+00:00:09.787 --> 00:00:16.333
+Here are five numbers from Excel. Now I open the report, and write down what it
+
+00:00:16.333 --> 00:00:19.606
+shows. All sales, fine. Old Town, fine.
+
+00:00:19.606 --> 00:00:20.997
+The margin, 44%.
+
+00:00:21.250 --> 00:00:24.853
+And it says, “look”. Why? We fixed that in lesson two!
+
+00:00:24.853 --> 00:00:29.962
+Yes. The measure’s right. But there’s a second page with the details, and the
+
+00:00:29.962 --> 00:00:32.517
+card there still shows the old column.
+
+00:00:32.517 --> 00:00:34.155
+It happens to everybody.
+
+00:00:34.476 --> 00:00:39.409
+And the last two. Fine, and fine. So four are ok, and one isn’t.
+
+00:00:39.409 --> 00:00:40.927
+That’s why we test.
+
+00:00:41.753 --> 00:00:44.224
+Before we publish, three more things.
+
+00:00:44.224 --> 00:00:49.168
+Who can see what? A shop manager should see their own shop, and not all the
+
+00:00:49.168 --> 00:00:49.689
+others.
+
+00:00:50.023 --> 00:00:52.919
+And we ask what it can’t check. Always.
+
+00:00:53.183 --> 00:00:54.362
+We send it.
+
+00:00:54.732 --> 00:00:57.807
+The margin. It’s found the wrong card, too.
+
+00:00:58.098 --> 00:01:03.626
+Then the role. One line of DAX. Whoever opens the report only sees the rows
+
+00:01:03.626 --> 00:01:08.645
+with their own e-mail address. And then you test it, with “View as”.
+
+00:01:09.063 --> 00:01:13.339
+Here’s a text for Copilot. We’ll talk about that in a second.
+
+00:01:13.662 --> 00:01:17.020
+And a message to the team. Start with the title.
+
+00:01:17.020 --> 00:01:20.310
+And please, don’t export it to Excel in secret.
+
+00:01:20.310 --> 00:01:21.818
+We all know somebody.
+
+00:01:22.078 --> 00:01:25.934
+And it says it clearly. It hasn’t seen our Power BI.
+
+00:01:25.934 --> 00:01:27.607
+The last look is ours.
+
+00:01:28.394 --> 00:01:31.262
+So, Copilot. It lives inside Power BI.
+
+00:01:31.262 --> 00:01:36.484
+You can ask it a question about the report, or let it write a measure.
+
+00:01:36.752 --> 00:01:42.653
+But it isn’t free. Your company needs a paid capacity, from Microsoft Fabric.
+
+00:01:42.653 --> 00:01:48.479
+A Pro licence alone isn’t enough. Ask your IT team, before you promise it to
+
+00:01:48.479 --> 00:01:49.160
+anybody.
+
+00:01:50.049 --> 00:01:54.187
+And if you have it, help it. Copilot doesn’t know your company.
+
+00:01:54.187 --> 00:01:55.739
+What does “sales” mean?
+
+00:01:56.100 --> 00:02:01.313
+What does “margin” mean? Without your text, it may take the average.
+
+00:02:01.313 --> 00:02:03.428
+And then we’re back at 44%.
+
+00:02:03.740 --> 00:02:06.184
+And “last year”? Until the same day.
+
+00:02:06.184 --> 00:02:09.884
+You write that once, and everybody gets better answers.
+
+00:02:10.631 --> 00:02:13.742
+And that’s it. Five tests, each time.
+
+00:02:14.018 --> 00:02:15.720
+Check who can see what.
+
+00:02:16.047 --> 00:02:19.825
+And explain what your words mean. People need that, too.
+
+00:02:20.184 --> 00:02:23.605
+There are three practice cases in the course files.
+
+00:02:23.605 --> 00:02:26.106
+And if somebody says, “Nice colours,”
+
+00:02:26.106 --> 00:02:29.989
+smile, and ask them what they saw. If they say, “Station,”
+
+00:02:29.989 --> 00:02:31.436
+you’ve done it right.

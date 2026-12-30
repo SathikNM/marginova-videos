@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.163
+Lesson three. It’s the 16th of December.
+
+00:00:04.163 --> 00:00:07.915
+The report says, “December, minus 47.7%.”
+
+00:00:07.915 --> 00:00:11.221
+And the boss has just called. Twice.
+
+00:00:11.962 --> 00:00:18.888
+Let’s look at it in Excel first. Last year, all of December.
+
+00:00:18.888 --> 00:00:20.818
+207,770 dollars.
+
+00:00:21.038 --> 00:00:25.678
+And this year, all of December. 108,660.
+
+00:00:25.678 --> 00:00:29.074
+So it’s true. It’s only half.
+
+00:00:29.346 --> 00:00:34.062
+But wait. What’s today? The 16th. This year only has two weeks.
+
+00:00:34.062 --> 00:00:35.609
+Of course it’s half!
+
+00:00:36.438 --> 00:00:39.279
+We tell Claude until when we have data.
+
+00:00:39.279 --> 00:00:42.903
+It can’t know that, and Power BI doesn’t tell you.
+
+00:00:43.230 --> 00:00:47.501
+And we ask for two measures. The normal one, and a fair one.
+
+00:00:47.767 --> 00:00:48.946
+We send it.
+
+00:00:49.317 --> 00:00:52.210
+And there’s the reason, in the first line.
+
+00:00:52.210 --> 00:00:54.498
+Half a month, against a full one.
+
+00:00:54.791 --> 00:00:58.630
+The normal measure is short. The same period, last year.
+
+00:00:58.630 --> 00:01:00.583
+But it takes the full month.
+
+00:01:01.007 --> 00:01:04.353
+The fair one first looks for the last day with sales.
+
+00:01:04.353 --> 00:01:07.142
+And then it stops last year on the same day.
+
+00:01:07.142 --> 00:01:09.559
+You don’t have to write that yourself.
+
+00:01:09.559 --> 00:01:12.657
+But you should be able to say it in one sentence.
+
+00:01:12.987 --> 00:01:18.401
+And now December is up, by 3.4%. The boss can breathe again.
+
+00:01:18.641 --> 00:01:21.636
+And you need a table with all the dates.
+
+00:01:21.636 --> 00:01:26.240
+Without gaps, from the 1st of January to the 31st of December.
+
+00:01:27.025 --> 00:01:32.204
+Excel says the same. The full month, minus 47.7.
+
+00:01:32.204 --> 00:01:34.847
+The same days, plus 3.4.
+
+00:01:35.083 --> 00:01:38.595
+And the whole year until now, plus 5.7%.
+
+00:01:38.595 --> 00:01:41.336
+That’s the number for our page.
+
+00:01:42.214 --> 00:01:45.810
+So, when you see a comparison, ask three questions.
+
+00:01:45.810 --> 00:01:49.961
+Until when do we have data? And write the date on the page.
+
+00:01:50.317 --> 00:01:53.362
+Does last year stop on the same day?
+
+00:01:53.667 --> 00:01:59.057
+And are there special days? If Easter was in March last year, and it’s in April
+
+00:01:59.057 --> 00:02:01.146
+now, both months look strange.
+
+00:02:01.891 --> 00:02:05.065
+Let’s recap. Know the last day of your data.
+
+00:02:05.352 --> 00:02:07.281
+Compare the same days.
+
+00:02:07.595 --> 00:02:10.595
+And explain the measure in one sentence.
+
+00:02:10.595 --> 00:02:12.937
+If you can’t, ask Claude again.
+
+00:02:13.289 --> 00:02:16.849
+Your turn now. And then, we throw away six charts.
+
+00:02:16.849 --> 00:02:18.315
+That’s the fun part.

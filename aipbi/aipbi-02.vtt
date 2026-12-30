@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.583
+Lesson two. Power BI has its own language for formulas.
+
+00:00:04.583 --> 00:00:10.197
+It’s called DAX. And it looks so much like Excel that you think you know it.
+
+00:00:10.472 --> 00:00:13.676
+You don’t. But Claude does. And you can check it.
+
+00:00:14.427 --> 00:00:19.875
+One thing you need to know. A column has a result in each row, like in Excel.
+
+00:00:20.191 --> 00:00:25.720
+A measure doesn’t. It waits. You click on Station, and it calculates Station.
+
+00:00:25.720 --> 00:00:28.769
+You click on July, and it calculates July.
+
+00:00:28.769 --> 00:00:30.824
+That’s why we want measures.
+
+00:00:31.656 --> 00:00:34.779
+We ask for four measures, and for simple words.
+
+00:00:34.779 --> 00:00:37.773
+Never paste something that you can’t explain.
+
+00:00:38.106 --> 00:00:42.291
+And somebody told us to take the average of the margins.
+
+00:00:42.291 --> 00:00:44.200
+It sounds logical. Is it?
+
+00:00:44.464 --> 00:00:45.643
+We send it.
+
+00:00:46.013 --> 00:00:51.509
+Here they are. Four lines. Add up the sales, add up the cost, take one from the
+
+00:00:51.509 --> 00:00:53.158
+other. And then divide.
+
+00:00:53.450 --> 00:00:56.056
+At the end. That’s the whole secret.
+
+00:00:56.056 --> 00:00:57.958
+First add up, then divide.
+
+00:00:58.378 --> 00:01:03.984
+Because the average says 44%, and the real margin’s 31.4.
+
+00:01:03.984 --> 00:01:09.784
+That’s 13 points! With 44%, you’d buy everybody a new bike.
+
+00:01:10.080 --> 00:01:15.498
+And one small thing. DIVIDE doesn’t show an error, if a shop has no sales.
+
+00:01:15.498 --> 00:01:17.954
+It just stays empty. Very polite.
+
+00:01:18.691 --> 00:01:21.751
+Let’s check one of them in Excel. The bikes.
+
+00:01:21.751 --> 00:01:24.607
+All sales since January, for product one.
+
+00:01:24.911 --> 00:01:28.256
+And the same for the cost. And there it is.
+
+00:01:28.256 --> 00:01:32.363
+22%. If Power BI shows the same, the measure’s right.
+
+00:01:32.363 --> 00:01:35.177
+If not, we don’t publish, we search.
+
+00:01:35.925 --> 00:01:41.721
+And here’s why it was so wrong. The bikes make most of the sales, and they have
+
+00:01:41.721 --> 00:01:45.778
+a small margin. Repairs are small, but they’ve got 70%.
+
+00:01:46.173 --> 00:01:51.746
+An average doesn’t know that. For an average, a new tyre is as important as
+
+00:01:51.746 --> 00:01:52.700
+fifty bikes.
+
+00:01:53.543 --> 00:01:56.722
+So. A measure calculates what you’re looking at.
+
+00:01:57.045 --> 00:01:59.461
+Add up first, and then divide.
+
+00:01:59.715 --> 00:02:02.309
+And check one of them in Excel.
+
+00:02:02.585 --> 00:02:09.023
+Try it yourself. And next, we’ve got a nervous boss, and a December that’s down
+
+00:02:09.023 --> 00:02:09.667
+by 48%.

@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.595
+Hi, and welcome. This is Bluebird Bikes.
+
+00:00:03.595 --> 00:00:09.032
+Four shops, two years of sales, and one report that nobody opens twice.
+
+00:00:09.304 --> 00:00:12.720
+We’ll build it again, with Power BI and with Claude.
+
+00:00:12.720 --> 00:00:15.234
+And we’ll check every number in Excel.
+
+00:00:15.234 --> 00:00:19.101
+Because a wrong number in a beautiful chart is still wrong.
+
+00:00:19.851 --> 00:00:23.425
+In Excel, you’d put everything into one big sheet.
+
+00:00:23.425 --> 00:00:27.630
+In Power BI, you don’t. In the middle, there are the sales.
+
+00:00:27.630 --> 00:00:29.733
+Just dates, IDs, and amounts.
+
+00:00:30.050 --> 00:00:34.199
+Around them, there are the things that you want to filter by.
+
+00:00:34.199 --> 00:00:38.214
+Shops, products, and dates. Each one is there exactly once.
+
+00:00:38.559 --> 00:00:42.726
+And the budget. It’s connected with the shops and the dates, too.
+
+00:00:42.726 --> 00:00:47.463
+It looks like a star. That’s all you need to know about data models today.
+
+00:00:48.287 --> 00:00:50.993
+But before we load anything, let’s look.
+
+00:00:50.993 --> 00:00:54.227
+This is the list of shops. There are four shops.
+
+00:00:54.227 --> 00:00:56.075
+So why are there five rows?
+
+00:00:56.345 --> 00:00:59.145
+Let’s count how often each ID is there.
+
+00:00:59.145 --> 00:01:01.246
+It should be one, everywhere.
+
+00:01:01.644 --> 00:01:07.156
+S3 is there twice. Old Town has moved, and somebody added a new row.
+
+00:01:07.156 --> 00:01:11.869
+That’s very human. And in Power BI, it’s a small disaster.
+
+00:01:12.635 --> 00:01:16.982
+Now Claude. We show it the tables, and we ask what could go wrong.
+
+00:01:16.982 --> 00:01:18.409
+Before it goes wrong.
+
+00:01:18.835 --> 00:01:22.688
+And we want one total. If that’s right, we can go on.
+
+00:01:23.009 --> 00:01:24.174
+We send it.
+
+00:01:24.405 --> 00:01:27.321
+It’s seen it, too. S3 is there twice.
+
+00:01:27.617 --> 00:01:32.708
+If you connect the tables, Old Town’s sales are there under both names.
+
+00:01:32.708 --> 00:01:35.537
+Confusing, but the total’s still right.
+
+00:01:35.808 --> 00:01:40.996
+If you merge them, it’s worse. Then you’ve got 600,000 dollars more.
+
+00:01:40.996 --> 00:01:44.079
+Congratulations! Only, they don’t exist.
+
+00:01:44.470 --> 00:01:53.007
+So here’s our number. 2,389,400. If Power BI shows almost three million, we
+
+00:01:53.007 --> 00:01:54.130
+know why.
+
+00:01:54.934 --> 00:02:00.577
+And in the sheet Check, Excel says the same.
+
+00:02:00.577 --> 00:02:01.956
+2,389,400.
+
+00:02:02.219 --> 00:02:05.165
+And that’s the wrong one, with Old Town twice.
+
+00:02:05.165 --> 00:02:07.735
+Write the right one on a piece of paper.
+
+00:02:07.735 --> 00:02:08.675
+We’ll need it.
+
+00:02:09.425 --> 00:02:13.176
+Quick recap. Sales in the middle, and the lists around them.
+
+00:02:13.472 --> 00:02:15.704
+Each ID is there once.
+
+00:02:16.004 --> 00:02:19.238
+And check one total, before you draw anything.
+
+00:02:19.595 --> 00:02:25.062
+Your turn. And next, we write a formula in a language that looks like Excel,
+
+00:02:25.062 --> 00:02:25.843
+and isn’t.
