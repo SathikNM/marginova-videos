@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.390
+Last lesson. We’ve got good queries now.
+
+00:00:03.390 --> 00:00:07.055
+But next month, there’s new data. And new mistakes.
+
+00:00:07.055 --> 00:00:09.663
+So we let the database check itself.
+
+00:00:10.423 --> 00:00:12.799
+We ask for five tests, in one query.
+
+00:00:12.799 --> 00:00:15.239
+The answer should be zero, each time.
+
+00:00:15.239 --> 00:00:18.451
+Then you don’t have to think on a Monday morning.
+
+00:00:18.720 --> 00:00:22.853
+And a colleague has sent us a line, “to clean up the status”.
+
+00:00:22.853 --> 00:00:24.719
+How kind. Should we run it?
+
+00:00:25.039 --> 00:00:26.255
+We send it.
+
+00:00:26.565 --> 00:00:30.736
+Here are the tests. Two of them compare us with the ledger.
+
+00:00:31.065 --> 00:00:34.794
+And one says, “look”. That’s our customer with the minus.
+
+00:00:34.794 --> 00:00:37.174
+They’ve paid the same invoice twice.
+
+00:00:37.174 --> 00:00:40.711
+The ledger can’t see that, because the total is right.
+
+00:00:40.984 --> 00:00:44.488
+And the line from our colleague? Please, no!
+
+00:00:44.488 --> 00:00:49.083
+It would change all 817 invoices. The cancelled ones, too.
+
+00:00:49.083 --> 00:00:52.120
+With one click, and without an “undo”.
+
+00:00:52.511 --> 00:00:57.732
+So get a login that can only read. Then nothing can happen, not even on a
+
+00:00:57.732 --> 00:00:59.002
+Friday afternoon.
+
+00:00:59.292 --> 00:01:03.416
+And it’s honest. If the ledger’s wrong, the tests won’t see it.
+
+00:01:04.340 --> 00:01:07.660
+Let’s run it. It’s long, and that’s fine.
+
+00:01:07.660 --> 00:01:11.770
+You only read the result. Ok, ok, ok, look, and ok.
+
+00:01:12.083 --> 00:01:16.073
+And who is it? Bright Logistics. 600 dollars, two payments.
+
+00:01:16.073 --> 00:01:19.864
+So we call them, and tell them that they get money back.
+
+00:01:19.864 --> 00:01:22.325
+That’s the nicest call of the month.
+
+00:01:23.068 --> 00:01:28.076
+If an AI, or a colleague, sends you a query, look at the first word.
+
+00:01:28.076 --> 00:01:31.488
+SELECT is fine. And WITH is usually fine, too.
+
+00:01:31.488 --> 00:01:32.577
+It only reads.
+
+00:01:32.878 --> 00:01:37.588
+But if you see UPDATE, DELETE, or DROP, take your hand off the mouse.
+
+00:01:37.588 --> 00:01:40.011
+That’s a job for IT, with a backup.
+
+00:01:40.767 --> 00:01:43.392
+So here’s how you do it from now on.
+
+00:01:43.392 --> 00:01:45.308
+Let it explain the tables.
+
+00:01:45.705 --> 00:01:48.473
+Get the query, and a small example.
+
+00:01:48.821 --> 00:01:50.983
+Compare it with the ledger.
+
+00:01:51.293 --> 00:01:56.255
+And save it, together with a test. Next month, you just press the arrow.
+
+00:01:57.000 --> 00:02:00.593
+And that’s it. Five tests, before each report.
+
+00:02:00.875 --> 00:02:03.218
+A login that can only read.
+
+00:02:03.531 --> 00:02:05.478
+And look at the first word.
+
+00:02:05.835 --> 00:02:09.244
+There are three practice cases in the course files.
+
+00:02:09.244 --> 00:02:14.292
+And when the person who knows SQL comes back from holiday, tell them you had
+
+00:02:14.292 --> 00:02:17.570
+only one question. Where do they keep the coffee?

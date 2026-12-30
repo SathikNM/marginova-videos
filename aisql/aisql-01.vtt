@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.795
+Hi, and welcome. You’ve got a question about your numbers.
+
+00:00:04.795 --> 00:00:10.327
+The answer’s in a database. And the one person who knows SQL is on holiday.
+
+00:00:10.602 --> 00:00:14.519
+Now, you can ask an AI. It writes a query in five seconds.
+
+00:00:14.519 --> 00:00:18.436
+But is it the right one? That’s what this course is about.
+
+00:00:18.436 --> 00:00:20.959
+You won’t write SQL. You’ll check it.
+
+00:00:21.708 --> 00:00:26.167
+This is Copper Kettle. They lease coffee machines to offices.
+
+00:00:26.167 --> 00:00:30.052
+And this is their database, opened in a free program.
+
+00:00:30.052 --> 00:00:31.778
+It’s called DB Browser.
+
+00:00:32.093 --> 00:00:36.948
+A table is just like a sheet. These are the customers, 40 offices.
+
+00:00:36.948 --> 00:00:41.658
+And here are the invoices. With a date, an amount, and a status.
+
+00:00:41.658 --> 00:00:43.760
+We’ll come back to that one.
+
+00:00:44.099 --> 00:00:47.660
+Here are the payments. And here’s the best table for us.
+
+00:00:47.660 --> 00:00:51.221
+The ledger. Because that’s where we’ll check everything.
+
+00:00:52.045 --> 00:00:55.473
+Now, most people start with, “Give me the revenue.”
+
+00:00:55.473 --> 00:01:00.748
+We don’t. First, we ask how the tables work, and where we could count something
+
+00:01:00.748 --> 00:01:01.209
+twice.
+
+00:01:01.480 --> 00:01:05.327
+And then, my favourite sentence. “Don’t guess, ask me.”
+
+00:01:05.728 --> 00:01:06.944
+We send it.
+
+00:01:07.204 --> 00:01:09.995
+It explains the tables. And it warns us.
+
+00:01:09.995 --> 00:01:15.443
+An invoice can have two payments. Remember that, we’ll need it in lesson three.
+
+00:01:15.865 --> 00:01:19.811
+And here’s what it doesn’t know. That’s the best part of the answer.
+
+00:01:20.145 --> 00:01:22.908
+What does “void” mean? Cancelled, probably.
+
+00:01:22.908 --> 00:01:27.681
+Only you know that. A computer that asks is worth much more than one that’s
+
+00:01:27.681 --> 00:01:28.058
+sure.
+
+00:01:28.325 --> 00:01:31.747
+And we get a check. The ledger should have the same number.
+
+00:01:32.548 --> 00:01:37.561
+Let’s look at the status first. I paste the query, and press the little arrow.
+
+00:01:37.561 --> 00:01:40.227
+How many invoices are there for each one?
+
+00:01:40.505 --> 00:01:44.412
+There are 22 cancelled invoices, and three drafts.
+
+00:01:44.412 --> 00:01:48.166
+That’s almost 11,000 dollars that isn’t revenue.
+
+00:01:48.557 --> 00:01:53.182
+So we only take the open and the paid ones.
+
+00:01:53.182 --> 00:01:58.859
+And we get 361,780 dollars. Now let’s ask the ledger.
+
+00:01:59.179 --> 00:02:06.055
+Revenue, 361,780. With a minus, because accountants like it that way.
+
+00:02:06.055 --> 00:02:11.360
+It’s the same number. So now, we can trust our query.
+
+00:02:12.136 --> 00:02:15.641
+Quick recap. First, let it explain the tables.
+
+00:02:15.898 --> 00:02:17.630
+Then, let it ask you.
+
+00:02:17.910 --> 00:02:21.379
+And find one number in the ledger that proves it.
+
+00:02:21.706 --> 00:02:24.693
+Your turn. And next, we lose a whole day.
+
+00:02:24.693 --> 00:02:27.254
+Each month. And nobody has noticed.
