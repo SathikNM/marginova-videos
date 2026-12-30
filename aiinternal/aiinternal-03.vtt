@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:06.085
+Lesson three. In the old days, you took 25 papers out of a box, and looked at
+
+00:00:06.085 --> 00:00:09.163
+them. If they were fine, the box was fine.
+
+00:00:09.163 --> 00:00:11.813
+Nobody had the time for all of them.
+
+00:00:11.813 --> 00:00:16.252
+But now, the box is a table. And a formula doesn’t get tired.
+
+00:00:17.011 --> 00:00:23.617
+Here are all 640 refunds. And 240 of them are above 100 dollars.
+
+00:00:23.617 --> 00:00:25.853
+So who approved them?
+
+00:00:26.086 --> 00:00:30.480
+We write the rule as a formula. Up to 100, we don’t care.
+
+00:00:30.480 --> 00:00:36.390
+If there’s no name, it’s missing. And if it’s the same person as at the till,
+
+00:00:36.390 --> 00:00:40.860
+that’s an own refund. And then we copy it down, 640 times.
+
+00:00:41.170 --> 00:00:45.158
+And there they are. Somebody has approved their own refund.
+
+00:00:45.158 --> 00:00:47.551
+And here, a whole group is missing.
+
+00:00:48.386 --> 00:00:53.455
+So we ask for the numbers. And we’d like to know what 25 would have found.
+
+00:00:53.787 --> 00:00:57.853
+And what can the test not see? You know that question by now.
+
+00:00:58.124 --> 00:00:59.303
+We send it.
+
+00:00:59.673 --> 00:01:03.207
+31 are wrong. Almost 13%.
+
+00:01:03.432 --> 00:01:07.416
+And with 25 by chance? One. You’d have written, “It works.”
+
+00:01:07.416 --> 00:01:09.143
+And you’d have gone home.
+
+00:01:09.568 --> 00:01:13.401
+And here’s the pattern. Shop 4 has 14, all on one day.
+
+00:01:13.401 --> 00:01:16.607
+That’s not a habit. Something happened there.
+
+00:01:16.929 --> 00:01:21.450
+And this is what it can’t see. An approval that’s there, and still wrong.
+
+00:01:21.450 --> 00:01:26.095
+It checks for a name. It doesn’t check if this person was even in the shop.
+
+00:01:26.363 --> 00:01:28.882
+And now, please don’t write a report.
+
+00:01:28.882 --> 00:01:30.142
+Make a phone call.
+
+00:01:30.934 --> 00:01:34.992
+So. Turn the rule into a formula, and test everything.
+
+00:01:35.259 --> 00:01:36.599
+Look for groups.
+
+00:01:36.988 --> 00:01:39.023
+And call, before you write.
+
+00:01:39.376 --> 00:01:44.828
+Try it yourself. In the next lesson, a phone call takes 14 away.
+
+00:01:44.828 --> 00:01:47.763
+And a boring list from HR adds 18.
