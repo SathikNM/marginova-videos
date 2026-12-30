@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.991
+Last lesson. The app’s been running for two months.
+
+00:00:03.991 --> 00:00:06.609
+The calls went from nine a day to two.
+
+00:00:06.609 --> 00:00:10.906
+Finance is happy. Sales is happy. The customers are very happy.
+
+00:00:10.906 --> 00:00:13.189
+And that should make you nervous.
+
+00:00:13.952 --> 00:00:16.528
+These are all 24 quotes from November.
+
+00:00:16.528 --> 00:00:19.170
+People have copied them out of the app.
+
+00:00:19.170 --> 00:00:22.803
+And we calculate what each discount costs, in dollars.
+
+00:00:23.070 --> 00:00:26.732
+And then the margin, like always. On the new price.
+
+00:00:27.048 --> 00:00:31.223
+And now look at this column. 30.1%.
+
+00:00:31.223 --> 00:00:35.630
+30.0. 30.0 again. Do you see it, too?
+
+00:00:36.417 --> 00:00:40.663
+11 of 24 quotes are between 30 and 30.5%.
+
+00:00:40.663 --> 00:00:46.021
+That’s the last green number before it turns yellow.
+
+00:00:46.021 --> 00:00:50.065
+And the discount went from 6.1% to 9.2.
+
+00:00:50.362 --> 00:00:55.452
+And that’s 8,553 dollars more, in one month.
+
+00:00:56.157 --> 00:01:00.484
+So is it a success? And don’t only look at the calls that we save.
+
+00:01:00.484 --> 00:01:03.068
+That’s the number that everybody loves.
+
+00:01:03.473 --> 00:01:04.689
+We send it.
+
+00:01:04.947 --> 00:01:09.462
+It says, the app is right. But it’s teaching people to give the highest
+
+00:01:09.462 --> 00:01:10.089
+discount.
+
+00:01:10.518 --> 00:01:14.415
+People type 10. Green. 11. Green. 13.
+
+00:01:14.415 --> 00:01:18.620
+Yellow. So, 12.9 it is. I’d do the same.
+
+00:01:18.909 --> 00:01:22.746
+We save 15 hours, and we lose over 8,000 dollars.
+
+00:01:22.746 --> 00:01:24.588
+That’s not a good deal.
+
+00:01:24.840 --> 00:01:27.654
+So there’s one new line in version three.
+
+00:01:27.654 --> 00:01:31.741
+It shows what the discount costs. It’s still their decision.
+
+00:01:31.741 --> 00:01:33.148
+But now they see it.
+
+00:01:33.454 --> 00:01:36.023
+And it’s honest. It can’t prove it.
+
+00:01:36.023 --> 00:01:38.948
+In November, everybody wants a discount.
+
+00:01:38.948 --> 00:01:40.804
+So look again in January.
+
+00:01:41.556 --> 00:01:45.255
+And here it is. 5% costs us 500 dollars.
+
+00:01:45.255 --> 00:01:48.864
+That’s 14% of the profit. 5 becomes 14.
+
+00:01:48.864 --> 00:01:52.654
+Most people have never seen it like that.
+
+00:01:53.031 --> 00:01:58.425
+And there’s a list for the quotes, and a button that copies them into Excel.
+
+00:01:58.425 --> 00:02:00.878
+One file. No server, and no login.
+
+00:02:01.725 --> 00:02:04.677
+And that’s it. Look at what people do with it.
+
+00:02:05.002 --> 00:02:06.918
+Show them what it costs.
+
+00:02:07.173 --> 00:02:09.632
+And look again, after two months.
+
+00:02:09.917 --> 00:02:13.434
+There are three practice cases in the course files.
+
+00:02:13.434 --> 00:02:18.847
+Start with the loan calculator. And if somebody asks who’s programmed your app,
+
+00:02:18.847 --> 00:02:22.094
+just say, “Oh, that? I only wrote half a page.”

@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.007
+Hi, and welcome. In this course, you’ll build an app.
+
+00:00:04.007 --> 00:00:06.410
+A real one, that opens in a browser.
+
+00:00:06.410 --> 00:00:11.281
+And no, you won’t write any code. You’ll write half a page of English, and
+
+00:00:11.281 --> 00:00:13.229
+that’s harder than it sounds.
+
+00:00:13.512 --> 00:00:18.872
+This is Kestrel Kitchens. Nine salespeople, and all day, they call finance.
+
+00:00:18.872 --> 00:00:21.764
+“The customer wants 10%. Can I say yes?”
+
+00:00:21.764 --> 00:00:24.726
+The answer’s always the same calculation.
+
+00:00:24.726 --> 00:00:26.066
+So that’s our app.
+
+00:00:26.811 --> 00:00:32.338
+But not each idea is an app. If many people ask the same thing, and there’s one
+
+00:00:32.338 --> 00:00:34.204
+clear rule, that’s an app.
+
+00:00:34.520 --> 00:00:37.734
+The budget? That’s a sheet. Only you work with it.
+
+00:00:37.734 --> 00:00:40.066
+And you want to see all the numbers.
+
+00:00:40.414 --> 00:00:43.761
+And who gets a raise? Please don’t build that one.
+
+00:00:44.583 --> 00:00:48.765
+So we describe our idea. And then the most important sentence.
+
+00:00:48.765 --> 00:00:52.615
+“Don’t build anything yet.” Because an AI loves to build.
+
+00:00:52.615 --> 00:00:56.067
+You’d have an app in one minute, and the wrong one.
+
+00:00:56.337 --> 00:00:57.516
+We send it.
+
+00:00:57.887 --> 00:01:01.260
+And look at the first question. Margin on what?
+
+00:01:01.260 --> 00:01:04.704
+On the price, or on the cost? Remember this one.
+
+00:01:04.704 --> 00:01:05.899
+It’ll come back.
+
+00:01:06.188 --> 00:01:10.571
+Here’s our half page. Who, what do they type, and what do they see?
+
+00:01:10.998 --> 00:01:15.171
+And what it doesn’t do. That line saves you a lot of trouble.
+
+00:01:15.171 --> 00:01:17.662
+No customer names, and no approvals.
+
+00:01:17.986 --> 00:01:20.631
+And then, it wants us to write the tests.
+
+00:01:20.631 --> 00:01:25.354
+Without it. That’s clever. If the same person writes the app and the test,
+
+00:01:25.354 --> 00:01:26.991
+nobody finds the mistake.
+
+00:01:27.257 --> 00:01:29.682
+And it’s right about the calls, too.
+
+00:01:29.682 --> 00:01:32.632
+Sometimes, somebody in finance asked “why?”.
+
+00:01:32.632 --> 00:01:33.877
+Keep that in mind.
+
+00:01:34.671 --> 00:01:40.189
+So we write ten quotes in Excel. First the new price, after the discount.
+
+00:01:40.456 --> 00:01:44.309
+And then the margin. Profit, divided by the new price.
+
+00:01:44.309 --> 00:01:46.622
+That’s how finance does it here.
+
+00:01:47.019 --> 00:01:50.371
+And we don’t only take the easy ones.
+
+00:01:50.371 --> 00:01:56.370
+This one’s exactly 30%. And here, somebody has typed 120% discount.
+
+00:01:56.370 --> 00:01:58.752
+It’ll happen. On a Friday.
+
+00:01:59.581 --> 00:02:03.123
+So. Many people, and one rule. Then it’s an app.
+
+00:02:03.438 --> 00:02:06.695
+Write half a page. Also what it doesn’t do.
+
+00:02:06.952 --> 00:02:09.143
+And write your tests first.
+
+00:02:09.422 --> 00:02:12.522
+Your turn. And in the next lesson, we build it.
+
+00:02:12.522 --> 00:02:14.136
+It takes about a minute.
