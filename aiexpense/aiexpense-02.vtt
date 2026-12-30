@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.338
+Lesson two. We’ve got the rules. Now we’ve got two helpers.
+
+00:00:04.338 --> 00:00:08.303
+One’s good with numbers, and the other one’s good with words.
+
+00:00:08.587 --> 00:00:10.557
+Let’s start with the numbers.
+
+00:00:11.306 --> 00:00:14.417
+How much is it for one person, or for one night?
+
+00:00:14.417 --> 00:00:18.355
+The amount, divided by the people. Then we look up the limit.
+
+00:00:18.355 --> 00:00:21.022
+That comes from the sheet with the rules.
+
+00:00:21.345 --> 00:00:26.781
+And how much is too much? Everything above the limit, but never less than zero.
+
+00:00:26.781 --> 00:00:28.140
+And I copy it down.
+
+00:00:28.484 --> 00:00:34.631
+Four lines are red. Marco’s dinner is 146 dollars above the limit.
+
+00:00:34.631 --> 00:00:39.494
+And Lena’s taxi is 14 above. OK, we’ll survive that.
+
+00:00:39.801 --> 00:00:43.476
+And the last one. Above 25 dollars, and no receipt?
+
+00:00:43.476 --> 00:00:46.940
+Then it says, “Missing.” There are two of those.
+
+00:00:47.688 --> 00:00:53.559
+And now the words. Excel sees 75 dollars, with a receipt, and says nothing.
+
+00:00:53.559 --> 00:00:55.181
+It can’t read “spa”.
+
+00:00:55.573 --> 00:00:58.990
+And for each line, we want a harmless reason, too.
+
+00:00:58.990 --> 00:01:01.671
+That’s important. We’re not the police.
+
+00:01:01.963 --> 00:01:03.142
+We send it.
+
+00:01:03.535 --> 00:01:06.245
+There’s the spa. It’s probably private.
+
+00:01:06.245 --> 00:01:08.414
+Or it’s just the wrong receipt.
+
+00:01:08.739 --> 00:01:11.030
+And this one’s nice. Priya and Ben.
+
+00:01:11.030 --> 00:01:14.850
+The same restaurant, the same evening, and the same amount.
+
+00:01:14.850 --> 00:01:16.951
+Did we pay for one dinner twice?
+
+00:01:17.216 --> 00:01:25.733
+And the camera. 489 and 310. Each part’s below 500, but together, it’s 799.
+
+00:01:25.733 --> 00:01:29.095
+So Ben should’ve asked first.
+
+00:01:29.355 --> 00:01:34.980
+And Tom’s hotel was too expensive. But there was a trade fair, and everything
+
+00:01:34.980 --> 00:01:37.360
+was full. So we let that one go.
+
+00:01:38.111 --> 00:01:41.579
+So you need both. Excel never misses a number.
+
+00:01:41.973 --> 00:01:44.931
+And the AI understands what the words mean.
+
+00:01:44.931 --> 00:01:48.563
+If you only take one of them, you’ll miss half of it.
+
+00:01:49.413 --> 00:01:52.151
+To recap. Excel checks the numbers.
+
+00:01:52.462 --> 00:01:54.778
+The AI reads the words.
+
+00:01:55.013 --> 00:01:58.569
+And for each question, think of a harmless reason.
+
+00:01:58.857 --> 00:02:03.212
+Type the formulas yourself. And next, we leave the dinners alone.
+
+00:02:03.212 --> 00:02:05.983
+Because the real money is somewhere else.

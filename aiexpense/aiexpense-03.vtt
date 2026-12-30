@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.816
+Lesson three. If you forget to pay a supplier, they’ll call you.
+
+00:00:04.816 --> 00:00:05.547
+Very soon.
+
+00:00:05.828 --> 00:00:08.743
+But if you pay them twice? Some will tell you.
+
+00:00:08.743 --> 00:00:11.411
+And some will wait, and see if you notice.
+
+00:00:12.163 --> 00:00:16.348
+Here are 24 payments. Look at this number.
+
+00:00:16.348 --> 00:00:20.339
+BS, 1042. And down here, it’s only 1042.
+
+00:00:20.339 --> 00:00:23.648
+For Excel, that’s something else.
+
+00:00:23.937 --> 00:00:28.081
+So we make it simple. We only take the last three characters.
+
+00:00:28.081 --> 00:00:31.290
+Then a dash or a space doesn’t matter any more.
+
+00:00:31.636 --> 00:00:36.303
+And then we count. How often do we have this amount, with these three
+
+00:00:36.303 --> 00:00:38.703
+characters? One is fine. Two isn’t.
+
+00:00:39.034 --> 00:00:44.882
+And there they are. The catering, 3,480 dollars.
+
+00:00:44.882 --> 00:00:48.941
+And the tents, 1,265. Paid twice.
+
+00:00:49.641 --> 00:00:52.500
+But a formula only finds what you tell it.
+
+00:00:52.500 --> 00:00:55.759
+So we ask Claude for the ones that it can’t see.
+
+00:00:56.161 --> 00:00:58.665
+And which ones look bad, but are fine?
+
+00:00:58.665 --> 00:01:01.748
+Otherwise, you’ll call five people for nothing.
+
+00:01:02.044 --> 00:01:03.223
+We send it.
+
+00:01:03.615 --> 00:01:13.590
+And here’s one. 7781, and 7718. The same amount, but somebody has mixed up two
+
+00:01:13.590 --> 00:01:14.600
+digits.
+
+00:01:14.865 --> 00:01:18.409
+And the lights. 1,800, and then 1,980.
+
+00:01:18.409 --> 00:01:25.678
+That’s exactly 10% more. So we’ve paid it once without tax, and then again with
+
+00:01:25.678 --> 00:01:28.495
+tax. I’d never have seen that.
+
+00:01:28.734 --> 00:01:32.229
+And the parking? The same amount, five times.
+
+00:01:32.229 --> 00:01:35.724
+But that’s the rent. Each month, 320 dollars.
+
+00:01:35.724 --> 00:01:36.939
+So that’s fine.
+
+00:01:37.236 --> 00:01:45.397
+Together, 7,485 dollars. For that, you can go to Luigi’s 85 times.
+
+00:01:46.100 --> 00:01:50.728
+How does this happen? The supplier’s on the list twice, with two names.
+
+00:01:51.131 --> 00:01:55.383
+Or the invoice comes by e-mail, and then again by post.
+
+00:01:55.733 --> 00:01:59.062
+Or two people want to help, and both of them pay it.
+
+00:01:59.387 --> 00:02:03.344
+Or a reminder comes, and it looks like a new invoice.
+
+00:02:03.344 --> 00:02:07.008
+Nobody’s stupid here. It’s just a normal Tuesday.
+
+00:02:07.747 --> 00:02:10.465
+Let’s recap. Make the number simple.
+
+00:02:10.750 --> 00:02:12.786
+Count how often it’s there.
+
+00:02:13.111 --> 00:02:16.232
+And let the AI look for the strange ones.
+
+00:02:16.583 --> 00:02:19.029
+Try to find the other two yourself.
+
+00:02:19.029 --> 00:02:22.699
+And next, we ask for the money, and we talk to Marco.
+
+00:02:22.699 --> 00:02:23.718
+In that order.
