@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.954
+Lesson three. If you say “NPV” in a meeting, half of the people look at their
+
+00:00:05.954 --> 00:00:09.870
+phones. If you say, “it earns 16 percent”, they listen.
+
+00:00:10.148 --> 00:00:14.053
+That’s the IRR. It’s useful, and it can fool you.
+
+00:00:14.790 --> 00:00:18.671
+The IRR is what this project earns in a year.
+
+00:00:18.671 --> 00:00:23.988
+Here’s the function. 16.1 percent. We want 10, so that’s good.
+
+00:00:24.290 --> 00:00:27.528
+And do you know what it really is? Watch.
+
+00:00:27.528 --> 00:00:32.694
+If I put this 16.14 percent in as our rate, the NPV’s almost zero.
+
+00:00:32.694 --> 00:00:36.781
+So the IRR’s the rate where you earn nothing on top.
+
+00:00:36.781 --> 00:00:39.249
+Everything below that is a yes.
+
+00:00:40.074 --> 00:00:45.750
+Now somebody has another idea. A bread slicer for 40 thousand dollars.
+
+00:00:45.750 --> 00:00:49.348
+It saves 16 thousand a year, for five years.
+
+00:00:49.667 --> 00:00:55.104
+What’s the IRR? 16 for the oven, and almost 29 for the slicer.
+
+00:00:55.104 --> 00:00:57.434
+So the slicer wins, right?
+
+00:00:57.684 --> 00:01:03.439
+And now the NPV. 96 thousand dollars for the oven, and 21 for the slicer.
+
+00:01:03.439 --> 00:01:07.095
+If you can only do one of them, take the oven.
+
+00:01:07.095 --> 00:01:09.973
+You can’t pay salaries with percent.
+
+00:01:10.861 --> 00:01:15.465
+So the IRR fools you, if one project’s big and one’s small.
+
+00:01:15.465 --> 00:01:19.378
+Or if one runs three years, and the other one ten.
+
+00:01:19.662 --> 00:01:24.569
+And if you have to pay a lot again in the middle, there can even be two
+
+00:01:24.569 --> 00:01:28.113
+answers. So I show the IRR, because people like it.
+
+00:01:28.113 --> 00:01:33.498
+But I decide with the NPV. And if you’d buy the short one again when it’s worn
+
+00:01:33.498 --> 00:01:35.611
+out, compare the NPV per year.
+
+00:01:36.533 --> 00:01:41.027
+So, a quick recap. The IRR is what it earns in a year.
+
+00:01:41.337 --> 00:01:45.045
+A big percent of a small thing is still a small thing.
+
+00:01:45.306 --> 00:01:49.352
+So show the IRR, and decide with the NPV.
+
+00:01:49.629 --> 00:01:53.979
+Now you. After that, we have six ideas, and not enough money.

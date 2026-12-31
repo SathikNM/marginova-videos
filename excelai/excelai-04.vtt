@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.145
+Lesson four. The list is clean, so now the report.
+
+00:00:04.145 --> 00:00:06.075
+Four branches, six months.
+
+00:00:06.351 --> 00:00:09.597
+You could write 24 formulas. Or one.
+
+00:00:10.325 --> 00:00:15.501
+We tell it what’s in the table. And one detail, that the months are real dates.
+
+00:00:15.501 --> 00:00:18.672
+If they’re only words, you need another formula.
+
+00:00:18.672 --> 00:00:21.778
+And we ask for one that we can copy everywhere.
+
+00:00:22.099 --> 00:00:27.425
+And here it comes. One formula, with the dollar signs in the right places.
+
+00:00:27.766 --> 00:00:30.896
+Then what it sees. March is the best month.
+
+00:00:30.896 --> 00:00:33.955
+Harbor goes up, and then it falls in June.
+
+00:00:34.283 --> 00:00:36.794
+And what it can’t see. Why Harbor fell.
+
+00:00:36.794 --> 00:00:40.498
+“Look at the biggest rentals, before you write a comment.”
+
+00:00:40.498 --> 00:00:41.628
+So let’s do that.
+
+00:00:42.384 --> 00:00:44.860
+The formula goes into the first cell.
+
+00:00:44.860 --> 00:00:49.553
+It adds the amount if the branch fits, and if the date’s in that month.
+
+00:00:49.957 --> 00:00:53.331
+Copy it across, and then down. 24 cells.
+
+00:00:53.331 --> 00:00:55.635
+And the total on the right.
+
+00:00:55.914 --> 00:00:59.868
+And the total at the bottom. 75,659.
+
+00:00:59.868 --> 00:01:03.608
+That’s the number from lesson two.
+
+00:01:03.992 --> 00:01:08.308
+And Harbor. 8,662 in May, and 1,289 in June.
+
+00:01:08.308 --> 00:01:15.790
+That looks like a disaster. If you send this without a word, somebody’s going
+
+00:01:15.790 --> 00:01:18.476
+to call the branch manager.
+
+00:01:19.261 --> 00:01:25.702
+So I sorted the list by amount. And in May, there were two party tents, for 30
+
+00:01:25.702 --> 00:01:29.697
+days each. 5,700 dollars. Probably one festival.
+
+00:01:29.944 --> 00:01:34.430
+Take that out, and Harbor still went down, but it’s a different story.
+
+00:01:34.430 --> 00:01:38.917
+So the comment’s now, “two long tent rentals in May, and a slow June”.
+
+00:01:38.917 --> 00:01:42.583
+The AI found the strange number. The reason came from us.
+
+00:01:42.583 --> 00:01:44.479
+That’s how you work together.
+
+00:01:45.274 --> 00:01:50.458
+Let’s recap. Describe the table. What’s in the rows, and what’s in the columns.
+
+00:01:50.735 --> 00:01:54.170
+Ask for one formula that works in all cells.
+
+00:01:54.561 --> 00:01:57.642
+And look at the list before you write a comment.
+
+00:01:58.004 --> 00:02:01.953
+Now you. One more lesson, and it’s about not getting fooled.

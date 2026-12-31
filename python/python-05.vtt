@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.377
+Last lesson. You’ve seen all the parts now.
+
+00:00:03.377 --> 00:00:06.844
+So let’s put them into one box that does everything.
+
+00:00:07.126 --> 00:00:10.851
+And we don’t type it. We ask for it, and then we read it.
+
+00:00:11.601 --> 00:00:16.135
+We tell Claude which files we have, and which columns are in them.
+
+00:00:16.135 --> 00:00:21.008
+And the important part, “stop with a clear message if a gym’s missing”.
+
+00:00:21.008 --> 00:00:23.376
+We learned that one in lesson two.
+
+00:00:23.696 --> 00:00:26.865
+And here’s the script. You can read this now.
+
+00:00:26.865 --> 00:00:31.069
+Read all the files. Then “assert”. That’s the only new word.
+
+00:00:31.069 --> 00:00:34.169
+It means, this has to be true, or stop here.
+
+00:00:34.512 --> 00:00:37.462
+So if a gym’s missing, you get no report.
+
+00:00:37.462 --> 00:00:39.991
+And that’s better than a wrong one.
+
+00:00:40.319 --> 00:00:49.227
+And it tells us what to check. 504 rows, and a profit of 1,457,189.
+
+00:00:49.227 --> 00:00:53.157
+We know both numbers already.
+
+00:00:53.844 --> 00:00:58.222
+So I copy it into the notebook. You see the same four parts.
+
+00:00:58.222 --> 00:01:01.882
+Read, check, two tables, and write the Excel file.
+
+00:01:02.280 --> 00:01:05.790
+And run. Done, 504 rows, and the right profit.
+
+00:01:05.790 --> 00:01:11.467
+If it’s red, don’t panic. Copy the error back to Claude, and it’ll tell you
+
+00:01:11.467 --> 00:01:12.513
+what’s wrong.
+
+00:01:13.283 --> 00:01:17.427
+And here’s the Excel file. It’s plain, but everything’s there.
+
+00:01:17.427 --> 00:01:21.177
+The profit by gym and month, with the Airport in August.
+
+00:01:21.603 --> 00:01:26.148
+And on the second sheet, the difference from the budget, with the worst line
+
+00:01:26.148 --> 00:01:28.687
+first. So your colleagues still get Excel.
+
+00:01:28.687 --> 00:01:31.934
+They don’t have to know that there’s Python behind it.
+
+00:01:32.755 --> 00:01:35.409
+Three things before you use it at work.
+
+00:01:35.409 --> 00:01:39.390
+The script only reads the files, and it never changes them.
+
+00:01:39.390 --> 00:01:42.906
+Keep it like that. And check two numbers each month.
+
+00:01:42.906 --> 00:01:44.565
+The rows, and the total.
+
+00:01:44.827 --> 00:01:47.275
+And show somebody else how to run it.
+
+00:01:47.275 --> 00:01:50.498
+Write three sentences at the top of the notebook.
+
+00:01:50.498 --> 00:01:53.011
+Because one day, you’ll be on holiday.
+
+00:01:53.805 --> 00:01:59.240
+Your final project. Find a job where you copy the same files together, every
+
+00:01:59.240 --> 00:02:04.887
+month. Then write a notebook that reads them, checks them, and writes one Excel
+
+00:02:04.887 --> 00:02:05.310
+file.
+
+00:02:05.581 --> 00:02:08.224
+And measure the time, before and after.
+
+00:02:08.224 --> 00:02:10.801
+“I turned two days into half an hour.”
+
+00:02:10.801 --> 00:02:13.246
+That’s a great sentence for your CV.
+
+00:02:13.246 --> 00:02:15.031
+And you can show the code.
+
+00:02:15.929 --> 00:02:20.780
+And that’s Python for FP&A. You can read many files at once.
+
+00:02:21.126 --> 00:02:24.331
+You can compare them, sort them and draw them.
+
+00:02:24.649 --> 00:02:27.381
+And you can build a report with one click.
+
+00:02:27.381 --> 00:02:29.860
+And it stops when something’s missing.
+
+00:02:30.128 --> 00:02:33.184
+Thanks for watching. See you in the next course.

@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.541
+Lesson three. Now the page. The top row’s the most important part.
+
+00:00:05.813 --> 00:00:09.459
+Because half of your readers won’t look at anything else.
+
+00:00:10.211 --> 00:00:14.639
+The first tile’s the revenue. It’s only a link to the Calc sheet.
+
+00:00:14.639 --> 00:00:17.860
+And next to it, the difference from the budget.
+
+00:00:17.860 --> 00:00:20.075
+No calculation here, only links.
+
+00:00:20.394 --> 00:00:23.106
+Then the gross margin, and the staff cost.
+
+00:00:23.106 --> 00:00:26.892
+They answer the second question. “Do we earn enough on it?”
+
+00:00:27.240 --> 00:00:31.473
+And the last one’s my favorite. Revenue for each customer.
+
+00:00:31.473 --> 00:00:34.128
+6.92 dollars. A coffee and a cookie.
+
+00:00:34.128 --> 00:00:39.653
+The people in the shops understand this one, and they can do something about
+
+00:00:39.653 --> 00:00:39.940
+it.
+
+00:00:40.756 --> 00:00:45.177
+Now the colors. I agree the limits with the owner first.
+
+00:00:45.177 --> 00:00:49.056
+Against budget, it’s red below minus one percent.
+
+00:00:49.056 --> 00:00:53.167
+The margin’s red below 60. And staff’s red above 30.
+
+00:00:53.427 --> 00:00:55.934
+And between the two, there’s no color.
+
+00:00:55.934 --> 00:01:00.435
+That’s important. If everything has a color, nobody sees the red one.
+
+00:01:00.435 --> 00:01:05.001
+In Excel, that’s “conditional formatting”, with a rule for each color.
+
+00:01:05.902 --> 00:01:10.799
+Let’s test it. I choose Station. And there’s the red number.
+
+00:01:10.799 --> 00:01:12.886
+6.6 percent below budget.
+
+00:01:13.166 --> 00:01:16.686
+And the staff cost’s red as well, more than 30 percent.
+
+00:01:16.686 --> 00:01:21.589
+But the margin’s fine. So the coffee’s not the problem, and the prices aren’t
+
+00:01:21.589 --> 00:01:26.367
+either. They have fewer customers, and the same number of people behind the
+
+00:01:26.367 --> 00:01:28.881
+bar. And you see that in three seconds.
+
+00:01:29.809 --> 00:01:33.731
+So, a quick recap. The tiles only show the result.
+
+00:01:34.046 --> 00:01:37.672
+Red means, do something. And no color’s fine, too.
+
+00:01:37.930 --> 00:01:39.985
+And agree the limits first.
+
+00:01:40.284 --> 00:01:44.773
+Now you, with all four shops. After that, we make the charts.

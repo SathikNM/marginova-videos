@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:06.173
+Lesson three. The orders are in one table, and the regions are in another one.
+
+00:00:06.173 --> 00:00:08.399
+In Excel, you’d use a VLOOKUP.
+
+00:00:08.675 --> 00:00:14.199
+In SQL, it’s called a join. And there’s one trap that you should see once.
+
+00:00:14.940 --> 00:00:20.748
+Here’s an order from customer 101. The database takes that number, and looks
+
+00:00:20.748 --> 00:00:23.766
+for it in the customer table. Found it.
+
+00:00:23.766 --> 00:00:24.294
+North.
+
+00:00:24.605 --> 00:00:27.582
+And customer 162? There’s no partner.
+
+00:00:27.582 --> 00:00:31.500
+And then a normal join just leaves the order out.
+
+00:00:31.500 --> 00:00:34.321
+It doesn’t tell you. Remember that.
+
+00:00:35.145 --> 00:00:40.553
+So, revenue by region. We take the orders, and we call them “o”, because we’re
+
+00:00:40.553 --> 00:00:43.633
+lazy. And we join the customers, that’s “c”.
+
+00:00:43.633 --> 00:00:46.029
+“On” says what has to be the same.
+
+00:00:46.359 --> 00:00:49.589
+It’s five lines now, but you know four of them.
+
+00:00:49.589 --> 00:00:53.021
+And here are our regions. North’s the biggest one.
+
+00:00:53.290 --> 00:00:57.071
+But add them up, and you get 564,564.
+
+00:00:57.071 --> 00:01:02.544
+In lesson two, we had 569,879. So something’s missing.
+
+00:01:02.544 --> 00:01:06.425
+And this query finds it. A “left join”
+
+00:01:06.425 --> 00:01:13.590
+keeps all the orders, and then we look for the ones without a customer.
+
+00:01:13.960 --> 00:01:20.143
+23 orders, and 5,315 dollars. Those are three new customers, and nobody put
+
+00:01:20.143 --> 00:01:24.781
+them into the customer table. That’s one email to sales.
+
+00:01:24.781 --> 00:01:29.989
+But without the total from lesson two, we’d never have seen it.
+
+00:01:30.752 --> 00:01:34.342
+Now the products. Each product has a cost per unit.
+
+00:01:34.342 --> 00:01:37.795
+So quantity times cost, compared with the amount.
+
+00:01:37.795 --> 00:01:41.732
+That’s the margin, and you know that formula from Excel.
+
+00:01:42.154 --> 00:01:45.010
+And look at the first row. Dish tabs.
+
+00:01:45.010 --> 00:01:47.866
+12 percent, and the next one’s at 35.
+
+00:01:47.866 --> 00:01:53.353
+We buy a box for 23 dollars, and we sell it for 27, before any discount.
+
+00:01:53.353 --> 00:01:56.134
+Somebody forgot to raise that price.
+
+00:01:56.134 --> 00:01:59.517
+And 51 thousand dollars of revenue is on it.
+
+00:02:00.321 --> 00:02:03.614
+So, a quick recap. “On” says what has to match.
+
+00:02:03.874 --> 00:02:07.971
+A join can lose rows. A left join shows you which ones.
+
+00:02:08.270 --> 00:02:11.368
+And compare the total, after each join.
+
+00:02:11.632 --> 00:02:15.399
+Now you. After that, it’s budget against actual.

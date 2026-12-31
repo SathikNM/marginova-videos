@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.882
+Last lesson. The page looks good. But the reader still has to find the message.
+
+00:00:06.162 --> 00:00:08.067
+So we’ll let Excel write it.
+
+00:00:08.817 --> 00:00:11.246
+This formula’s long, but it’s simple.
+
+00:00:11.246 --> 00:00:16.233
+You put words in quotes, and numbers between them, and you glue them together
+
+00:00:16.233 --> 00:00:18.791
+with the “and” sign. IF chooses “below”
+
+00:00:18.791 --> 00:00:23.074
+or “above”. And INDEX and MATCH find the name of the weakest shop.
+
+00:00:23.397 --> 00:00:26.616
+“Revenue is 0.2 percent below budget.
+
+00:00:26.616 --> 00:00:31.022
+Station is the weakest shop, at minus 6.6 percent.”
+
+00:00:31.022 --> 00:00:35.767
+That’s the message. And now I change the month to June.
+
+00:00:36.094 --> 00:00:40.618
+And the sentence changes, too. In June, we were still above budget.
+
+00:00:40.618 --> 00:00:45.276
+And back to December. You’ll never forget to update a headline again.
+
+00:00:46.097 --> 00:00:51.273
+Before you share it, three checks. Is the revenue the same as in the data?
+
+00:00:51.273 --> 00:00:56.518
+Do the four shops add up? And do we have 48 rows, 12 months for four shops?
+
+00:00:56.786 --> 00:00:59.969
+And if the numbers are the same, it says OK.
+
+00:00:59.969 --> 00:01:04.851
+I do this with December and all shops, every time I put in new data.
+
+00:01:04.851 --> 00:01:06.336
+It takes one minute.
+
+00:01:07.232 --> 00:01:10.077
+Now make it safe. Hide the two back sheets.
+
+00:01:10.077 --> 00:01:14.992
+Then unlock the two cells for the month and the shop, and protect the rest.
+
+00:01:14.992 --> 00:01:18.420
+So people can play with it, and they can’t break it.
+
+00:01:18.716 --> 00:01:23.314
+And set it to print on one page. Because somebody will print it.
+
+00:01:23.314 --> 00:01:24.870
+Somebody always does.
+
+00:01:25.789 --> 00:01:30.666
+And here’s the best test I know. Show the page to somebody for ten seconds.
+
+00:01:30.666 --> 00:01:33.747
+Then close it, and ask, “what do you remember?”
+
+00:01:33.747 --> 00:01:37.405
+If they say, “something’s wrong with Station”, it works.
+
+00:01:37.405 --> 00:01:41.000
+If they say, “nice colors”, you’ve got more work to do.
+
+00:01:41.815 --> 00:01:44.674
+Your final project. Pick your own topic.
+
+00:01:44.674 --> 00:01:47.742
+Your company, your club, or your own money.
+
+00:01:47.742 --> 00:01:51.787
+One page with five numbers, two charts and one drop-down.
+
+00:01:52.046 --> 00:01:54.883
+Then do the ten second test with two people.
+
+00:01:54.883 --> 00:01:59.424
+And if you have an interview, bring it on a laptop, and let them click.
+
+00:01:59.424 --> 00:02:00.812
+People love to click.
+
+00:02:01.608 --> 00:02:05.811
+And that’s Excel dashboards. You ask for the questions first.
+
+00:02:06.085 --> 00:02:08.207
+You keep the engine hidden.
+
+00:02:08.598 --> 00:02:13.115
+And you let the page talk, with a headline and one red number.
+
+00:02:13.468 --> 00:02:16.370
+Thanks for watching. See you in the next course.

@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.819
+Last lesson. AI makes you fast. It also makes you fast at being wrong.
+
+00:00:06.092 --> 00:00:11.005
+So we need checks. And they should take two minutes, or nobody will do them.
+
+00:00:11.757 --> 00:00:16.349
+Check one. The total in the report, against the total in the raw list.
+
+00:00:16.349 --> 00:00:21.265
+The raw list’s added up in another way, so they can’t both be wrong for the
+
+00:00:21.265 --> 00:00:22.106
+same reason.
+
+00:00:22.427 --> 00:00:27.466
+Check two, the number of rentals. And check three, how many different branches
+
+00:00:27.466 --> 00:00:31.995
+are there? It should be four. If somebody types a new name, it’s five.
+
+00:00:32.344 --> 00:00:37.250
+And check four. Are there any dates outside 2026?
+
+00:00:37.549 --> 00:00:40.652
+And if the two numbers are the same, OK.
+
+00:00:40.652 --> 00:00:43.150
+Four times. Now you can send it.
+
+00:00:43.893 --> 00:00:47.500
+But do they really work? Let’s put the mistake back.
+
+00:00:47.500 --> 00:00:49.066
+One row with “Harbro”.
+
+00:00:49.467 --> 00:00:54.521
+And two of them turn red. The total’s wrong, because this row isn’t in any
+
+00:00:54.521 --> 00:00:57.015
+branch. And there are five branches.
+
+00:00:57.015 --> 00:01:02.407
+So if I’d just pasted the first formula, without the fix, this is what would’ve
+
+00:01:02.407 --> 00:01:03.081
+saved me.
+
+00:01:03.859 --> 00:01:08.667
+And when a prompt works, save it. Give it a name, and write down when you use
+
+00:01:08.667 --> 00:01:08.913
+it.
+
+00:01:09.342 --> 00:01:12.655
+Then the prompt itself, and how you check the result.
+
+00:01:12.655 --> 00:01:14.865
+One small sheet for the whole team.
+
+00:01:14.865 --> 00:01:19.529
+After three months, you’ll have ten of them, and that’s most of your boring
+
+00:01:19.529 --> 00:01:19.897
+work.
+
+00:01:20.715 --> 00:01:23.198
+We worked next to Excel in this course.
+
+00:01:23.198 --> 00:01:25.929
+You upload a file, and you copy the answer.
+
+00:01:25.929 --> 00:01:29.096
+That works with every tool, and you see each step.
+
+00:01:29.362 --> 00:01:32.067
+There are also assistants inside Excel.
+
+00:01:32.067 --> 00:01:35.380
+Claude has an add-in, and Microsoft has Copilot.
+
+00:01:35.380 --> 00:01:37.882
+They can change your cells directly.
+
+00:01:37.882 --> 00:01:42.616
+It’s faster, but always work on a copy, and check it in the same way.
+
+00:01:42.616 --> 00:01:47.147
+And whatever you use, ask your company first which data may go in.
+
+00:01:47.147 --> 00:01:50.190
+Salaries and customer names usually may not.
+
+00:01:50.982 --> 00:01:53.801
+Your final project. Take a messy list.
+
+00:01:53.801 --> 00:01:56.403
+Your own, but without private data.
+
+00:01:56.403 --> 00:02:00.524
+Or change ours a bit. Then clean it, and build a report.
+
+00:02:00.792 --> 00:02:05.808
+And pass all four checks. Then break one on purpose, and show that it turns
+
+00:02:05.808 --> 00:02:09.702
+red. If you use this in an interview, show the mess first.
+
+00:02:09.702 --> 00:02:12.144
+Then the report. And then the check.
+
+00:02:12.144 --> 00:02:13.530
+That’s a good story.
+
+00:02:14.428 --> 00:02:19.228
+And that’s Excel with AI. You ask well, and you say where things are.
+
+00:02:19.584 --> 00:02:21.546
+You let it do the slow part.
+
+00:02:21.866 --> 00:02:25.317
+And you prove that it’s right. That part’s still yours.
+
+00:02:25.588 --> 00:02:28.644
+Thanks for watching. See you in the next course.

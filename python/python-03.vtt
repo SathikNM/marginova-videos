@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.997
+Lesson three. Six gyms with seven lines.
+
+00:00:03.997 --> 00:00:07.238
+That’s 42 numbers against 42 budgets.
+
+00:00:07.500 --> 00:00:11.340
+By hand, that’s an afternoon. Here, it’s four lines.
+
+00:00:12.083 --> 00:00:17.233
+First, we read the budget. Then we add up the year, by gym and by line.
+
+00:00:17.548 --> 00:00:20.157
+And now the merge. That’s your VLOOKUP.
+
+00:00:20.157 --> 00:00:24.592
+But it looks for two things at the same time, the gym and the line.
+
+00:00:24.592 --> 00:00:27.396
+And then a new column with the difference.
+
+00:00:27.396 --> 00:00:30.071
+One line, and it works for all the rows.
+
+00:00:30.417 --> 00:00:35.727
+And the total? We’re 71,889 dollars above budget.
+
+00:00:35.727 --> 00:00:38.808
+So everybody’s happy, right?
+
+00:00:39.588 --> 00:00:42.747
+Let’s sort it, and look at the worst four.
+
+00:00:42.747 --> 00:00:46.936
+Parkside, memberships. 39 thousand dollars below budget.
+
+00:00:47.199 --> 00:00:51.462
+Then Riverside, energy. 17 thousand more than planned.
+
+00:00:51.462 --> 00:00:55.802
+And two more from Parkside. So we don’t have 42 topics.
+
+00:00:55.802 --> 00:00:56.810
+We have two.
+
+00:00:57.201 --> 00:01:03.063
+And by gym? Station’s 140 thousand above budget, and that hides everything
+
+00:01:03.063 --> 00:01:05.876
+else. Parkside’s 53 thousand below.
+
+00:01:05.876 --> 00:01:10.801
+If you only look at the total, you don’t see a gym in trouble.
+
+00:01:11.568 --> 00:01:16.470
+So here’s the message. Station’s doing great, and it hides the rest.
+
+00:01:16.890 --> 00:01:19.872
+Parkside loses members every month.
+
+00:01:20.181 --> 00:01:22.804
+Riverside pays too much for energy.
+
+00:01:23.060 --> 00:01:28.918
+And the other three are on plan. Four sentences, from 504 rows.
+
+00:01:29.685 --> 00:01:33.312
+So, a quick recap. Merge is your VLOOKUP.
+
+00:01:33.567 --> 00:01:35.989
+Sort it, and look at the first few.
+
+00:01:36.389 --> 00:01:40.741
+And don’t trust the total. A good gym can hide a bad one.
+
+00:01:41.091 --> 00:01:45.467
+Go and find the four best lines. Then we’ll look at that energy bill.

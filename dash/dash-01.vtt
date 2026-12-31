@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.926
+Hi, and welcome. Most dashboards have twenty charts, and nobody looks at them.
+
+00:00:06.205 --> 00:00:11.145
+In this course, we build one page. And the owner will open it every month,
+
+00:00:11.145 --> 00:00:13.516
+because it answers their questions.
+
+00:00:14.266 --> 00:00:19.596
+Here’s what the owner gets today. Four coffee shops, 12 months, 48 rows.
+
+00:00:19.596 --> 00:00:23.394
+Revenue, budget, gross profit, staff and customers.
+
+00:00:23.394 --> 00:00:26.023
+It’s all correct, and it’s useless.
+
+00:00:26.336 --> 00:00:29.472
+Try to answer this. Which shop has a problem?
+
+00:00:29.472 --> 00:00:33.222
+You can’t see it. You’d have to scroll, and calculate.
+
+00:00:34.055 --> 00:00:37.663
+So we asked them. “What do you want to know, every month?”
+
+00:00:37.663 --> 00:00:41.332
+First, are we on plan? And second, do we earn enough on it?
+
+00:00:41.669 --> 00:00:44.558
+And third, which shop needs me? That’s it.
+
+00:00:44.558 --> 00:00:49.328
+Three questions. And everything on the page has to answer one of them.
+
+00:00:49.328 --> 00:00:51.814
+If it doesn’t, it’s not on the page.
+
+00:00:52.565 --> 00:00:56.222
+And this is what we’ll build. Five numbers at the top.
+
+00:00:56.222 --> 00:00:59.214
+Then one sentence that says what’s going on.
+
+00:00:59.214 --> 00:01:00.278
+And two charts.
+
+00:01:00.681 --> 00:01:04.077
+And up here, you can choose the month and the shop.
+
+00:01:04.077 --> 00:01:08.388
+Everything else changes by itself. We’ll make each part together.
+
+00:01:09.168 --> 00:01:12.336
+Let’s recap. Ask the person who’ll read it.
+
+00:01:12.754 --> 00:01:15.367
+Three questions, and one page.
+
+00:01:15.675 --> 00:01:19.889
+And draw it on paper first. Paper’s easy to throw away.
+
+00:01:20.142 --> 00:01:24.167
+Your turn. Next, we build the part that nobody sees.

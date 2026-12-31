@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.637
+Lesson four. Charts are where most dashboards go wrong.
+
+00:00:04.637 --> 00:00:08.183
+3D, eight colors, and a pie with eleven pieces.
+
+00:00:08.457 --> 00:00:10.842
+We need two. And they’re simple.
+
+00:00:11.585 --> 00:00:16.268
+There’s an easy rule. If something changes over time, use a line.
+
+00:00:16.268 --> 00:00:18.610
+If you compare things, use bars.
+
+00:00:18.925 --> 00:00:22.299
+And if it’s only one number, you don’t need a chart.
+
+00:00:22.299 --> 00:00:26.884
+Just write the number, big. With these three, you’ll be fine for years.
+
+00:00:27.722 --> 00:00:32.965
+First, the numbers for the line. Revenue by month, for the shop that’s chosen.
+
+00:00:32.965 --> 00:00:34.956
+And to the right, the budget.
+
+00:00:35.288 --> 00:00:40.046
+And one more column. If this month’s already over, show the revenue.
+
+00:00:40.046 --> 00:00:42.805
+If not, NA. That means “not available”.
+
+00:00:42.805 --> 00:00:48.322
+And a chart doesn’t draw it. So in June, the line stops in June, and it doesn’t
+
+00:00:48.322 --> 00:00:49.632
+fall down to zero.
+
+00:00:50.382 --> 00:00:55.702
+The first chart’s a line. The budget’s light, because it’s only for comparing.
+
+00:00:55.702 --> 00:00:58.329
+And what really happened is dark blue.
+
+00:00:58.329 --> 00:01:03.448
+The axis starts at zero, so nobody can say that we’re making it look worse.
+
+00:01:03.850 --> 00:01:08.414
+And the second one shows the shops against their budget, in percent.
+
+00:01:08.414 --> 00:01:10.861
+Now you see it from across the room.
+
+00:01:10.861 --> 00:01:11.457
+Station.
+
+00:01:11.751 --> 00:01:16.112
+So choose Station again. And the line shows when it started.
+
+00:01:16.112 --> 00:01:19.186
+In August, it’s still close to the budget.
+
+00:01:19.186 --> 00:01:21.759
+And from September, it’s far below.
+
+00:01:21.759 --> 00:01:24.905
+In four months, that’s 62 thousand dollars.
+
+00:01:25.823 --> 00:01:29.678
+Let’s recap. Time’s a line, and comparing is bars.
+
+00:01:29.995 --> 00:01:33.156
+Start at zero, and use one strong color.
+
+00:01:33.407 --> 00:01:36.148
+And use NA for the months to come.
+
+00:01:36.442 --> 00:01:40.841
+Your turn. One lesson left, and the page will start to talk.

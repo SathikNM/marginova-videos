@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.508
+Last lesson. You can read SQL now. So you don’t have to write all of it
+
+00:00:05.508 --> 00:00:06.203
+yourself.
+
+00:00:06.481 --> 00:00:11.370
+AI’s really good at this. But only if you tell it what your tables look like.
+
+00:00:12.122 --> 00:00:15.553
+We give it the names of the tables and the columns.
+
+00:00:15.553 --> 00:00:20.172
+Not the data, only the names. And then the question, in normal words.
+
+00:00:20.172 --> 00:00:25.319
+And we say what one row should be. That’s the detail that most people forget.
+
+00:00:25.640 --> 00:00:29.262
+And here’s the query. “Case when” is just an IF.
+
+00:00:29.262 --> 00:00:34.880
+The orders until August go into one column, and the others go into the next
+
+00:00:34.880 --> 00:00:35.249
+one.
+
+00:00:35.587 --> 00:00:38.352
+And I like the second part. How to check it.
+
+00:00:38.352 --> 00:00:42.654
+“All together, this must give the number that you have for the East.”
+
+00:00:42.654 --> 00:00:43.699
+So let’s run it.
+
+00:00:44.524 --> 00:00:48.953
+It works the first time. One row for each customer in the East.
+
+00:00:49.221 --> 00:00:52.156
+And at the top, there’s Fjord School.
+
+00:00:52.156 --> 00:00:55.478
+From 3,900 dollars a month, down to 2,111.
+
+00:00:55.478 --> 00:00:58.336
+That’s one of our six big customers.
+
+00:00:58.336 --> 00:01:02.121
+But look at the others. They’re almost all down.
+
+00:01:02.121 --> 00:01:05.907
+So it isn’t one customer. It’s the whole region.
+
+00:01:06.299 --> 00:01:11.370
+And now the check. I only change the last part.
+
+00:01:11.370 --> 00:01:16.018
+121,489. The same number as in lesson four.
+
+00:01:16.018 --> 00:01:17.603
+So I trust it.
+
+00:01:18.342 --> 00:01:23.637
+So that’s what we know. The East broke in September, and almost every customer
+
+00:01:23.637 --> 00:01:25.983
+buys less. That took four queries.
+
+00:01:26.407 --> 00:01:31.307
+But the database doesn’t know why. Maybe a delivery problem, maybe a new
+
+00:01:31.307 --> 00:01:35.671
+competitor. So call the East, and ask what changed in September.
+
+00:01:35.671 --> 00:01:38.155
+You’ve got a very good question now.
+
+00:01:38.967 --> 00:01:41.566
+Two rules, when you do this at work.
+
+00:01:41.566 --> 00:01:46.765
+Ask IT for read access. Then you can look, but you can’t change or delete
+
+00:01:46.765 --> 00:01:49.435
+anything. That makes everybody relax.
+
+00:01:49.694 --> 00:01:52.326
+And let the database do the heavy work.
+
+00:01:52.326 --> 00:01:56.342
+Copy the small result into Excel, and make your chart there.
+
+00:01:56.342 --> 00:01:59.369
+Don’t export two million rows and then start.
+
+00:02:00.162 --> 00:02:02.885
+Your final project has three questions.
+
+00:02:02.885 --> 00:02:08.265
+Which product should cost more, which customer matters most, and what happened
+
+00:02:08.265 --> 00:02:12.283
+in the East. For each one, write a query and one sentence.
+
+00:02:12.556 --> 00:02:17.471
+And show how you checked it. In an interview, many people can write a query.
+
+00:02:17.471 --> 00:02:20.981
+Not many can say, “and this is how I know it’s right”.
+
+00:02:21.882 --> 00:02:25.983
+And that’s SQL. You can ask the database yourself.
+
+00:02:26.327 --> 00:02:30.745
+You can join tables, and you don’t lose rows or count them twice.
+
+00:02:31.066 --> 00:02:35.045
+And you let AI write the long ones, and you prove the result.
+
+00:02:35.312 --> 00:02:38.368
+Thanks for watching. See you in the next course.

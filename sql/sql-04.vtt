@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.786
+Lesson four. This is the question that finance asks every month.
+
+00:00:04.786 --> 00:00:08.412
+And it’s the one where most people get a wrong number.
+
+00:00:08.695 --> 00:00:10.525
+Let’s get it wrong first.
+
+00:00:11.269 --> 00:00:14.675
+I just join the budget as well, on the region.
+
+00:00:14.675 --> 00:00:17.356
+It looks fine, and there’s no error.
+
+00:00:17.356 --> 00:00:21.197
+And North has 2.3 million dollars. That’s fantastic.
+
+00:00:21.197 --> 00:00:22.647
+It’s also nonsense.
+
+00:00:22.961 --> 00:00:28.260
+What happened? The budget has 12 rows for each region, one for each month.
+
+00:00:28.260 --> 00:00:32.641
+So each order found 12 partners, and it was counted 12 times.
+
+00:00:32.641 --> 00:00:35.397
+No error message, just a wrong number.
+
+00:00:35.397 --> 00:00:37.658
+This happens to everybody once.
+
+00:00:38.489 --> 00:00:43.252
+So here’s the rule. First, make a small table with the actuals.
+
+00:00:43.252 --> 00:00:45.113
+One row for each region.
+
+00:00:45.437 --> 00:00:47.865
+Then the same for the budget.
+
+00:00:48.121 --> 00:00:51.853
+And then join those two. One row meets one row.
+
+00:00:52.245 --> 00:00:57.521
+And now the difference is right. In SQL, we do that with the word “with”.
+
+00:00:58.295 --> 00:01:01.450
+“With actual as”, and then a query in brackets.
+
+00:01:01.450 --> 00:01:06.380
+That’s the first small table. You know this query, it’s from lesson three.
+
+00:01:06.380 --> 00:01:08.417
+And the second one’s the plan.
+
+00:01:08.843 --> 00:01:11.970
+Then we join them, and we subtract.
+
+00:01:11.970 --> 00:01:16.226
+Let’s run it. The East is 14,611 dollars behind.
+
+00:01:16.226 --> 00:01:20.656
+South’s a bit behind, and the other two are ahead.
+
+00:01:21.449 --> 00:01:26.707
+And when did it happen? The same query, but only for the East, and by month.
+
+00:01:26.707 --> 00:01:31.692
+July and August are fine. And then from September, every month’s behind.
+
+00:01:31.692 --> 00:01:34.833
+By four thousand, by three, by four, by five.
+
+00:01:35.093 --> 00:01:37.777
+That’s 15,618 dollars in four months.
+
+00:01:37.777 --> 00:01:40.461
+More than the whole gap for the year.
+
+00:01:40.461 --> 00:01:43.004
+So the East didn’t have a bad year.
+
+00:01:43.004 --> 00:01:47.172
+It had a good year until August, and then something broke.
+
+00:01:47.172 --> 00:01:49.856
+That’s a very different conversation.
+
+00:01:50.644 --> 00:01:54.202
+Let’s recap. Don’t join two long lists directly.
+
+00:01:54.471 --> 00:01:56.835
+Add up first, and then join.
+
+00:01:57.221 --> 00:02:00.306
+And split it by month, to see when it started.
+
+00:02:00.665 --> 00:02:05.379
+Go and look at the South. And in the last lesson, we find out who stopped
+
+00:02:05.379 --> 00:02:05.888
+buying.

@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.039
+Hi, and welcome. You need a number.
+
+00:00:03.039 --> 00:00:06.566
+It’s in the system, and you ask IT for an export.
+
+00:00:06.566 --> 00:00:09.952
+It comes on Thursday. And one column’s missing.
+
+00:00:10.229 --> 00:00:13.587
+With SQL, you just ask the database yourself.
+
+00:00:13.587 --> 00:00:16.508
+And it’s much easier than people think.
+
+00:00:17.250 --> 00:00:20.741
+In Excel, you see all the rows, and you work on them.
+
+00:00:20.741 --> 00:00:24.878
+In a database, you ask a question, and you only get the answer.
+
+00:00:24.878 --> 00:00:29.598
+It doesn’t matter if there are two thousand rows or two hundred million.
+
+00:00:29.598 --> 00:00:33.024
+And you can’t break anything, because you only read.
+
+00:00:33.833 --> 00:00:37.091
+This is DB Browser, it’s free. Four tables.
+
+00:00:37.091 --> 00:00:40.053
+Budget, customers, orders and products.
+
+00:00:40.053 --> 00:00:44.274
+A table’s like a sheet. It has columns, and it has rows.
+
+00:00:44.274 --> 00:00:45.682
+Let’s look inside.
+
+00:00:46.019 --> 00:00:50.600
+The orders. An ID, the day, and then a customer ID, not a name.
+
+00:00:50.600 --> 00:00:54.179
+The product, how many, and the amount in dollars.
+
+00:00:54.506 --> 00:00:59.946
+And the names are over here. Customer 101, with a name and a region.
+
+00:00:59.946 --> 00:01:03.415
+We’ll put the two together in lesson three.
+
+00:01:04.155 --> 00:01:08.401
+Now we go to “Execute SQL”. And here’s your first query.
+
+00:01:08.401 --> 00:01:12.572
+Select, star, from orders. The star means, all columns.
+
+00:01:12.572 --> 00:01:14.807
+Then press this little arrow.
+
+00:01:15.201 --> 00:01:20.050
+And there they are, all 2,400. But I don’t need all columns.
+
+00:01:20.050 --> 00:01:24.502
+So I write their names. The ID, the day and the amount.
+
+00:01:24.784 --> 00:01:29.179
+And only the big orders. “Where the amount is a thousand or more.”
+
+00:01:29.179 --> 00:01:31.738
+Read it out loud, it’s almost English.
+
+00:01:31.738 --> 00:01:32.722
+And we run it.
+
+00:01:33.147 --> 00:01:37.407
+And the biggest one first. That’s “order by”, and “desc”
+
+00:01:37.407 --> 00:01:40.695
+is short for descending. So, 1,800 dollars.
+
+00:01:40.695 --> 00:01:44.058
+That was one query, and four words to learn.
+
+00:01:44.864 --> 00:01:47.677
+Let’s recap. Select, which columns.
+
+00:01:47.927 --> 00:01:49.396
+From, which table.
+
+00:01:49.691 --> 00:01:51.386
+Where, which rows.
+
+00:01:51.638 --> 00:01:54.019
+And order by, in which order.
+
+00:01:54.407 --> 00:01:58.185
+Your turn. Next, we let the database add it up.

@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.603
+Lesson two. A car has a nice dashboard, and an engine that you don’t see.
+
+00:00:05.882 --> 00:00:09.514
+We do the same. All the formulas go into one sheet.
+
+00:00:09.514 --> 00:00:12.099
+And the page only shows the results.
+
+00:00:12.845 --> 00:00:17.875
+So there are three sheets. In Data, you paste the new numbers, and you change
+
+00:00:17.875 --> 00:00:18.455
+nothing.
+
+00:00:18.776 --> 00:00:21.337
+In Calc, you have all the formulas.
+
+00:00:21.677 --> 00:00:24.389
+And the Dashboard only shows the results.
+
+00:00:24.389 --> 00:00:27.360
+If something’s wrong, you know where to look.
+
+00:00:28.183 --> 00:00:30.618
+We start with what the reader chose.
+
+00:00:30.618 --> 00:00:34.698
+The month’s a word, like “Dec”. MATCH turns it into a number.
+
+00:00:34.698 --> 00:00:35.224
+Twelve.
+
+00:00:35.495 --> 00:00:40.560
+And here’s a little trick. If the reader picks “All shops”, we use a star.
+
+00:00:40.560 --> 00:00:43.059
+For SUMIFS, a star means “anything”.
+
+00:00:43.059 --> 00:00:47.179
+So the same formula works for one shop, and for all of them.
+
+00:00:47.582 --> 00:00:54.126
+And now the revenue. Add it up, where the month is this one or an earlier one,
+
+00:00:54.126 --> 00:00:58.516
+and where the shop fits. So this is the year so far.
+
+00:00:58.516 --> 00:01:00.504
+5,244 thousand dollars.
+
+00:01:00.782 --> 00:01:03.922
+The next ones are the same, with another column.
+
+00:01:03.922 --> 00:01:06.229
+Gross profit, staff, and customers.
+
+00:01:06.229 --> 00:01:07.832
+That’s the whole engine.
+
+00:01:08.758 --> 00:01:11.450
+Then the budget for the same months.
+
+00:01:11.450 --> 00:01:16.835
+The difference, 12 thousand below. And in percent, that’s only minus 0.2.
+
+00:01:16.835 --> 00:01:18.508
+So the company’s fine.
+
+00:01:18.827 --> 00:01:23.482
+The gross margin’s gross profit, divided by revenue.
+
+00:01:23.482 --> 00:01:27.083
+Almost 61 percent. And staff cost is 29.
+
+00:01:27.324 --> 00:01:32.233
+And one more table, for the shops. The same SUMIFS, but with the name of the
+
+00:01:32.233 --> 00:01:37.206
+shop from this column. Copy it to the right for the budget, then the percent,
+
+00:01:37.206 --> 00:01:38.608
+and copy it all down.
+
+00:01:38.918 --> 00:01:42.864
+And look at this. Station, 6.6 percent below budget.
+
+00:01:42.864 --> 00:01:47.332
+The total said, “we’re fine”. The shops say something else.
+
+00:01:47.332 --> 00:01:49.566
+That’s why this table’s here.
+
+00:01:50.315 --> 00:01:53.231
+To recap. Three sheets with three jobs.
+
+00:01:53.626 --> 00:01:57.781
+A star means all. So you need one formula, and not two.
+
+00:01:58.132 --> 00:02:01.884
+And look below the total. Good shops can hide a bad one.
+
+00:02:02.205 --> 00:02:06.533
+Go and fill it in. Then we’ll build the part that everybody sees.

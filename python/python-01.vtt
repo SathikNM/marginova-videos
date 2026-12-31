@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.791
+Hi, and welcome. If you work in finance, you’ve done this.
+
+00:00:04.791 --> 00:00:09.083
+Open a file, copy, paste. Open the next file, copy, paste.
+
+00:00:09.083 --> 00:00:10.101
+Twelve times.
+
+00:00:10.376 --> 00:00:15.042
+Python does that in one line. And you don’t have to become a programmer.
+
+00:00:15.794 --> 00:00:20.942
+I still use Excel every day. If it’s one file, and other people work on it,
+
+00:00:20.942 --> 00:00:26.361
+stay there. But if you do the same steps with many files, every month, that’s a
+
+00:00:26.361 --> 00:00:29.544
+job for Python. Or if the list’s just too big.
+
+00:00:30.350 --> 00:00:35.602
+This is a notebook. You write a few lines in a box, you press shift and enter,
+
+00:00:35.602 --> 00:00:39.857
+and you see the result below. The first line’s always this one.
+
+00:00:39.857 --> 00:00:43.381
+Pandas is the part of Python that works with tables.
+
+00:00:43.381 --> 00:00:46.107
+Think of it as Excel without the screen.
+
+00:00:46.452 --> 00:00:50.256
+Now we read the January file, and we call it “jan”.
+
+00:00:50.256 --> 00:00:54.939
+Head shows us the first five rows. Month, gym, line and amount.
+
+00:00:54.939 --> 00:00:56.695
+The costs are negative.
+
+00:00:57.020 --> 00:01:01.772
+And so the sum of the amount is the profit.
+
+00:01:01.772 --> 00:01:06.740
+142,047 dollars in January, for all six gyms.
+
+00:01:07.450 --> 00:01:12.629
+And now all twelve. The first line looks for every file that starts with
+
+00:01:12.629 --> 00:01:16.176
+“gym-2026”. The star means, anything can be here.
+
+00:01:16.176 --> 00:01:20.149
+The second line reads each one, and puts them together.
+
+00:01:20.149 --> 00:01:25.825
+And then we ask for three things. How many files, how many rows, and the total.
+
+00:01:26.224 --> 00:01:31.387
+Twelve files, 497 rows, and 1.4 million dollars of profit.
+
+00:01:31.387 --> 00:01:37.426
+That took less than a second. And next month, you just run it again.
+
+00:01:37.699 --> 00:01:41.064
+But wait. 12 months, 6 gyms, 7 lines.
+
+00:01:41.064 --> 00:01:47.086
+Is that 497? Do the maths, and we’ll look at it in the next lesson.
+
+00:01:47.988 --> 00:01:52.139
+Let’s recap. You write in a box, and you press shift and enter.
+
+00:01:52.467 --> 00:01:57.549
+Read CSV opens one file, and concat puts many together.
+
+00:01:57.787 --> 00:02:01.276
+And always count. Files, rows, and the total.
+
+00:02:01.573 --> 00:02:04.795
+Your turn. And then we find the missing rows.

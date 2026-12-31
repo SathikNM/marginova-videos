@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.099
+Lesson three. Every company has one.
+
+00:00:03.099 --> 00:00:06.261
+A formula that somebody wrote ten years ago.
+
+00:00:06.261 --> 00:00:07.947
+And that person’s gone.
+
+00:00:08.224 --> 00:00:12.079
+Nobody understands it, and nobody dares to touch it.
+
+00:00:12.821 --> 00:00:15.663
+Here’s ours. It works out the discount.
+
+00:00:15.663 --> 00:00:18.293
+An IF, in an IF, in an IF, in an IF.
+
+00:00:18.293 --> 00:00:22.273
+If you look at it for a minute, you’ll probably get it.
+
+00:00:22.273 --> 00:00:24.334
+But would you see a mistake?
+
+00:00:24.650 --> 00:00:28.659
+And this is the price list that our customers get.
+
+00:00:28.659 --> 00:00:32.511
+From 3 days, 5 percent. From 7 days, 10 percent.
+
+00:00:32.511 --> 00:00:33.376
+And so on.
+
+00:00:34.199 --> 00:00:37.541
+I ask for two things. Explain it in plain words.
+
+00:00:37.541 --> 00:00:39.996
+And compare it with the price list.
+
+00:00:39.996 --> 00:00:43.884
+If you only ask what it does, it tells you what it does.
+
+00:00:43.884 --> 00:00:45.317
+Not if that’s right.
+
+00:00:45.647 --> 00:00:50.267
+And here’s the explanation. Five lines, and everybody gets it.
+
+00:00:50.530 --> 00:00:54.579
+But it doesn’t match. The price list says, from day 7.
+
+00:00:54.579 --> 00:00:58.555
+The formula says, more than 7. So it starts on day 8.
+
+00:00:58.555 --> 00:01:02.310
+One little sign is missing. And that’s 25 rentals.
+
+00:01:02.706 --> 00:01:05.080
+Then it suggests something shorter.
+
+00:01:05.080 --> 00:01:08.971
+It just looks at the price list. And I like the last part.
+
+00:01:08.971 --> 00:01:14.115
+“Before you replace it, compare. Only rentals of 7 days should be different.”
+
+00:01:14.894 --> 00:01:19.029
+So we do what it says. The new formula goes in the next column.
+
+00:01:19.029 --> 00:01:20.903
+We don’t delete the old one.
+
+00:01:21.330 --> 00:01:24.027
+And what’s the difference in dollars?
+
+00:01:24.027 --> 00:01:27.720
+Look at the second rental. A party tent for 7 days.
+
+00:01:27.720 --> 00:01:30.489
+The customer paid 33 dollars too much.
+
+00:01:30.809 --> 00:01:35.220
+All together, 25 rentals, and 558 dollars in six months.
+
+00:01:35.220 --> 00:01:41.103
+It’s not a lot of money. But it’s 25 customers who can read our price list.
+
+00:01:41.103 --> 00:01:43.967
+So we call them, and we pay it back.
+
+00:01:43.967 --> 00:01:46.134
+And now we fix the formula.
+
+00:01:46.866 --> 00:01:50.874
+So, a quick recap. Ask what it does, in plain words.
+
+00:01:51.171 --> 00:01:54.105
+And give it the rule, so that it can compare.
+
+00:01:54.383 --> 00:01:58.952
+Then put the new formula next to the old one, and look at the difference.
+
+00:01:59.358 --> 00:02:04.001
+Go and find your own monster. After that, we build the report.

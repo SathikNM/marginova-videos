@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.723
+Hi, and welcome. You know what you want from Excel.
+
+00:00:03.723 --> 00:00:06.016
+You just don’t know how to write it.
+
+00:00:06.016 --> 00:00:08.991
+And you don’t want to read a forum for an hour.
+
+00:00:09.277 --> 00:00:14.252
+So we’ll ask an AI. But there’s a good way and a bad way to do that.
+
+00:00:14.995 --> 00:00:18.273
+“Write a formula for March revenue at the airport.”
+
+00:00:18.273 --> 00:00:21.173
+The AI can’t see your columns. So it guesses.
+
+00:00:21.173 --> 00:00:24.766
+It says something like, “if your dates are in column A”.
+
+00:00:24.766 --> 00:00:27.099
+And then you fix it for ten minutes.
+
+00:00:27.421 --> 00:00:31.928
+So tell it where things are. Which sheet, which columns, which rows.
+
+00:00:31.928 --> 00:00:35.390
+Where the conditions are, and where the answer goes.
+
+00:00:35.390 --> 00:00:39.049
+It’s like giving somebody directions in your own house.
+
+00:00:39.886 --> 00:00:42.873
+Here’s our prompt. The columns come first.
+
+00:00:42.873 --> 00:00:45.374
+Then the cells with the conditions.
+
+00:00:45.374 --> 00:00:49.750
+And this line’s important. “Don’t type them into the formula.”
+
+00:00:49.750 --> 00:00:52.390
+So next month, we only change a cell.
+
+00:00:52.719 --> 00:00:55.813
+And the last line. “Tell me how to test it.”
+
+00:00:55.813 --> 00:00:57.395
+I always ask for that.
+
+00:00:57.663 --> 00:01:00.190
+This is the real answer from Claude.
+
+00:01:00.190 --> 00:01:03.879
+The formula, and one sentence that says what it does.
+
+00:01:03.879 --> 00:01:06.202
+So I can see if it understood me.
+
+00:01:06.603 --> 00:01:10.528
+Then the tests. Nine rentals, 8,498 dollars.
+
+00:01:10.528 --> 00:01:14.889
+And it warns me that this is before the discount.
+
+00:01:14.889 --> 00:01:17.157
+I hadn’t thought of that.
+
+00:01:17.915 --> 00:01:23.750
+So let’s put it in. The first one goes into B9.
+
+00:01:23.750 --> 00:01:24.601
+8,498.
+
+00:01:24.970 --> 00:01:27.951
+And the second one counts the rentals.
+
+00:01:27.951 --> 00:01:28.410
+Nine.
+
+00:01:28.726 --> 00:01:31.330
+I also did it by hand, with a filter.
+
+00:01:31.330 --> 00:01:35.100
+The same number. So the formula’s right for this case.
+
+00:01:35.360 --> 00:01:38.542
+And then the second test. Set the days to 1.
+
+00:01:38.542 --> 00:01:41.582
+The number has to go up, or stay the same.
+
+00:01:41.582 --> 00:01:43.562
+It does. So now I trust it.
+
+00:01:44.350 --> 00:01:46.922
+Let’s recap. Say where things are.
+
+00:01:47.190 --> 00:01:50.661
+Put the conditions in cells, so you can change them.
+
+00:01:51.063 --> 00:01:54.214
+And test it on one case that you know.
+
+00:01:54.559 --> 00:01:58.568
+Try it with your own question. And then we’ll clean up that list.

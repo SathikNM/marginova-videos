@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:06.046
+Lesson two. We should have 504 rows, and we have 497.
+
+00:00:06.046 --> 00:00:07.997
+Seven are missing.
+
+00:00:08.242 --> 00:00:11.448
+In Excel, you’d scroll now. Here, we ask.
+
+00:00:12.187 --> 00:00:16.543
+Group by month, and count how many different gyms there are.
+
+00:00:16.543 --> 00:00:19.114
+Six, six, six. And in August, five.
+
+00:00:19.114 --> 00:00:21.685
+So one gym didn’t send its numbers.
+
+00:00:21.685 --> 00:00:23.113
+And nobody noticed.
+
+00:00:23.428 --> 00:00:26.524
+Which one? For that, we build a pivot table.
+
+00:00:26.524 --> 00:00:31.822
+It’s the same as in Excel. The gyms go into the rows, the months go into the
+
+00:00:31.822 --> 00:00:34.505
+columns, and the amounts are added up.
+
+00:00:34.848 --> 00:00:37.487
+And there’s a hole. Airport, in August.
+
+00:00:37.487 --> 00:00:41.643
+“NaN” means, there’s nothing here. So we called them, and yes.
+
+00:00:41.643 --> 00:00:43.226
+They forgot to send it.
+
+00:00:44.048 --> 00:00:49.411
+They sent the file the same day. So we read it, and we put it under the others.
+
+00:00:49.411 --> 00:00:51.289
+The same command as before.
+
+00:00:51.559 --> 00:00:56.867
+504 rows. And the profit went up by almost twelve thousand dollars.
+
+00:00:56.867 --> 00:01:00.849
+Then I run the pivot table again, and there it is.
+
+00:01:01.240 --> 00:01:05.791
+And have a look at the other rows. Station gets better all year.
+
+00:01:05.791 --> 00:01:09.572
+And Parkside goes from 17 thousand a month down to 7.
+
+00:01:09.572 --> 00:01:11.323
+We’ll come back to that.
+
+00:01:12.098 --> 00:01:14.871
+You already know what all of this does.
+
+00:01:14.871 --> 00:01:19.378
+You only learn a new name for it. A pivot table’s a pivot table.
+
+00:01:19.378 --> 00:01:23.746
+SUMIFS is “group by” and “sum”. And VLOOKUP is called “merge”.
+
+00:01:24.167 --> 00:01:28.015
+For a filter, you write the condition in square brackets.
+
+00:01:28.015 --> 00:01:32.926
+And sort is “sort values”. With these five, you can do most of your work.
+
+00:01:33.740 --> 00:01:36.503
+To recap. Count before you calculate.
+
+00:01:36.760 --> 00:01:40.591
+NaN means there’s nothing there. So find out why.
+
+00:01:40.887 --> 00:01:43.855
+And five commands are enough to start.
+
+00:01:44.120 --> 00:01:48.102
+Try the pivot by line. Then we’ll compare it with the budget.
